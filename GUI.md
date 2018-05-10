@@ -46,3 +46,64 @@ The third parameter is the InputStream to your XML file. There is a built-in met
     InputStream inputStream = plugin.getResource("gui.xml");
 
 Where plugin, is your main plugin object and the "gui.xml" the name of your XML file.
+
+To create a base GUI in an XML file add the following element to the file.
+
+    <gui/>
+
+As attributes you are required to have a `rows` and `title` attribute. The `rows` attribute specifies the amount of rows the GUI will have and the `title` attribute specifies the title of the GUI.
+
+    <gui rows="5" title="My GUI"/>
+
+### Optional attributes
+#### field attribute
+You can specify several optional attributes to the GUI element. The first one is `field`. With `field` you can specify a field name in your code which should be initialized with the GUI once it is loading.
+
+In the XML file:
+
+    <gui rows="5" title="My GUI" field="gui"/>
+
+In the code:
+
+    Gui gui; //this field will get initialized with the gui
+
+#### onClick attribute
+You can also specify an onClick attribute. Here you can specify the method name of the method that will be called once someone has clicked on the GUI.
+
+In the XML file:
+
+    <gui rows="5" title="My GUI" onClick="guiClick"/>
+
+In the code:
+
+    public void guiClick(InventoryClickEvent event) {}
+
+The `InventoryClickEvent` parameter is optional.  
+You may set any return type you want, but the result will be ignored in all cases.
+
+#### onClose attribute
+You can specify an onClose attribute. Here you specify the method name of the method that will be called once someone has closed the GUI.
+
+In the XML file:
+
+    <gui rows="5" title="My GUI" onClose="guiClose"/>
+
+In the code:
+
+    public void guiClose(InventoryCloseEvent event) {}
+
+The `InventoryCloseEvent` parameter is optional.  
+You may set any return type you want, but the result will be ignored in all cases.
+
+#### populate attribute
+You can specify a populate attribute. Here you specify the method name of the method that will take over the population of the GUI when loading. Any child elements appended to the GUI element will be ignored when this attribute is set.
+
+In the XML file:
+
+    <gui rows="5" title="My GUI" populate="populateGui"/>
+
+In the code:
+
+    public void populateGui(Gui gui) {}
+
+You may set any return type you want, but the result will be ignored in all cases.
