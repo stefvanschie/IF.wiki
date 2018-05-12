@@ -6,4 +6,5 @@
       * [[Outline Pane]]
       * [[Paginated Pane]]
       * [[Custom Panes]]
+    * [[Gui Item]]
   * [[XML]]
