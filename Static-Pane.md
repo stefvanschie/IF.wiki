@@ -22,6 +22,6 @@ The element name for a Static Pane is `staticpane` so use that when you want a s
     <staticpane x="0" y="0" length="9" height="6"/>
 
 ### Optional attributes
-There is one optional attribute which is the rotation. If you want to rotate the pane, you can set the `rotate` attribute to the amount of degrees you'd like the pane to be rotated.
+There is one optional attribute which is the rotation. If you want to rotate the pane, you can set the `rotate` attribute to the amount of degrees you'd like the pane to be rotated. By default the pane has no rotation (0 degrees).
 
     <staticpane x="0" y="0" length="9" height="6" rotate="90"/>
