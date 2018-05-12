@@ -17,7 +17,7 @@ Last thing you can do with this pane is set its rotation. There are four differe
 ## XML
 Everything shown at [[Panes]] can be used on the Static Pane as well.
 
-The element name for a Static Pane is `staticpane` so use that when you want a staticpane inside your XML file.
+The element name for a Static Pane is `staticpane` so use that when you want a Static Pane inside your XML file.
 
     <staticpane x="0" y="0" length="9" height="6"/>
 
