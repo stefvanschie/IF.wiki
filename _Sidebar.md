@@ -5,4 +5,5 @@
       * [[Static Pane]]
       * [[Outline Pane]]
       * [[Paginated Pane]]
+      * [[Custom Panes]]
   * [[XML]]
