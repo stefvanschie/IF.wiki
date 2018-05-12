@@ -8,3 +8,4 @@
       * [[Custom Panes]]
     * [[GUI Item]]
   * [[XML]]
+  * [[Examples]]
