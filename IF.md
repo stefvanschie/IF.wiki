@@ -2,7 +2,7 @@ IF (Inventory Framework) is a pane-based inventory framework which allows you to
 
 ## Panes
 
-So what are panes exactly? A pane is a subsection of a GUI which can have a custom offset and length and height. A pane can cover any amount of the GUI and panes can overlap each other. In this picture below all colored areas are examples of panes.  
+So what are panes exactly? A pane is a subsection of a GUI which can have a custom offset, length and height. A pane can cover any part of the GUI and panes can overlap each other. In this picture below, all colored areas are examples of panes.  
 ![A bunch of panes](https://i.imgur.com/00kAQil.png)  
 There are two types of panes. The first one are panes which hold items, where everything inside the pane is an item in a specific slot. The second one are panes which hold other panes, and don't hold any items themselves. There are pages for every individual built-in pane, but you can also create panes yourself if you feel like the current solutions don't feed your need.
 
