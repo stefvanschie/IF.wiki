@@ -7,7 +7,9 @@ There are currently three built-in panes:
 
 However, you can create your own custom panes, which is explained on [[here|Custom Pane]]
 
-Every pane can be index in two categories a) panes that take items and b) panes that take panes.
+Every pane can be index in two categories:
+* Panes that take items
+* Panes that take panes.
 
 ### Panes that take items
 
