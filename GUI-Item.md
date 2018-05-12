@@ -13,7 +13,7 @@ And that's basically it for the non-XML section.
 ## XML
 But the XML section on the other hand, is huge.
 
-Alright let's go through this step by step. So to add an item to a pane, just add a `item` element ad a child to this pane.
+Alright let's go through this step by step. So to add an item to a pane, just add an `item` element as a child to this pane.
 
     <outlinepane x="0" y="0" length="9" height="6">
       <item/>
