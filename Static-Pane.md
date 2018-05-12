@@ -8,7 +8,7 @@ To add items to the pane, simply call addItem with the desired item and the posi
 
     pane.addItem(new GuiItem(new ItemStack(Material.STONE)), new GuiLocation(0, 0));
 
-This adds a block of stone in the top-left corner of the pane. Do note that every position is relative to the pane, so if your pane is at position (1,1) and your item is at position (0,0), your item will ultimately end up in position (1,1). If you want to know exactly how GuiItems work, check the [[Gui Item]] page.
+This adds a block of stone in the top-left corner of the pane. Do note that every position is relative to the pane, so if your pane is at position (1,1) and your item is at position (0,0), your item will ultimately end up in position (1,1). If you want to know exactly how GuiItems work, check the [[GUI Item]] page.
 
 Last thing you can do with this pane is set its rotation. There are four different rotations; 0, 90, 180, 270. These rotations are in degrees. Every rotation that is or exceeds 360 will be trimmed to fall into the bounds [0,360) (e.g. 540 becomes 180). Only panes which have the same length as height can use the rotation (this is due to how two dimensional rotations on a grid work). Each rotation is applied clockwise, if you want a counter-clockwise rotation, you'll have to calculate the amount of degrees the pane would be rotated if you went clockwise. You can set the rotation as follows:
 
