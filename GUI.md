@@ -35,7 +35,7 @@ If you want to for any particular reason, you can also get all the panes, all th
 
 ## XML
 
-If you have an XML file defined for your GUI, you can load them by calling `load` on the `Gui` class. This takes in three parameters; the main plugin class, the class you want to load the GUI into and the input stream pointing to the XML file.
+If you have an XML file defined for your GUI, you can load it by calling `load` on the `Gui` class. This takes in three parameters; the main plugin class, the class you want to load the GUI into and the input stream pointing to the XML file.
 
     Gui gui = Gui.load(plugin, this, myXMLFile);
 
