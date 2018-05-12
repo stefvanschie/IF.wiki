@@ -77,3 +77,61 @@
         <item x="0" y="0" id="arrow" onClick="forwardClick"/>
       </staticpane>
     </gui>
+## Build menu (from Building Game)
+### Code
+### XML
+    <gui title="Build menu" rows="5">
+      <staticpane x="0" y="0" length="9" height="5">
+        <item id="red_rose" x="1" y="1" field="particles" onClick="particlesClick">
+          <displayname>&aParticles</displayname>
+          <lore>
+            <line>&7Add particle effects to your build</line>
+          </lore>
+        </item>
+        <item id="hard_clay" x="3" y="1" field="floor" onClick="floorClick">
+          <displayname>&aFloor block</displayname>
+          <lore>
+            <line>&7Change the block on the floor of your plot</line>
+          </lore>
+        </item>
+        <item id="watch" x="5" y="1" field="time" onClick="timeClick">
+          <displayname>&aPlot time</displayname>
+          <lore>
+            <line>&7Change the time that your plot is viewed at</line>
+          </lore>
+        </item>
+        <item id="water_bucket" x="7" y="1" field="rain" onClick="rainClick">
+          <displayname>&aToggle rain</displayname>
+          <lore>
+            <line>&7Toggle rain on your build plot</line>
+          </lore>
+        </item>
+        <item id="feather" x="1" y="2" field="fly-speed" onClick="flySpeedClick">
+          <displayname>&aFlight speed</displayname>
+          <lore>
+            <line>&7Change the speed which you fly at</line>
+          </lore>
+        </item>
+        <item id="skull_item" damage="3" x="3" y="2" field="heads" onClick="headsClick">
+          <displayname>&aHeads</displayname>
+          <lore>
+            <line>&7Get nice heads to decorate your build</line>
+          </lore>
+        </item>
+        <item id="banner" x="5" y="2" field="banners" onClick="bannersClick">
+          <displayname>&aBanners</displayname>
+        </item>
+        <item id="sapling" x="7" y="2" field="biome" onClick="biomeClick">
+          <displayname>&aBiomes</displayname>
+          <lore>
+            <line>&7Change the biome of your plot</line>
+          </lore>
+        </item>
+        <item id="book" x="4" y="3" onClick="closeMenuClick">
+          <displayname>&aClose menu</displayname>
+          <lore>
+            <line>&7Close the options menu</line>
+          </lore>
+        </item>
+      </staticpane>
+    </gui>
