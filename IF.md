@@ -6,7 +6,7 @@ So what are panes exactly? A pane is a subsection of a GUI which can have a cust
 ![A bunch of panes](https://i.imgur.com/00kAQil.png)  
 There are two types of panes. The first one are panes which hold items, where everything inside the pane is an item in a specific slot. The second one are panes which hold other panes, and don't hold any items themselves. There are pages for every individual built-in pane, but you can also create panes yourself if you feel like the current solutions don't feed your need.
 
-So why do we use panes? The reasoning behind this design choice is that it allows you to combine different elements in any way you like. A lot of other inventory frameworks only allow for a certain type of GUI, such as a Paginated GUI, or on with buttons. By dividing each of these into panes, you can combine multiple elements in any way you like. Want to split a GUI in one with pages and one with just items? Go ahead, just make two different panes.
+So why do we use panes? The reasoning behind this design choice is that it allows you to combine different elements in any way you like. A lot of other inventory frameworks only allow for a certain type of GUI, such as a Paginated GUI, or one with buttons. By dividing each of these into panes, you can combine multiple elements in any way you like. Want to split a GUI in one with pages and one with just items? Go ahead, just make two different panes.
 
 ## XML files
 
