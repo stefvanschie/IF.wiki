@@ -5,7 +5,7 @@ There are currently three built-in panes:
 * [[Outline Pane]]
 * [[Paginated Pane]]
 
-However, you can create your own custom panes, which is explained on [[here|Custom Pane]]
+However, you can create your own custom panes, which is explained on [[here|Custom Panes]].
 
 Every pane can be index in two categories:
 * Panes that take items
