@@ -49,7 +49,7 @@ You can set the visibility of the pane, by calling `setVisible`.
 
 And you can set what should happen when someone clicks
 
-    pane.setOnClick(event -> event.getWhoClicked().sendMessage("You clicked!"));
+    pane.setOnLocalClick(event -> event.getWhoClicked().sendMessage("You clicked!"));
 
 And you can change the priority
 
@@ -86,7 +86,7 @@ You can also specify an onClick attribute. Here you can specify the method name 
 
 In the XML file:
 
-    <staticpane x="0" y="0" length="9" height= "6" onClick="paneClick"/>
+    <staticpane x="0" y="0" length="9" height= "6" onLocalClick="paneClick"/>
 
 In the code:
 
