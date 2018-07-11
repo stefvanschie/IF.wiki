@@ -9,3 +9,4 @@
     * [[GUI Item]]
   * [[XML]]
   * [[Examples]]
+  * [[Updating from previous versions]]
