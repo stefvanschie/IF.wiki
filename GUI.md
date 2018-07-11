@@ -20,12 +20,15 @@ If you make any change to any part of the GUI, you'll have to update it. You can
 
     gui.update();
 
-You can specify what will happen when a player clicks on the GUI and what happens when you close it. You can do so by calling `setOnClick` and `setOnClose`. Both take in a [Consumer](https://docs.oracle.com/javase/10/docs/api/java/util/function/Consumer.html) with an [InventoryClickEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryClickEvent.html) and an [InventoryCloseEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryCloseEvent.html) respectively.
+You can specify what will happen when a player clicks on the GUI and what happens when you close it. You can do so by calling `setOnLocalClick`, `setOnGlobalClick` and `setOnClose`. Both take in a [Consumer](https://docs.oracle.com/javase/10/docs/api/java/util/function/Consumer.html) with an [InventoryClickEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryClickEvent.html) and an [InventoryCloseEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryCloseEvent.html) respectively.
 
-    gui.setOnClick(event -> {});
+    gui.setOnLocalClick(event -> {});
+    gui.setOnGlobalClick(event -> {});
     gui.setOnClose(event -> {});
 
 Don't use these methods for click events on single items; there are much easier ways of doing this that'll be explained later.
+
+The difference between the local click and the global click is that the local click will only be called when the top inventory part is being clicked in. The global click will be called if a click was detected in the bottom part of the inventory.
 
 If you want to for any particular reason, you can also get all the panes, all the items and the inventory itself from the GUI.
 
