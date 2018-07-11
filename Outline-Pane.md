@@ -21,6 +21,11 @@ If you want to change the orientation of the pane as described in the first para
 
 This changes the orientation to `VERTICAL`.
 
+You can also flip the items in the pane horizontally or vertically or both at the same time. When flipping the items horizontally all items are moved along the x-axis and when flipping the items vertically all items are moved along the y-axis. You can flip the pane horizontally and vertically respectively as follows:
+
+    pane.flipHorizontally(true);
+    pane.flipVertically(true);
+
 Just like the [[Static Pane]] the Outline Pane can also have a rotation, which works exactly the same. There are four different rotations; 0, 90, 180, 270. These rotations are in degrees. Every rotation that is or exceeds 360 will be trimmed to fall into the bounds [0,360) (e.g. 540 becomes 180). Only panes which have the same length as height can use the rotation (this is due to how two dimensional rotations on a grid work). Each rotation is applied clockwise, if you want a counter-clockwise rotation, you'll have to calculate the amount of degrees the pane would be rotated if you went clockwise. You can set the rotation as follows:
 
     pane.setRotation(90);
@@ -50,6 +55,11 @@ The element name for an Outline Pane is `outlinepane` so use that when you want 
 First of all, you can set the orientation of the pane by setting the `orientation` attribute to either `HORIZONTAL` or `VERTICAL` (case doesn't matter). By default the orientation is `HORIZONTAL`.
 
     <outlinepane x="0" y="0" length="9" height="6" orientation="vertical"/>
+
+You can flip the pane horizontally and/or vertically by adding the following attributes to your pane:
+
+    <outlinepane x="0" y="0" length="9" height="6" flipHorizontally="true"/>
+    <outlinepane x="0" y="0" length="9" height="6" flipVertically="true"/>
 
 You can also set the rotation in the same way as with the [[Static Pane]] by adding the `rotate` attribute to the pane with the amount of degrees as value. By default the pane has no rotation (0 degrees).
 
