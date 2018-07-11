@@ -8,7 +8,12 @@ To add items to the pane, simply call addItem with the desired item and the posi
 
     pane.addItem(new GuiItem(new ItemStack(Material.STONE)), new GuiLocation(0, 0));
 
-This adds a block of stone in the top-left corner of the pane. Do note that every position is relative to the pane, so if your pane is at position (1,1) and your item is at position (0,0), your item will ultimately end up in position (1,1). If you want to know exactly how GuiItems work, check the [[GUI Item]] page.
+This adds a block of stone in the top-left corner of the pane. Do note that every position is relative to the pane, so if your pane is at position (1,1) and your item is at position (0,0), your item will ultimately end up in position (1,1). If you want to know exactly how GUI items work, check the [[GUI Item]] page.
+
+You can also flip the items in the pane horizontally or vertically or both at the same time. When flipping the items horizontally all items are moved along the x-axis and when flipping the items vertically all items are moved along the y-axis. You can flip the pane horizontally and vertically respectively as follows:
+
+    pane.flipHorizontally(true);
+    pane.flipVertically(true);
 
 Last thing you can do with this pane is set its rotation. There are four different rotations; 0, 90, 180, 270. These rotations are in degrees. Every rotation that is or exceeds 360 will be trimmed to fall into the bounds [0,360) (e.g. 540 becomes 180). Only panes which have the same length as height can use the rotation (this is due to how two dimensional rotations on a grid work). Each rotation is applied clockwise, if you want a counter-clockwise rotation, you'll have to calculate the amount of degrees the pane would be rotated if you went clockwise. You can set the rotation as follows:
 
@@ -22,6 +27,11 @@ The element name for a Static Pane is `staticpane` so use that when you want a S
     <staticpane x="0" y="0" length="9" height="6"/>
 
 ### Optional attributes
-There is one optional attribute which is the rotation. If you want to rotate the pane, you can set the `rotate` attribute to the amount of degrees you'd like the pane to be rotated. By default the pane has no rotation (0 degrees).
+You can flip the pane horizontally and/or vertically by adding the following attributes to your pane:
+
+    <staticpane x="0" y="0" length="9" height="6" flipHorizontally="true"/>
+    <staticpane x="0" y="0" length="9" height="6" flipVertically="true"/>
+
+You can also set another optional attribute which is the rotation. If you want to rotate the pane, you can set the `rotate` attribute to the amount of degrees you'd like the pane to be rotated. By default the pane has no rotation (0 degrees).
 
     <staticpane x="0" y="0" length="9" height="6" rotate="90"/>
