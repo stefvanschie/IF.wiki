@@ -51,6 +51,10 @@ The element name for an Outline Pane is `outlinepane` so use that when you want 
 
     <outlinepane x="0" y="0" length="9" height="6"/>
 
+In case you want to skip a slot when adding items, you can add the following element to keep that slot empty.
+
+    <empty/>
+
 ### Optional attributes
 First of all, you can set the orientation of the pane by setting the `orientation` attribute to either `HORIZONTAL` or `VERTICAL` (case doesn't matter). By default the orientation is `HORIZONTAL`.
 
