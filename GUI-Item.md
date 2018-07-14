@@ -129,7 +129,7 @@ Obviously this is quite a waste. That's why there are properties. Properties are
       </properties>
     </item>
 
-As you can see we can specify a property and give it a value, in our case 0.1 and 0.2. We can specify a type for the property, in this case `float`. There are ninedifferent types.
+As you can see we can specify a property and give it a value, in our case 0.1 and 0.2. We can specify a type for the property, in this case `float`. There are nine different types.
 * byte
 * short
 * integer
