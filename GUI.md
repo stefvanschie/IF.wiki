@@ -70,12 +70,26 @@ In the code:
 
     Gui gui; //this field will get initialized with the gui
 
-#### onClick attribute
-You can also specify an onClick attribute. Here you can specify the method name of the method that will be called once someone has clicked on the GUI.
+#### onLocalClick attribute
+You can also specify an onLocalClick attribute. Here you can specify the method name of the method that will be called once someone has clicked on the GUI.
 
 In the XML file:
 
-    <gui rows="5" title="My GUI" onClick="guiClick"/>
+    <gui rows="5" title="My GUI" onLocalClick="guiClick"/>
+
+In the code:
+
+    public void guiClick(InventoryClickEvent event) {}
+
+The `InventoryClickEvent` parameter is optional.  
+You may set any return type you want, but the result will be ignored in all cases.
+
+#### onGlobalClick attribute
+This is similar to the onLocalClick attribute, but now the method will only get called when someone clicks in the bottom half of the Gui (the player inventory and the hotbar).
+
+In the XML file:
+
+    <gui rows="5" title="My GUI" onGlobalClick="guiClick"/>
 
 In the code:
 
