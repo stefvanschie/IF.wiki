@@ -22,7 +22,7 @@ Alright now we'll be adding a new method to add one of our items and make it add
 
 This will add the item somewhere randomly in our pane (it is possible for one item to override the other, but we'll just keep that in this tutorial). That's what we'll be leaving it at in terms of our own custom functionality for this tutorial, however you can of course add tons of methods to this to do whatever you like.
 
-Now we need to tell how to render this array of items. Go over to your `display` method and remove the super call. Now we'll be adding the items in the correct spot in the provided inventory. Keep a few things in mind though: any item that is invisible, should not be rendered; any item that is air, should not be rendered; any item outside the GUI, should not be rendered.
+Now we need to tell how to render this array of items. Go over to your `display` method and remove the super call. Now we'll be adding the items in the correct spot in the provided inventory. Keep a few things in mind though: any item that is invisible, should not be rendered and any item outside the GUI, should not be rendered.
 
 Alright, so we want to start by looping over every item we have in our array while remembering the index it had.
 
@@ -34,7 +34,7 @@ Inside of here we want to get the item and check whether the item is okay accord
 
     GuiItem item = items[i];
 
-    if (item == null || !item.isVisible() || item.getItem().getType() == Material.AIR)
+    if (item == null || !item.isVisible())
       continue;
 
 Now we want to calculate the correct x and y coordinates based on our index, which we can do by using division and the modulo operator.
