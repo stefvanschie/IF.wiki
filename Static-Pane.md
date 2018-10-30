@@ -10,6 +10,8 @@ To add items to the pane, simply call addItem with the desired item and the posi
 
 This adds a block of stone in the top-left corner of the pane. Do note that every position is relative to the pane, so if your pane is at position (1,1) and your item is at position (0,0), your item will ultimately end up in position (1,1). If you want to know exactly how GUI items work, check the [[GUI Item]] page.
 
+You can fill the entire pane by using the `fillWith` method. This will fill every empty spot with the specified ItemStack.
+
 You can also flip the items in the pane horizontally or vertically or both at the same time. When flipping the items horizontally all items are moved along the x-axis and when flipping the items vertically all items are moved along the y-axis. You can flip the pane horizontally and vertically respectively as follows:
 
     pane.flipHorizontally(true);
