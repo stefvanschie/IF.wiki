@@ -16,6 +16,8 @@ You can also set the page the pane should be showing by simply calling `setPage`
 
     pane.setPage(1);
 
+If you don't need control about each individual pane inside the paginated pane, you can make use of the `populateWithItemStacks` and `populateWithNames` methods. The `populateWithItemStacks` method will fill the entire pane with the items passed, adding pages when needed. The `populateWithNames` will fill the entire pane with the same material, but will add the specified name to each ItemStack as presented in the list. It will fill the pane with the same amount of items as there are names in the list passed.
+
 ## XML
 Everything shown at [[Panes]] can be used on the Paginated Pane as well.
 
