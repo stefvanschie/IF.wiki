@@ -2,77 +2,78 @@ The outline pane is by far the most advanced pane included in this framework. Th
 You can also set the orientation to `VERTICAL`. The items will still start in the top-left corner, but instead of going to the right, the items will now first go down and once the end of the pane is reached, they'll be added on the next column on the top side. There are different parameters that might alter this basic principle, but these are explained below.
 
 To create an Outline Pane simply call the constructor for it:
-
-    OutlinePane pane = new OutlinePane(new GuiLocation(0, 0), 9, 6);
-
+```java
+OutlinePane pane = new OutlinePane(0, 0, 9, 6);
+```
 To add items simply call addItem with the desired item:
-
-    pane.addItem(new GuiItem(new ItemStack(Material.STONE)));
-
+```java
+pane.addItem(new GuiItem(new ItemStack(Material.STONE)));
+```
 This will add the item as last in the list. You can however also insert items at a specific index, like so:
-
-    pane.insertItem(new GuiItem(new ItemStack(Material.STONE)), 1);
-
+```java
+pane.insertItem(new GuiItem(new ItemStack(Material.STONE)), 1);
+```
 This inserts the item in the first index of the list (second element). Now this item will be shown as the second one.
 
 If you want to change the orientation of the pane as described in the first paragraph, you can call `setOrientation` with the preferred orientation:
-
-    pane.setOrientation(OutlinePane.Orientation.VERTICAL);
-
+```java
+pane.setOrientation(OutlinePane.Orientation.VERTICAL);
+```
 This changes the orientation to `VERTICAL`.
 
 You can also flip the items in the pane horizontally or vertically or both at the same time. When flipping the items horizontally all items are moved along the x-axis and when flipping the items vertically all items are moved along the y-axis. You can flip the pane horizontally and vertically respectively as follows:
-
-    pane.flipHorizontally(true);
-    pane.flipVertically(true);
-
+```java
+pane.flipHorizontally(true);
+pane.flipVertically(true);
+```
 Just like the [[Static Pane]] the Outline Pane can also have a rotation, which works exactly the same. There are four different rotations; 0, 90, 180, 270. These rotations are in degrees. Every rotation that is or exceeds 360 will be trimmed to fall into the bounds [0,360) (e.g. 540 becomes 180). Only panes which have the same length as height can use the rotation (this is due to how two dimensional rotations on a grid work). Each rotation is applied clockwise, if you want a counter-clockwise rotation, you'll have to calculate the amount of degrees the pane would be rotated if you went clockwise. You can set the rotation as follows:
-
-    pane.setRotation(90);
-
+```java
+pane.setRotation(90);
+```
 This will have set the rotation of the pane to ninety degrees.
 
 You can also specify a gap for the pane. A gap is the amount of empty spots in between each item. If you set the gap to one, in between every item there will be one empty spot, with a gap of two, two empty spots, etc. Note that empty spots also wrap around the pane, e.g. if you have an item on the right side of one row/column, an empty spot will appear on the left/top side of the next row/column. A too large gap, or too much items may result in the items potentially going outside of the pane. Any items that would go outside the pane will be ignored. To set the gap, simply call `setGap`, like so:
-
-    pane.setGap(1);
-
+```java
+pane.setGap(1);
+```
 Now there will be one empty spot in between every item.
 
 Last of all you can also make the items repeat until the pane is full. If you, for example, have three items, only these three items will be shown. However if you set the pane to repeat, once the last item is inside the pane, the first item will be added to the pane again after the third, continuing the cycle until the pane is full. To set repeat on/off, simply call `setRepeat`.
-
-    pane.setRepeat(true);
-
+```java
+pane.setRepeat(true);
+```
 Now the items in the pane will repeat for the entire pane's size.
 
 ## XML
 Everything shown at [[Panes]] can be used on the Static Pane as well.
 
 The element name for an Outline Pane is `outlinepane` so use that when you want an Outline Pane inside your XML file.
-
-    <outlinepane x="0" y="0" length="9" height="6"/>
-
+```xml
+<outlinepane x="0" y="0" length="9" height="6"/>
+```
 In case you want to skip a slot when adding items, you can add the following element to keep that slot empty.
-
-    <empty/>
-
+```xml
+<empty/>
+```
 ### Optional attributes
 First of all, you can set the orientation of the pane by setting the `orientation` attribute to either `HORIZONTAL` or `VERTICAL` (case doesn't matter). By default the orientation is `HORIZONTAL`.
-
-    <outlinepane x="0" y="0" length="9" height="6" orientation="vertical"/>
-
+```xml
+<outlinepane x="0" y="0" length="9" height="6" orientation="vertical"/>
+```
 You can flip the pane horizontally and/or vertically by adding the following attributes to your pane:
-
-    <outlinepane x="0" y="0" length="9" height="6" flipHorizontally="true"/>
-    <outlinepane x="0" y="0" length="9" height="6" flipVertically="true"/>
-
+```xml
+<outlinepane x="0" y="0" length="9" height="6" flipHorizontally="true"/>
+<outlinepane x="0" y="0" length="9" height="6" flipVertically="true"/>
+```
 You can also set the rotation in the same way as with the [[Static Pane]] by adding the `rotate` attribute to the pane with the amount of degrees as value. By default the pane has no rotation (0 degrees).
-
-    <outlinepane x="0" y="0" length="9" height="6" rotation="90"/>
-
+```xml
+<outlinepane x="0" y="0" length="9" height="6" rotation="90"/>
+```
 Next you can set the gap to any value by specifying the `gap` attribute with the amount of empty spots you want in between each item.
-
-    <outlinepane x="0" y="0" length="9" height="6" gap="1"/>
-
+```xml
+<outlinepane x="0" y="0" length="9" height="6" gap="1"/>
+```
 Last of all, you can set repeat on/off by adding the `repeat` attribute and providing either `true` or `false` as the value.
-
-    <outlinepane x="0" y="0" length="9" height="6" repeat="true"/>
+```xml
+<outlinepane x="0" y="0" length="9" height="6" repeat="true"/>
+```
