@@ -7,7 +7,7 @@ There are currently three built-in panes:
 
 However, you can create your own custom panes, which is explained on [[here|Custom Panes]].
 
-Every pane can be index in two categories:
+Every pane can be indexed in two categories:
 * Panes that take items
 * Panes that take panes.
 
@@ -38,60 +38,67 @@ There are six priorities, based on the EventPriority from Bukkit's system:
 Monitor should not be used in production and only to test things.
 
 To create a pane, simply call the constructor of the pane with the necessary parameters. As an example we'll be using StaticPane, but you can substitute this for any pane.
-
-    StaticPane pane = new StaticPane(new GuiLocation(0, 0), 9, 6, Pane.Priority.HIGH);
-
+```java
+StaticPane pane = new StaticPane(0, 0, 9, 6, Pane.Priority.HIGH);
+```
 This will create a pane which starts in the top-left corner, has a length of nine and a width of six and a high priority. The priority parameter is optional.
 
 You can set the visibility of the pane, by calling `setVisible`.
-
-    pane.setVisible(false); //sets the pane to invisible
-
+```java
+pane.setVisible(false); //sets the pane to invisible
+```
 And you can set what should happen when someone clicks
-
-    pane.setOnLocalClick(event -> event.getWhoClicked().sendMessage("You clicked!"));
-
+```java
+pane.setOnLocalClick(event -> event.getWhoClicked().sendMessage("You clicked!"));
+```
 And you can change the priority
-
-    pane.setPriority(Pane.Priority.LOW); //sets the priority to low
-
+```java
+pane.setPriority(Pane.Priority.LOW); //sets the priority to low
+```
 Any changes done on the pane will only be applied after you call `update` on the underlying GUI.
 
 To add the pane to the GUI, call `addPane` on the GUI.
-
-    gui.addPane(pane);
+```java
+gui.addPane(pane);
+```
 ## XML
 Again, we'll be using StaticPane as an example, but you can switch these out for any pane. To add a pane, add the pane element to the GUI element.
-
-    <staticpane/>
-
-You are required to assign the x, y, length and height attributes to the pane in order for it to work, like so
-
-    <staticpane x="0" y="0" length="9" height="6"/>
-
+```xml
+<staticpane/>
+```
+You are required to assign the length and height attributes to the pane in order for it to work, like so
+```xml
+<staticpane length="9" height="6"/>
+```
 ### Optional attributes
+#### x and y attributes
+The `x` and `y` attributes denote where the pane should be placed. Some panes, such as the [[masonry pane|Masonry Pane]] decide this themselves and will override them. If these attributes are not specified, the pane will take a default of 0 for both coordinates.
+```xml
+<staticpane x="0" y="0" length="9" height="6"/>
+```
+
 #### field attribute
 You can specify several optional attributes to the pane element. The first one is field. With field you can specify a field name in your code which should be initialized with the pane once it is loading.
 
 In the XML file:
-
-    <staticpane x="0" y="0" length="9" height="6" field="pane"/>
-
+```xml
+<staticpane x="0" y="0" length="9" height="6" field="pane"/>
+```
 In the code:
-
-    StaticPane pane; //this field will get initialized with the pane
-
-#### onClick attribute
-You can also specify an onClick attribute. Here you can specify the method name of the method that will be called once someone has clicked on the pane.
+```java
+StaticPane pane; //this field will get initialized with the pane
+```
+#### onLocalClick attribute
+You can also specify an onLocalClick attribute. Here you can specify the method name of the method that will be called once someone has clicked on the pane.
 
 In the XML file:
-
-    <staticpane x="0" y="0" length="9" height= "6" onLocalClick="paneClick"/>
-
+```xml
+<staticpane x="0" y="0" length="9" height= "6" onLocalClick="paneClick"/>
+```
 In the code:
-
-    public void paneClick(InventoryClickEvent event) {}
-
+```java
+public void paneClick(InventoryClickEvent event) {}
+```
 The InventoryClickEvent parameter is optional.
 You may set any return type you want, but the result will be ignored in all cases.
 
@@ -99,25 +106,26 @@ You may set any return type you want, but the result will be ignored in all case
 You can specify a populate attribute. Here you specify the method name of the method that will take over the population of the pane when loading. Any child elements appended to the pane element will be ignored when this attribute is set.
 
 In the XML file:
-
-    <staticpane x="0" y="0" length="9" height="6" populate="populatePane"/>
-
+```xml
+<staticpane x="0" y="0" length="9" height="6" populate="populatePane"/>
+```
 In the code:
-
-    public void populatePane(StaticPane paane) {}
-
+```java
+public void populatePane(StaticPane paane) {}
+```
 You may set any return type you want, but the result will be ignored in all cases.
 
 #### priority attribute
 You can set the priority of the pane with the priority attribute. The priority value has to be in all uppercase. By default this is `NORMAL`.
 
 In the XML file:
-
-    <staticpane x="0" y="0" length="9" height="6" priority="LOW"/>
-
+```xml
+<staticpane x="0" y="0" length="9" height="6" priority="LOW"/>
+```
 #### visible attribute
 You can set the pane to visible/invisible by adding this attribute. The default value is `true`.
 
 In the XML file:
-
-    <staticpane x="0" y="0" length="9" height="6" visible="false"/>
+```xml
+<staticpane x="0" y="0" length="9" height="6" visible="false"/>
+```
