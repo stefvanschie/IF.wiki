@@ -3,3 +3,7 @@ Here's a list of API breaking changes which have been introduced which requires 
 ## 0.2.0
 
 Every XML attribute previously called `onClick` now needs to be called `onLocalClick`. Also all method calls previously named `setOnClick` have been renamed to `setOnLocalClick`.
+
+## 0.3.0
+
+GuiLocation is completely removed. All instances where this class was used are now replaced by constructors which take in two integers, instead of one GuiLocation. Pane has been moved from `pane.util` to `pane`. x and y for panes are no longer mandatory; while currently existing code continues to work, you might want to change your custom panes to accept this behavior as well. Custom panes that are flippable, orientable or rotatable can now use the provided interfaces for this.
