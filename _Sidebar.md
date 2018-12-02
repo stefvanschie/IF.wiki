@@ -5,6 +5,7 @@
       * [[Static Pane]]
       * [[Outline Pane]]
       * [[Paginated Pane]]
+      * [[Masonry Pane]]
       * [[Custom Panes]]
     * [[GUI Item]]
   * [[XML]]
