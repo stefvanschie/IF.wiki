@@ -1,9 +1,10 @@
 As partially explained on the [[IF]] page, panes are subsections of a GUI which displays its items in a certain way. There can be any amount of panes inside a GUI.
 
-There are currently three built-in panes:
+There are currently four built-in panes:
 * [[Static Pane]]
 * [[Outline Pane]]
 * [[Paginated Pane]]
+* [[Masonry Pane]]
 
 However, you can create your own custom panes, which is explained on [[here|Custom Panes]].
 
