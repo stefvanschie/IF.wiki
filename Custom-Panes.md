@@ -10,7 +10,7 @@ So we'll need to be storing the items somewhere when you add them to the pane, s
 ```java
 final GuiItem[] items;
 ```
-Alright, so now we need to initialize the pane when we create a new Random Pane, so go to the constructor and underneath the super call (if your IDE hasn't generated this, it needs to be there, and get a better IDE) initialize the array with the size of the pane. The size of the pane is equal to the length multiplied with the height.
+Alright, so now we need to initialize the pane when we create a new Random Pane, so go to the constructor and underneath the super call (if your IDE hasn't generated this, it needs to be there) initialize the array with the size of the pane. The size of the pane is equal to the length multiplied with the height.
 ```java
 items = new GuiItem[length * height];
 ```
