@@ -118,12 +118,12 @@ public void flightSpeed3(InventoryClickEvent event) {
 ```
 Obviously this is quite a waste. That's why there are properties. Properties are additional parameters that will be send when someone clicks and are defined in the GUI. With these properties you can make one universal method for all your flight speeds and define in the XML file what the value should be. So let's take a look at our properties in the XML file.
 ```xml
-<item id="stone">
+<item id="stone" onClick="flightSpeed">
   <properties>
     <property type="float">0.1</property>
   </properties>
 </item>
-<item id="stone">
+<item id="stone" onClick="flightSpeed">
   <properties>
     <property type="float">0.2</property>
   </properties>
