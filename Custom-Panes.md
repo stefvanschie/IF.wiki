@@ -51,7 +51,7 @@ if (x + paneOffsetX > 9 || y + paneOffsetY > inventory.getSize() / 9) {
 ```
 Now since we've met all criteria, we can set the item in the pane.
 ```java
-inventory.setItem((start.getX() + x + paneOffsetX) * 9 + start.getY() + y + paneOffsetY, item.getItem());
+inventory.setItem((start.getX() + x + paneOffsetX) * getLength() + start.getY() + y + paneOffsetY, item.getItem());
 ```
 Alright, now we're done for the display part, now we need to go over to click handling. So go to the `click` method and remove the super call. Now inside the `click` method you have to do the same thing as in the `display` method, but in reverse to get the actual index. However since we're storing our items in a one dimensional array, this will be easier.
 
