@@ -17,7 +17,7 @@ This inserts the item in the first index of the list (second element). Now this 
 
 If you want to change the orientation of the pane as described in the first paragraph, you can call `setOrientation` with the preferred orientation:
 ```java
-pane.setOrientation(OutlinePane.Orientation.VERTICAL);
+pane.setOrientation(Orientable.Orientation.VERTICAL);
 ```
 This changes the orientation to `VERTICAL`.
 
