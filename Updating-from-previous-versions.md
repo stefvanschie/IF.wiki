@@ -11,3 +11,8 @@ GuiLocation is completely removed. All instances where this class was used are n
 ## 0.3.2
 
 Every pane now needs a clear method. This method should clear any panes/items added to the pane. If your pane doesn't have items/panes, you can simply keep this method empty.
+
+## 0.4.0
+
+The display and click methods have been updated with the display method having an additional Gui and PlayerInventory parameter and the click method having an additional Gui parameter.
+Inside Gui, onLocalClick was renamed to onTopClick with the same holding true for XML. Inside the panes onLocalClick was changed to onClick, same for XML.
