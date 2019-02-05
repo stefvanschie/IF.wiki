@@ -10,6 +10,8 @@ Gui gui = new Gui(plugin, 5, "My GUI");
 ```
 This will create a GUI with 5 rows and a title saying "My GUI".
 
+Keep in mind that this is the amount of rows present in the top-half of the inventory, the four rows in the bottom part are not included into the count needed to specify in the constructor parameters.
+
 If you want to change the amount of rows or the title later, you can call `setRows` and `setTitle` respectively.
 
 > Every method called on a GUI or pane requires you to update the GUI manually. These two methods are an exception however. Due to technical reasons, these two methods will cause an update by themselves. If possible, call these methods last in a chain as you don't have to update the GUI again.
