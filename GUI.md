@@ -71,12 +71,26 @@ In the code:
 ```java
 Gui gui; //this field will get initialized with the gui
 ```
-#### onLocalClick attribute
-You can also specify an onLocalClick attribute. Here you can specify the method name of the method that will be called once someone has clicked on the GUI.
+#### onTopClick attribute
+You can also specify an onTopClick attribute. Here you can specify the method name of the method that will be called once someone has clicked on the top-half of the GUI.
 
 In the XML file:
 ```xml
-<gui rows="5" title="My GUI" onLocalClick="guiClick"/>
+<gui rows="5" title="My GUI" onTopClick="guiClick"/>
+```
+In the code:
+```java
+public void guiClick(InventoryClickEvent event) {}
+```
+The `InventoryClickEvent` parameter is optional.  
+You may set any return type you want, but the result will be ignored in all cases.
+
+#### onBottomClick attribute
+You can also specify an onBottomClick attribute. Here you can specify the method name of the method that will be called once someone has clicked on the bottom-half of the GUI.
+
+In the XML file:
+```xml
+<gui rows="5" title="My GUI" onBottomClick="guiClick"/>
 ```
 In the code:
 ```java
