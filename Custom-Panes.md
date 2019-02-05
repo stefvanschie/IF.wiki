@@ -53,6 +53,31 @@ Now since we've met all criteria, we can set the item in the pane.
 ```java
 inventory.setItem((start.getX() + x + paneOffsetX) * getLength() + start.getY() + y + paneOffsetY, item.getItem());
 ```
+However, our pane can also extend beyond the initial given inventory into the bottom-half of the GUI, which is represented by the PlayerInventory. First we have to check if our final y coordinate extends beyond the initial size of the GUI:
+```java
+if (start.getY() + y + paneOffsetY >= gui.getRows()) {
+
+}
+```
+You can attach an else-block to this and put the statement we wrote before into there, since if we do not go into the bottom-half we can put it into the normal inventory.
+
+Inside the if block we will first need to call the following:
+```java
+gui.setState(Gui.State.BOTTOM);
+```
+This let's our GUI know that we're going into the bottom-half and it will now cache and clear player inventories correctly for us. Do **not** call `gui.setState(Gui.State.TOP)` when you put something in the top-half of the inventory, however. The library will take care of ensuring the top state.
+
+Now, sadly for us, the numbering in the bottom-half of the inventory is a little bit more difficult to work with. The first row is the hotbar with row 1-3 being the inventory of the player from top to bottom. First we're going to check if our intended position is in the bottom area:
+```java
+if (start.getY() + y + paneOffsetY == gui.getRows() + 3) {
+
+} else {
+
+}
+```
+In the if block we can then put our item in the inventory at the following coordinates: `start.getX() + x + paneOffsetX`. Since the y is 0 here, we can ignore that part entirely.
+In the else statement we can calculate the correct position as follows: `(((start.getY() + y + paneOffsetY) - gui.getRows()) + 1) * 9 + (start.getX() + x + paneOffsetX)`
+
 Alright, now we're done for the display part, now we need to go over to click handling. So go to the `click` method and remove the super call. Now inside the `click` method you have to do the same thing as in the `display` method, but in reverse to get the actual index. However since we're storing our items in a one dimensional array, this will be easier.
 
 So first we want to get the length and height we'll be working with. So just take the minimum of both the maximum value and our own value.
@@ -67,6 +92,22 @@ int slot = event.getSlot();
 int x = (slot % 9) - start.getX() - paneOffsetX;
 int y = (slot / 9) - start.getY() - paneOffsetY;
 ```
+Of course, this is more difficult for the bottom-half GUI, so let's go through that. First we have to check if we have clicked in the bottom area which we can do as follows:
+```java
+if (event.getView().getInventory(event.getRawSlot()).equals(event.getView().getBottomInventory())) {
+
+} else {
+
+}
+```
+The code we just made for our x and y can be put inside the else clause. In the if clause we want to calculate the x exactly the same, however the y will be slightly different: `((slot / 9) + gui.getRows() - 1) - getY() - paneOffsetY`. Now we're almost done, but we do to the numbering system we still need to verify that we're not in the hotbar (since the above computation fails for the hotbar). To do so we implement the following check:
+```java
+if (slot / 9 == 0) {
+
+}
+```
+Inside there we will recalculate the y entirely, with the following expression: `(gui.getRows() + 3) - getY() - paneOffsetY`. And that should be it to accommodate for the bottom-half GUI.
+
 Now that we have the x and y we can check to see if it's inside our pane. If it isn't we can return false to indicate that we haven't processed any click events.
 ```java
 if (x < 0 || x > length || y < 0 || y > height) {
