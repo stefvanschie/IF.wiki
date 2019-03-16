@@ -10,6 +10,7 @@
     * Components
       * [[Percentage Bar]]
       * [[Label]]
+      * [[Cycle Button]]
     * [[GUI Item]]
   * [[XML]]
   * [[Examples]]
