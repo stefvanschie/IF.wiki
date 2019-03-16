@@ -7,6 +7,8 @@
       * [[Paginated Pane]]
       * [[Masonry Pane]]
       * [[Custom Panes]]
+    * Components
+      * [[Percentage Bar]]
     * [[GUI Item]]
   * [[XML]]
   * [[Examples]]
