@@ -9,6 +9,7 @@
       * [[Custom Panes]]
     * Components
       * [[Percentage Bar]]
+      * [[Label]]
     * [[GUI Item]]
   * [[XML]]
   * [[Examples]]
