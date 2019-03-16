@@ -6,11 +6,21 @@ There are currently four built-in panes:
 * [[Paginated Pane]]
 * [[Masonry Pane]]
 
+And five built-in UI elements:
+* [[Percentage Bar]]
+* [[Label]]
+* [[Cycle Button]]
+* [[Toggle Button]]
+* [[Slider]]
+
+UI elements are also considered panes as far as the framework is concerned.
+
 However, you can create your own custom panes, which is explained on [[here|Custom Panes]].
 
-Every pane can be indexed in two categories:
+Every pane can be indexed in three categories:
 * Panes that take items
-* Panes that take panes.
+* Panes that take panes
+* Panes that don't take anything
 
 ### Panes that take items
 
@@ -19,6 +29,10 @@ A pane that takes items will render these items based on the properties of the p
 ### Panes that take panes
 
 A panes that takes panes will render each pane relative to its own position. You can nest these panes as far as you want.
+
+### Panes that don't take anything
+
+These panes work by themselves and are all UI elements. They use a built-in style for display and don't require any items or other panes for them to function.
 
 ---
 
