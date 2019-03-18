@@ -10,6 +10,7 @@
     * Components
       * [[Percentage Bar]]
       * [[Label]]
+        * [[Font]]
       * [[Cycle Button]]
       * [[Toggle Button]]
       * [[Slider]]
