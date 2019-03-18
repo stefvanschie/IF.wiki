@@ -11,6 +11,7 @@
       * [[Percentage Bar]]
       * [[Label]]
       * [[Cycle Button]]
+      * [[Toggle Button]]
     * [[GUI Item]]
   * [[XML]]
   * [[Examples]]
