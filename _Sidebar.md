@@ -12,6 +12,7 @@
       * [[Label]]
       * [[Cycle Button]]
       * [[Toggle Button]]
+      * [[Slider]]
     * [[GUI Item]]
   * [[XML]]
   * [[Examples]]
