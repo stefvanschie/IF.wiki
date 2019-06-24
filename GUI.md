@@ -27,11 +27,12 @@ You can specify what will happen when a player clicks on the GUI and what happen
 gui.setOnTopClick(event -> {});
 gui.setOnBottomClick(event -> {});
 gui.setOnGlobalClick(event -> {});
+gui.setOnOutsideClick(event -> {});
 gui.setOnClose(event -> {});
 ```
 Don't use these methods for click events on single items; there are much easier ways of doing this that'll be explained later.
 
-The difference between the different clicks is as follows. Top and bottom will only be called when a player clicks in the top-half/bottom-half of the inventory respectively. Global click will always fire regardless of the pane in which you click.
+The difference between the different clicks is as follows. Top and bottom will only be called when a player clicks in the top-half/bottom-half of the inventory respectively. Global click will fire as long as you click inside the inventory. Outside click will fire when you clicked outside of the inventory.
 
 If you want to for any particular reason, you can also get all the panes, all the items and the inventory itself from the GUI.
 ```java
