@@ -56,7 +56,7 @@ To create a pane, simply call the constructor of the pane with the necessary par
 ```java
 StaticPane pane = new StaticPane(0, 0, 9, 6, Pane.Priority.HIGH);
 ```
-This will create a pane which starts in the top-left corner, has a length of nine and a width of six and a high priority. The priority parameter is optional.
+This will create a pane which starts in the top-left corner, has a length of nine and a height of six and a high priority. The priority parameter is optional.
 
 You can set the visibility of the pane, by calling `setVisible`.
 ```java
