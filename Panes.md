@@ -41,7 +41,7 @@ Each pane also has a length and a height. The length is the amount of slots the 
 
 For every pane you can also set it to visible/invisible, where when it is invisible, it will not render. You can also set a click property which will be called whenever someone clicks on the pane.
 
-A pane also has a priority which determines when it should be rendered. Panes with a low priority will render first and panes with a high priority will render last. This allows you to, for example, create backgrounds for your GUIs.
+Panes may overlap (parts) of other panes. With this you can, for example, create backgrounds for you GUIs. To ensure panes are rendered like you want, each pane has a priority assigned to it. Panes with a low priority will render first and panes with a high priority will render last.
 
 There are six priorities, based on the EventPriority from Bukkit's system:
 * Lowest
