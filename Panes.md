@@ -118,6 +118,7 @@ In the code:
 ```java
 public void paneClick(InventoryClickEvent event) {}
 ```
+The method specified needs to be public.
 The InventoryClickEvent parameter is optional.
 You may set any return type you want, but the result will be ignored in all cases.
 
