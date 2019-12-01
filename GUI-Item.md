@@ -62,6 +62,7 @@ And in the code:
 ```java
 public void itemClick(InventoryClickEvent event) {}
 ```
+The method specified needs to be public.
 The return type can be anything you want, but the result will be discarded.
 The InventoryClickEvent parameter is optional.
 ### Optional children
