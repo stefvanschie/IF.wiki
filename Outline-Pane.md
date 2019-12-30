@@ -38,11 +38,24 @@ pane.setGap(1);
 ```
 Now there will be one empty spot in between every item.
 
-Last of all you can also make the items repeat until the pane is full. If you, for example, have three items, only these three items will be shown. However if you set the pane to repeat, once the last item is inside the pane, the first item will be added to the pane again after the third, continuing the cycle until the pane is full. To set repeat on/off, simply call `setRepeat`.
+You can also make the items repeat until the pane is full. If you, for example, have three items, only these three items will be shown. However if you set the pane to repeat, once the last item is inside the pane, the first item will be added to the pane again after the third, continuing the cycle until the pane is full. To set repeat on/off, simply call `setRepeat`.
 ```java
 pane.setRepeat(true);
 ```
 Now the items in the pane will repeat for the entire pane's size.
+
+Last of all, you can specify a mask for the pane. A mask is a way to specify which slots are allowed to have an item and which slots should be skipped and therefore not get an item. Unlike the gap property explained above, this allows you to specify any amount of slots in any configuration you like, whereas the gap only indicates that every n slots should be skipped. To create a mask, you first have to call the `Mask` constructor, with the items you'd like to be taken into consideration.
+```java
+new Mask(
+    "01",
+    "10"
+);
+```
+This creates a mask, where only the slot in the top-right corner and the slot in the bottom-left corner will be filled with items: the other positions, the top-left corner and bottom-right corner, will not be filled with any items. To apply this mask to the `OutlinePane`, simply call `applyMask`.
+```java
+pane.applyMask(myMask);
+```
+When a mask is specified on the pane, the gap property will not skip every n slots like normal, but will only skip n slots that are taken into consideration. As an example, if a mask is specified with four 'activated' slots and a gap of one is specified, only the first and third slot that are specified by the mask, will get an item: the second and fourth slot will not, regardless of where those slots might be positioned in relation to the other slots.
 
 ## XML
 Everything shown at [[Panes]] can be used on the Outline Pane as well.
