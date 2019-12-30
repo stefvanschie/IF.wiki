@@ -45,7 +45,7 @@ pane.setRepeat(true);
 Now the items in the pane will repeat for the entire pane's size.
 
 ## XML
-Everything shown at [[Panes]] can be used on the Static Pane as well.
+Everything shown at [[Panes]] can be used on the Outline Pane as well.
 
 The element name for an Outline Pane is `outlinepane` so use that when you want an Outline Pane inside your XML file.
 ```xml
