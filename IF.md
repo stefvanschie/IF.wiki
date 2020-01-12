@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/IF-(Dutch))
+
 IF (Inventory Framework) is a pane-based inventory framework which allows you to easily create and manipulate GUIs. It's also possible to load entire GUIs from an XML file as a convenient way to create GUIs without cluttering your code too much.
 
 ## Panes
