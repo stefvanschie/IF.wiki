@@ -105,7 +105,7 @@ The `InventoryClickEvent` parameter is optional.
 You may set any return type you want, but the result will be ignored in all cases.
 
 #### onGlobalClick attribute
-This is similar to the onLocalClick attribute, but now the method will only get called when someone clicks in the bottom half of the Gui (the player inventory and the hotbar).
+This is attribute specifies a method name for a method that should get called when someone clicks in either the top or bottom half of the Gui.
 
 In the XML file:
 ```xml
