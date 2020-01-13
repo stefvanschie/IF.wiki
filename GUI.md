@@ -120,7 +120,7 @@ The `InventoryClickEvent` parameter is optional.
 You may set any return type you want, but the result will be ignored in all cases.
 
 #### onOutsideClick attribute
-This is attribute specifies a method name for a method that should get called when someone clicks outside of the Gui.
+This attribute specifies a method name for a method that should get called when someone clicks outside of the Gui.
 
 In the XML file:
 ```xml
