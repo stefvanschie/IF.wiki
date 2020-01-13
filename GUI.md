@@ -22,7 +22,7 @@ If you make any change to any part of the GUI, you'll have to update it. You can
 ```java
 gui.update();
 ```
-You can specify what will happen when a player clicks on the GUI and what happens when you close it. You can do so by calling `setOnTopClick`, `setOnBottomClick`, `setOnGlobalClick` and `setOnClose`. Both take in a [Consumer](https://docs.oracle.com/javase/10/docs/api/java/util/function/Consumer.html) with an [InventoryClickEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryClickEvent.html) and an [InventoryCloseEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryCloseEvent.html) respectively.
+You can specify what will happen when a player clicks on the GUI and what happens when you close it. You can do so by calling `setOnTopClick`, `setOnBottomClick`, `setOnGlobalClick` and `setOnClose`. Both take in a [Consumer](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/util/function/Consumer.html) with an [InventoryClickEvent](https://papermc.io/javadocs/paper/1.15/org/bukkit/event/inventory/InventoryClickEvent.html) and an [InventoryCloseEvent](https://papermc.io/javadocs/paper/1.15/org/bukkit/event/inventory/InventoryCloseEvent.html) respectively.
 ```java
 gui.setOnTopClick(event -> {});
 gui.setOnBottomClick(event -> {});
