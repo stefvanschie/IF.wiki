@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Panes-(Dutch))
+
 As partially explained on the [[IF]] page, panes are subsections of a GUI which displays its items in a certain way. There can be any amount of panes inside a GUI.
 
 There are currently four built-in panes:
