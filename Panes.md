@@ -28,7 +28,7 @@ A pane that takes items will render these items based on the properties of the p
 
 ### Panes that take panes
 
-A panes that takes panes will render each pane relative to its own position. You can nest these panes as far as you want.
+A pane that takes panes will render each pane relative to its own position. You can nest these panes as far as you want.
 
 ### Panes that don't take anything
 
