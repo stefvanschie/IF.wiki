@@ -97,7 +97,7 @@ The `x` and `y` attributes denote where the pane should be placed. Some panes, s
 ```
 
 #### field attribute
-You can specify several optional attributes to the pane element. The first one is field. With field you can specify a field name in your code which should be initialized with the pane once it is loading.
+With field you can specify a field name in your code which should be initialized with the pane once it is loading.
 
 In the XML file:
 ```xml
