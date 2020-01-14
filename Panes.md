@@ -101,7 +101,7 @@ With field you can specify a field name in your code which should be initialized
 
 In the XML file:
 ```xml
-<staticpane x="0" y="0" length="9" height="6" field="pane"/>
+<staticpane length="9" height="6" field="pane"/>
 ```
 In the code:
 ```java
@@ -112,7 +112,7 @@ You can also specify an onClick attribute. Here you can specify the method name 
 
 In the XML file:
 ```xml
-<staticpane x="0" y="0" length="9" height= "6" onClick="paneClick"/>
+<staticpane length="9" height= "6" onClick="paneClick"/>
 ```
 In the code:
 ```java
@@ -127,7 +127,7 @@ You can specify a populate attribute. Here you specify the method name of the me
 
 In the XML file:
 ```xml
-<staticpane x="0" y="0" length="9" height="6" populate="populatePane"/>
+<staticpane length="9" height="6" populate="populatePane"/>
 ```
 In the code:
 ```java
@@ -140,12 +140,12 @@ You can set the priority of the pane with the priority attribute. The priority v
 
 In the XML file:
 ```xml
-<staticpane x="0" y="0" length="9" height="6" priority="LOW"/>
+<staticpane length="9" height="6" priority="LOW"/>
 ```
 #### visible attribute
 You can set the pane to visible/invisible by adding this attribute. The default value is `true`.
 
 In the XML file:
 ```xml
-<staticpane x="0" y="0" length="9" height="6" visible="false"/>
+<staticpane length="9" height="6" visible="false"/>
 ```
