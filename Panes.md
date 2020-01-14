@@ -107,12 +107,12 @@ In the code:
 ```java
 StaticPane pane; //this field will get initialized with the pane
 ```
-#### onLocalClick attribute
-You can also specify an onLocalClick attribute. Here you can specify the method name of the method that will be called once someone has clicked on the pane.
+#### onClick attribute
+You can also specify an onClick attribute. Here you can specify the method name of the method that will be called once someone has clicked on the pane.
 
 In the XML file:
 ```xml
-<staticpane x="0" y="0" length="9" height= "6" onLocalClick="paneClick"/>
+<staticpane x="0" y="0" length="9" height= "6" onClick="paneClick"/>
 ```
 In the code:
 ```java
