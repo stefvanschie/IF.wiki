@@ -64,7 +64,7 @@ pane.setVisible(false); //sets the pane to invisible
 ```
 And you can set what should happen when someone clicks
 ```java
-pane.setOnLocalClick(event -> event.getWhoClicked().sendMessage("You clicked!"));
+pane.setOnClick(event -> event.getWhoClicked().sendMessage("You clicked!"));
 ```
 And you can change the priority
 ```java
