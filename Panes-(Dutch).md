@@ -3,7 +3,7 @@ Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Panes)
 Zoals ook gedeelte is uitgelegd op de [IF](https://github.com/stefvanschie/IF/wiki/IF-(Dutch)) pagina, zijn panelen subsecties van een GUI die items op een bepaalde manier tonen. Er kunnen zoveel panelen in een GUI zijn als je wilt.
 
 Er zijn op dit moment vier ingebouwde panelen:
-* [Static Pane](https://github.com/stefvanschie/IF/wiki/Static-Pane)
+* [Static Pane](https://github.com/stefvanschie/IF/wiki/Static-Pane-(Dutch))
 * [Outline Pane](https://github.com/stefvanschie/IF/wiki/Outline-Pane)
 * [Paginated Pane](https://github.com/stefvanschie/IF/wiki/Paginated-Pane)
 * [Masonry Pane](https://github.com/stefvanschie/IF/wiki/Masonry-Pane)
