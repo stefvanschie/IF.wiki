@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Static-Pane-(Dutch))
+
 A static Pane is a pane which allows you to add items in a specific position, relative to the pane. It's the easiest pane there is and it's very similar to how you would normally add items to an inventory. Just specify the item and the position and you're done.
 
 You can create a Static Pane simply by calling the constructor for it:
