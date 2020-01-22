@@ -7,12 +7,14 @@ Er zijn op dit moment vier ingebouwde panelen:
 * [Outline Pane](https://github.com/stefvanschie/IF/wiki/Outline-Pane)
 * [Paginated Pane](https://github.com/stefvanschie/IF/wiki/Paginated-Pane)
 * [Masonry Pane](https://github.com/stefvanschie/IF/wiki/Masonry-Pane)
+
 En vijf ingebouwde UI-elementen:
 * [Percentage Bar](https://github.com/stefvanschie/IF/wiki/Percentage-Bar)
 * [Label](https://github.com/stefvanschie/IF/wiki/Label)
 * [Cycle Button](https://github.com/stefvanschie/IF/wiki/Cycle-Button)
 * [Toggle Button](https://github.com/stefvanschie/IF/wiki/Toggle-Button)
 * [Slider](https://github.com/stefvanschie/IF/wiki/Slider)
+
 UI-elementen worden door het framework ook beschouwd als panelen.
 
 Echter kan je ook zelf je eigen panelen maken dat [hier](https://github.com/stefvanschie/IF/wiki/Custom-Panes) wordt uitgelegd.
