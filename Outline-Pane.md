@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Outline-Pane-(Dutch))
+
 The outline pane is by far the most advanced pane included in this framework. The outline pane takes in items, however, unlike [[Static Pane]], you don't specify the position it will be in. The outline pane starts by putting its items in the top-left corner. Then depending on the orientation it will render in either two ways. If the orientation is set to `HORIZONTAL` the items will continue to the right and once the end of the pane has been reached, they'll be added on the next row on the left side (just like what happens when you call addItem on an inventory in Bukkit).
 You can also set the orientation to `VERTICAL`. The items will still start in the top-left corner, but instead of going to the right, the items will now first go down and once the end of the pane is reached, they'll be added on the next column on the top side. There are different parameters that might alter this basic principle, but these are explained below.
 
