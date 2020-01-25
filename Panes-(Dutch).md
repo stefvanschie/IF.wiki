@@ -5,7 +5,7 @@ Zoals ook gedeelte is uitgelegd op de [IF](https://github.com/stefvanschie/IF/wi
 Er zijn op dit moment vier ingebouwde panelen:
 * [Static Pane](https://github.com/stefvanschie/IF/wiki/Static-Pane-(Dutch))
 * [Outline Pane](https://github.com/stefvanschie/IF/wiki/Outline-Pane-(Dutch))
-* [Paginated Pane](https://github.com/stefvanschie/IF/wiki/Paginated-Pane)
+* [Paginated Pane](https://github.com/stefvanschie/IF/wiki/Paginated-Pane-(Dutch))
 * [Masonry Pane](https://github.com/stefvanschie/IF/wiki/Masonry-Pane)
 
 En vijf ingebouwde UI-elementen:
