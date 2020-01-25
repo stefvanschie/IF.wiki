@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Paginated-Pane-(Dutch))
+
 Paginated Pane is a little different from the other panes in the sense that it takes in other panes, instead of items like [[Static Pane]] and [[Outline Pane]]. This pane, like the name suggests, allows you to have multiple pages and cycle between each of them. This is useful for lists which may exceed the maximum size of a GUI.
 
 To create a Paginated Pane just call the constructor for it:
