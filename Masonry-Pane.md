@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Masonry-Pane-(Dutch))
+
 The masonry pane, similar to the [[Paginated Pane|paginated pane]], takes in panes, rather than items. This pane is best compared to the [[Outline Pane|outline pane]] in the sense that both determine the position of the underlying elements themselves. However, where the outline pane places [[items|GUI Item]], this pane places [[panes|Panes]].
 
 The pane will place the panes in order, starting in the top-left corner and making it's way to the right and downwards, or downwards and to the right when the orientation is `VERICAL`, instead of `HORIZONTAL`. This pane will place a pane directly when possible, so it may be that, depending on the size of the panes, some panes may appear before other panes, even if they have been inserted the other way around.
