@@ -6,7 +6,7 @@ Er zijn op dit moment vier ingebouwde panelen:
 * [Static Pane](https://github.com/stefvanschie/IF/wiki/Static-Pane-(Dutch))
 * [Outline Pane](https://github.com/stefvanschie/IF/wiki/Outline-Pane-(Dutch))
 * [Paginated Pane](https://github.com/stefvanschie/IF/wiki/Paginated-Pane-(Dutch))
-* [Masonry Pane](https://github.com/stefvanschie/IF/wiki/Masonry-Pane)
+* [Masonry Pane](https://github.com/stefvanschie/IF/wiki/Masonry-Pane-(Dutch))
 
 En vijf ingebouwde UI-elementen:
 * [Percentage Bar](https://github.com/stefvanschie/IF/wiki/Percentage-Bar)
