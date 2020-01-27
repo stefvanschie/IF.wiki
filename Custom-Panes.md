@@ -80,65 +80,33 @@ if (start.getY() + y + paneOffsetY == gui.getRows() + 3) {
 In the if block we can then put our item in the inventory at the following coordinates: `start.getX() + x + paneOffsetX`. Since the y is 0 here, we can ignore that part entirely.
 In the else statement we can calculate the correct position as follows: `(((start.getY() + y + paneOffsetY) - gui.getRows()) + 1) * 9 + (start.getX() + x + paneOffsetX)`
 
-Alright, now we're done for the display part, now we need to go over to click handling. So go to the `click` method and remove the super call. Now inside the `click` method you have to do the same thing as in the `display` method, but in reverse to get the actual index. However since we're storing our items in a one dimensional array, this will be easier.
-
-So first we want to get the length and height we'll be working with. So just take the minimum of both the maximum value and our own value.
+Alright, now we're done for the display part, now we need to go over to click handling. So go to the `click` method and remove the super call. The item stores internal data we can use to identify the item, which is what we'll be making use of here. First we have to check if we actually clicked on an item, though.
 ```java
-int length = Math.min(this.length, maxLength);
-int height = Math.min(this.height, maxHeight);
-```
-Now we want to take the slot that has been clicked on and transform it to our own location.
-```java
-int slot = event.getSlot();
+ItemStack itemStack = event.getCurrentItem();
 
-int x = (slot % 9) - start.getX() - paneOffsetX;
-int y = (slot / 9) - start.getY() - paneOffsetY;
-```
-Of course, this is more difficult for the bottom-half GUI, so let's go through that. First we have to check if we have clicked in the bottom area which we can do as follows:
-```java
-if (event.getView().getInventory(event.getRawSlot()).equals(event.getView().getBottomInventory())) {
-
-} else {
-
+if (itemStack == null) {
+    return false;
 }
 ```
-The code we just made for our x and y can be put inside the else clause. In the if clause we want to calculate the x exactly the same, however the y will be slightly different: `((slot / 9) + gui.getRows() - 1) - getY() - paneOffsetY`. Now we're almost done, but we do to the numbering system we still need to verify that we're not in the hotbar (since the above computation fails for the hotbar). To do so we implement the following check:
-```java
-if (slot / 9 == 0) {
+By returning `false` we indicate that we have not found the correct item and that the caller should continue looking for one.
 
+Now that we know our item exists, we can check whether it has the correct data. There's a built-in method for this, so we don't have to do this ourselves.
+```java
+GuiItem item = findMatchingItem(Arrays.asList(items), itemStack);
+```
+Now we need to check whether the method actually found something.
+```java
+if (item == null) {
+    return false;
 }
 ```
-Inside there we will recalculate the y entirely, with the following expression: `(gui.getRows() + 3) - getY() - paneOffsetY`. And that should be it to accommodate for the bottom-half GUI.
-
-Now that we have the x and y we can check to see if it's inside our pane. If it isn't we can return false to indicate that we haven't processed any click events.
+Now that we know we have the correct item, we can call the code attached to it and then return `true`.
 ```java
-if (x < 0 || x > length || y < 0 || y > height) {
-  return false;
-}
-```
-Now we can construct the index of the item in the array.
-```java
-int index = y * length + x;
-```
-So first we run some small checks to see if the item we clicked on, is the same as what we expect it to be and if the item isn't invisible.
-```java
-ItemStack item = items[index].getItem();
-
-if (!item.equals(event.getCurrentItem()) || !item.isVisible()) {
-  return false;
-}
-```
-Now that we know for sure that the item is correct, we can run whatever action is specified with this item.
-```java
-Consumer<InventoryClickEvent> action = items[index].getAction();
-
-if (action != null) {
-  action.accept(event);
-}
+item.getAction().accept(event);
 
 return true;
 ```
-Regardless whether this item has an action or not, we want to return true either way, since, if we return false the system will keep looking for an item which we know for sure isn't there.
+And that's it for our `click` method.
 
 Now we have two auto-generated methods which we haven't done yet, `getItems` and `getPanes`. For `getPanes`, you can just return an empty list, since we don't have any panes.
 ```java
