@@ -1,3 +1,5 @@
+Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Percentage-Bar)
+
 Een percentagebalk is gebruikt om een deel van een geheel te laten zien. Dit UI-element vult een deel van de gehele ruimte zoals gerepresenteerd door het gespecificeerde percentage.
 
 Je kan een percentagebalk maken door de constructor aan te roepen.
