@@ -1,3 +1,5 @@
+Languages: [Duch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Percentage-Bar-(Dutch))
+
 A percentage bar is used for showing a certain amount of a whole. This UI element will fill a certain part of the entire space as represented by the set percentage.
 
 You can create a percentage bar by calling its constructor:
