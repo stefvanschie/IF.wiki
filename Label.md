@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Label-(Dutch))
+
 A label can be used for displaying text inside the gui. For each character a head will be placed inside the gui which has the desired character. These heads stem from [[fonts|Font]] which you can specify to be used. You can also create your own font if you'd like to.
 
 To create a label you can call it's constructor which also requires a font to be passed in:
