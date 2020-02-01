@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Font-(Dutch))
+
 A font is a set of characters with a specific theme that can be used with the [[Label]] component in order to visualize text. These fonts have mappings for heads which will be displayed to signify the usage of a specific character. Different fonts have different amounts of characters and not every character may be available. This is why each font also has a default character that is used in case the requested character does not exist.
 
 Information regarding the default character and the characters available for a font can be found on there individual pages. There are currently 33 fonts available:
