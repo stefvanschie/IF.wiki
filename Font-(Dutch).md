@@ -1,3 +1,5 @@
+Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Font)
+
 Een font is een groep tekens met een specific thema dat kan worden gebruikt met het [labelcomponent](https://github.com/stefvanschie/IF/wiki/Label-(Dutch)) om tekst te visualiseren. Deze fonts gebruiken hoofden om het gebruikte teken aan te geven. Verschillende fonts hebben een verschillende hoeveelheid tekens en niet elk teken is per se beschikbaar. Dit is waarom elk font ook een standaardteken heeft dat wordt gebruikt voor het geval het gewenste teken niet bestaat.
 
 Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen worden gevonden op hun individuele pagina's. Er zijn op dit moment 33 fonts beschikbaar.
