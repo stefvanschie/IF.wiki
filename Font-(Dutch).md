@@ -5,7 +5,7 @@ Een font is een groep tekens met een specific thema dat kan worden gebruikt met 
 Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen worden gevonden op hun individuele pagina's. Er zijn op dit moment 33 fonts beschikbaar.
 * [Berkenhoutenplankenfont](https://github.com/stefvanschie/IF/wiki/Birch-Planks-Font-(Dutch))
 * [Blauwe font](https://github.com/stefvanschie/IF/wiki/Blue-Font-(Dutch))
-* [[Brown Font]]
+* [Bruine font](https://github.com/stefvanschie/IF/wiki/Brown-Font-(Dutch))
 * [[Cobblestone Font]]
 * [[Cyan Font]]
 * [[Diamond Font]]
