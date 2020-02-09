@@ -1,3 +1,5 @@
+Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Cobblestone-Font)
+
 Het keistenenfont is een font waarbij de tekens worden getoond op een keistenenachtergrond. Het standaardteken is ' ' (\u0020).
 
 ## Ondersteunde tekens (118)
