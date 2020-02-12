@@ -6,7 +6,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Berkenhoutenplankenfont](https://github.com/stefvanschie/IF/wiki/Birch-Planks-Font-(Dutch))
 * [Blauwe font](https://github.com/stefvanschie/IF/wiki/Blue-Font-(Dutch))
 * [Bruine font](https://github.com/stefvanschie/IF/wiki/Brown-Font-(Dutch))
-* [[Cyan Font]]
+* [Cyane font](https://github.com/stefvanschie/IF/wiki/Cyan-Font-(Dutch))
 * [[Diamond Font]]
 * [[Dirt Font]]
 * [[Gold Font]]
