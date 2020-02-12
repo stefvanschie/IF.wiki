@@ -6,7 +6,6 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Berkenhoutenplankenfont](https://github.com/stefvanschie/IF/wiki/Birch-Planks-Font-(Dutch))
 * [Blauwe font](https://github.com/stefvanschie/IF/wiki/Blue-Font-(Dutch))
 * [Bruine font](https://github.com/stefvanschie/IF/wiki/Brown-Font-(Dutch))
-* [[Cobblestone Font]]
 * [[Cyan Font]]
 * [[Diamond Font]]
 * [[Dirt Font]]
@@ -14,6 +13,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [[Gray Font]]
 * [[Green Font]]
 * [[Jungle Planks Font]]
+* [Keistenenfont](https://github.com/stefvanschie/IF/wiki/Cobblestone-Font-(Dutch))
 * [[Letter Cube Font]]
 * [[Light Blue Font]]
 * [[Light Gray Font]]
