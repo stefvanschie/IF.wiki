@@ -1,3 +1,5 @@
+Languages: [Nederlands (Dutch)](https://github.com/stefvanschie/IF/wiki/Diamond-Font-(Dutch))
+
 The diamond font is a font where the characters are displayed on a diamond block background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (118)
