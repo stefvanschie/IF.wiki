@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Dirt-Font-(Dutch))
+
 The dirt font is a font where the characters are displayed on a dirt background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (118)
