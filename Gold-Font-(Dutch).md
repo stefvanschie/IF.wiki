@@ -1,3 +1,5 @@
+Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Gold-Font/)
+
 Het gouden font is een font waarbij de tekens worden getoond op een gouden achtergrond. Het standaardteken is ' ' (\u0020).
 
 ## Ondersteunde tekens (118)
