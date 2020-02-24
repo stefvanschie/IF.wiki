@@ -9,7 +9,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Bruine font](https://github.com/stefvanschie/IF/wiki/Brown-Font-(Dutch))
 * [Cyane font](https://github.com/stefvanschie/IF/wiki/Cyan-Font-(Dutch))
 * [Diamantenfont](https://github.com/stefvanschie/IF/wiki/Diamond-Font-(Dutch))
-* [[Gold Font]]
+* [Gouden font](https://github.com/stefvanschie/IF/wiki/Gold-Font-(Dutch))
 * [[Gray Font]]
 * [[Green Font]]
 * [[Jungle Planks Font]]
