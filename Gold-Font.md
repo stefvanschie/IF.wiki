@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Gold-Font-(Dutch))
+
 The gold font is a font where the characters are displayed on a gold background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (118)
