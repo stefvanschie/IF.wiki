@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Gray-Font-(Dutch))
+
 The gray font is a font where the characters are displayed on a gray background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (118)
