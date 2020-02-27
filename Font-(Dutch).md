@@ -10,7 +10,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Cyane font](https://github.com/stefvanschie/IF/wiki/Cyan-Font-(Dutch))
 * [Diamantenfont](https://github.com/stefvanschie/IF/wiki/Diamond-Font-(Dutch))
 * [Gouden font](https://github.com/stefvanschie/IF/wiki/Gold-Font-(Dutch))
-* [[Gray Font]]
+* [Grijze font](https://github.com/stefvanschie/IF/wiki/Gray-Font-(Dutch))
 * [[Green Font]]
 * [[Jungle Planks Font]]
 * [Keistenenfont](https://github.com/stefvanschie/IF/wiki/Cobblestone-Font-(Dutch))
