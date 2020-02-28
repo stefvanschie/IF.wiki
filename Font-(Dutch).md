@@ -11,7 +11,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Diamantenfont](https://github.com/stefvanschie/IF/wiki/Diamond-Font-(Dutch))
 * [Gouden font](https://github.com/stefvanschie/IF/wiki/Gold-Font-(Dutch))
 * [Grijze font](https://github.com/stefvanschie/IF/wiki/Gray-Font-(Dutch))
-* [[Green Font]]
+* [Groene font](https://github.com/stefvanschie/IF/wiki/Green-Font-(Dutch))
 * [[Jungle Planks Font]]
 * [Keistenenfont](https://github.com/stefvanschie/IF/wiki/Cobblestone-Font-(Dutch))
 * [[Letter Cube Font]]
