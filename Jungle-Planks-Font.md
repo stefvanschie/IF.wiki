@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Jungle-Planks-Font-(Dutch))
+
 The jungle planks font is a font where the characters are displayed on a jungle planks background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (118)
