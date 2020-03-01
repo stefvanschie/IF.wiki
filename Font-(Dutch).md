@@ -12,7 +12,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Gouden font](https://github.com/stefvanschie/IF/wiki/Gold-Font-(Dutch))
 * [Grijze font](https://github.com/stefvanschie/IF/wiki/Gray-Font-(Dutch))
 * [Groene font](https://github.com/stefvanschie/IF/wiki/Green-Font-(Dutch))
-* [[Jungle Planks Font]]
+* [Jungleplankenfont](https://github.com/stefvanschie/IF/wiki/Jungle-Planks-Font-(Dutch))
 * [Keistenenfont](https://github.com/stefvanschie/IF/wiki/Cobblestone-Font-(Dutch))
 * [[Letter Cube Font]]
 * [[Light Blue Font]]
