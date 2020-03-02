@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Letter-Cube-Font-(Dutch))
+
 The letter cube font is a font where the characters are displayed on a letter cube background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (95)
