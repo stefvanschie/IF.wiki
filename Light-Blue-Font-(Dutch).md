@@ -1,3 +1,5 @@
+Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Light-Blue-Font)
+
 Het lichtblauwe font is een font waarbij de tekens worden getoond op een lichtblauwe achtergrond. Het standaardteken is ' ' (\u0020).
 
 ## Ondersteunde tekens (118)
