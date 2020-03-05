@@ -15,7 +15,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Jungleplankenfont](https://github.com/stefvanschie/IF/wiki/Jungle-Planks-Font-(Dutch))
 * [Keistenenfont](https://github.com/stefvanschie/IF/wiki/Cobblestone-Font-(Dutch))
 * [Letterkubusfont](https://github.com/stefvanschie/IF/wiki/Letter-Cube-Font-(Dutch))
-* [[Light Blue Font]]
+* [Lichtblauwe font](https://github.com/stefvanschie/IF/wiki/Light-Blue-Font-(Dutch))
 * [[Light Gray Font]]
 * [[Lime Font]]
 * [[Magenta Font]]
