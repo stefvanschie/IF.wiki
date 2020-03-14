@@ -16,7 +16,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Keistenenfont](https://github.com/stefvanschie/IF/wiki/Cobblestone-Font-(Dutch))
 * [Letterkubusfont](https://github.com/stefvanschie/IF/wiki/Letter-Cube-Font-(Dutch))
 * [Lichtblauwe font](https://github.com/stefvanschie/IF/wiki/Light-Blue-Font-(Dutch))
-* [[Light Gray Font]]
+* [Lichtgrijze font](https://github.com/stefvanschie/IF/wiki/Light-Gray-Font-(Dutch))
 * [[Lime Font]]
 * [[Magenta Font]]
 * [[Monitor Font]]
