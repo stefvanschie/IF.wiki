@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Light-Gray-Font-(Dutch))
+
 The light gray font is a font where the characters are displayed on a light gray background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (118)
