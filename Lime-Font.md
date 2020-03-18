@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Lime-Font-(Dutch))
+
 The lime font is a font where the characters are displayed on a lime background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (118)
