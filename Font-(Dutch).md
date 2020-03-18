@@ -17,7 +17,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Letterkubusfont](https://github.com/stefvanschie/IF/wiki/Letter-Cube-Font-(Dutch))
 * [Lichtblauwe font](https://github.com/stefvanschie/IF/wiki/Light-Blue-Font-(Dutch))
 * [Lichtgrijze font](https://github.com/stefvanschie/IF/wiki/Light-Gray-Font-(Dutch))
-* [[Lime Font]]
+* [Lichtgroene font](https://github.com/stefvanschie/IF/wiki/Lime-Font-(Dutch))
 * [[Magenta Font]]
 * [[Monitor Font]]
 * [[Oak Log Font]]
