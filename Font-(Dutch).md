@@ -19,7 +19,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Lichtgrijze font](https://github.com/stefvanschie/IF/wiki/Light-Gray-Font-(Dutch))
 * [Lichtgroene font](https://github.com/stefvanschie/IF/wiki/Lime-Font-(Dutch))
 * [Magenta font](https://github.com/stefvanschie/IF/wiki/Magenta-Font-(Dutch))
-* [[Monitor Font]]
+* [Monitorfont](https://github.com/stefvanschie/IF/wiki/Monitor-Font-(Dutch))
 * [[Oak Log Font]]
 * [[Oak Planks Font]]
 * [[Orange Font]]
