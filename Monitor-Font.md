@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Monitor-Font-(Dutch))
+
 The monitor font is a font where the characters are displayed in white on a black monitor with a white border. The default character used is ' ' (\u0020).
 
 ## Supported Characters (147)
