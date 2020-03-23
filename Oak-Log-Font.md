@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Oak-Log-Font-(Dutch))
+
 The oak log font is a font where the characters are displayed on a oak log background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (118)
