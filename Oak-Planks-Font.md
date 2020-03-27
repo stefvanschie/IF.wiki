@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Oak-Planks-Font-(Dutch))
+
 The oak planks font is a font where the characters are displayed on a oak planks background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (119)
