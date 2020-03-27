@@ -10,6 +10,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Cyane font](https://github.com/stefvanschie/IF/wiki/Cyan-Font-(Dutch))
 * [Diamantenfont](https://github.com/stefvanschie/IF/wiki/Diamond-Font-(Dutch))
 * [Eikenhoutenfont](https://github.com/stefvanschie/IF/wiki/Oak-Log-Font-(Dutch))
+* [Eikenhoutenplankenfont](https://github.com/stefvanschie/IF/wiki/Oak-Planks-Font-(Dutch))
 * [Gouden font](https://github.com/stefvanschie/IF/wiki/Gold-Font-(Dutch))
 * [Grijze font](https://github.com/stefvanschie/IF/wiki/Gray-Font-(Dutch))
 * [Groene font](https://github.com/stefvanschie/IF/wiki/Green-Font-(Dutch))
@@ -21,7 +22,6 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Lichtgroene font](https://github.com/stefvanschie/IF/wiki/Lime-Font-(Dutch))
 * [Magenta font](https://github.com/stefvanschie/IF/wiki/Magenta-Font-(Dutch))
 * [Monitorfont](https://github.com/stefvanschie/IF/wiki/Monitor-Font-(Dutch))
-* [[Oak Planks Font]]
 * [[Orange Font]]
 * [[Pink Font]]
 * [[Plush Font]]
