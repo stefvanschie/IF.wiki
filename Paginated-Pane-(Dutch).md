@@ -18,6 +18,11 @@ Je kan ook de pagina die het paneel moet tonen veranderen door `setPage` aan te 
 ```java
 paneel.setPage(1);
 ```
+Het veranderen van de pagina zorgt er echter niet voor dat de GUI automatisch wordt bijgewerkt. Om dit te doen moet je de GUI als volgt updaten:
+```java
+gui.update();
+```
+
 Als je geen controle nodig hebt over de specifieke panelen in elke pagina kan je gebruik maken van de `populateWithItemStacks` en `populateWithNames` functies. De `populateWithItemStacks` functie vult het volledige paneel met de items en voegt pagina's toe zodra ze nodig zijn. De `populateWithNames` functie vult het hele paneel met hetzelfde materiaal, maar voegt de specifieke naam aan elke `ItemStack` toe zoals in de lijst. Het vult het paneel met hetzelfde aantal items als dat er in de lijst is.
 
 ## XML
