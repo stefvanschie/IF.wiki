@@ -22,7 +22,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Lichtgroene font](https://github.com/stefvanschie/IF/wiki/Lime-Font-(Dutch))
 * [Magenta font](https://github.com/stefvanschie/IF/wiki/Magenta-Font-(Dutch))
 * [Monitorfont](https://github.com/stefvanschie/IF/wiki/Monitor-Font-(Dutch))
-* [[Orange Font]]
+* [Oranje font](https://github.com/stefvanschie/IF/wiki/Orange-Font-(Dutch))
 * [[Pink Font]]
 * [[Plush Font]]
 * [[Pumpkin Font]]
