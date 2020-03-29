@@ -1,3 +1,5 @@
+Languages: [Nederlands (Dutch)](https://github.com/stefvanschie/IF/wiki/Orange-Font-(Dutch))
+
 The orange font is a font where the characters are displayed on an orange background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (118)
