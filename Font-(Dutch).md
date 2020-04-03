@@ -23,9 +23,9 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Magenta font](https://github.com/stefvanschie/IF/wiki/Magenta-Font-(Dutch))
 * [Monitorfont](https://github.com/stefvanschie/IF/wiki/Monitor-Font-(Dutch))
 * [Oranje font](https://github.com/stefvanschie/IF/wiki/Orange-Font-(Dutch))
+* [Paarse font](https://github.com/stefvanschie/IF/wiki/Purple-Font-(Dutch))
 * [Pluche font](https://github.com/stefvanschie/IF/wiki/Plush-Font-(Dutch))
 * [[Pumpkin Font]]
-* [[Purple Font]]
 * [[Quartz Font]]
 * [[Rainbow Font]]
 * [[Red Font]]
