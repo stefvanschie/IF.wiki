@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Pumpkin-Font-(Dutch))
+
 The pumpkin font is a font where the characters are displayed on a pumpkin background. The default character used is '_' (\u005F).
 
 ## Supported Characters (117)
