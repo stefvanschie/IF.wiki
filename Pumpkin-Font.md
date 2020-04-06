@@ -1,4 +1,4 @@
-The pumpkin font is a font where the characters are displayed on a pumpkin background. The default character used is '_' (\u0020).
+The pumpkin font is a font where the characters are displayed on a pumpkin background. The default character used is '_' (\u005F).
 
 ## Supported Characters (117)
 | ! | " | # | $ | % | & | ' | ( | ) | + |
