@@ -25,7 +25,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Oranje font](https://github.com/stefvanschie/IF/wiki/Orange-Font-(Dutch))
 * [Paarse font](https://github.com/stefvanschie/IF/wiki/Purple-Font-(Dutch))
 * [Pluche font](https://github.com/stefvanschie/IF/wiki/Plush-Font-(Dutch))
-* [[Pumpkin Font]]
+* [Pompoenenfont](https://github.com/stefvanschie/IF/wiki/Pumpkin-Font-(Dutch))
 * [[Quartz Font]]
 * [[Rainbow Font]]
 * [[Red Font]]
