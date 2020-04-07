@@ -16,6 +16,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Groene font](https://github.com/stefvanschie/IF/wiki/Green-Font-(Dutch))
 * [Jungleplankenfont](https://github.com/stefvanschie/IF/wiki/Jungle-Planks-Font-(Dutch))
 * [Keistenenfont](https://github.com/stefvanschie/IF/wiki/Cobblestone-Font-(Dutch))
+* [Kwartsfont](https://github.com/stefvanschie/IF/wiki/Quartz-Font-(Dutch))
 * [Letterkubusfont](https://github.com/stefvanschie/IF/wiki/Letter-Cube-Font-(Dutch))
 * [Lichtblauwe font](https://github.com/stefvanschie/IF/wiki/Light-Blue-Font-(Dutch))
 * [Lichtgrijze font](https://github.com/stefvanschie/IF/wiki/Light-Gray-Font-(Dutch))
@@ -26,7 +27,6 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Paarse font](https://github.com/stefvanschie/IF/wiki/Purple-Font-(Dutch))
 * [Pluche font](https://github.com/stefvanschie/IF/wiki/Plush-Font-(Dutch))
 * [Pompoenenfont](https://github.com/stefvanschie/IF/wiki/Pumpkin-Font-(Dutch))
-* [[Quartz Font]]
 * [[Rainbow Font]]
 * [[Red Font]]
 * [Roze font](https://github.com/stefvanschie/IF/wiki/Pink-Font-(Dutch))
