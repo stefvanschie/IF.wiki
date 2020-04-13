@@ -27,8 +27,8 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Paarse font](https://github.com/stefvanschie/IF/wiki/Purple-Font-(Dutch))
 * [Pluche font](https://github.com/stefvanschie/IF/wiki/Plush-Font-(Dutch))
 * [Pompoenenfont](https://github.com/stefvanschie/IF/wiki/Pumpkin-Font-(Dutch))
-* [[Rainbow Font]]
 * [[Red Font]]
+* [Regenboogfont](https://github.com/stefvanschie/IF/wiki/Rainbow-Font-(Dutch))
 * [Roze font](https://github.com/stefvanschie/IF/wiki/Pink-Font-(Dutch))
 * [[Spruce Planks Font]]
 * [[Stone Font]]
