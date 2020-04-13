@@ -1,4 +1,4 @@
-Languages: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Rainbow-Font)
+Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Rainbow-Font)
 
 Het regenboogfont is een font waarbij de tekens worden getoond op een regenboogachtergrond. Het standaardteken is ' ' (\u0020).
 
