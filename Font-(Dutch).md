@@ -30,7 +30,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Regenboogfont](https://github.com/stefvanschie/IF/wiki/Rainbow-Font-(Dutch))
 * [Rode font](https://github.com/stefvanschie/IF/wiki/Red-Font-(Dutch))
 * [Roze font](https://github.com/stefvanschie/IF/wiki/Pink-Font-(Dutch))
-* [[Spruce Planks Font]]
+* [Sparrenhoutenplankenfont](https://github.com/stefvanschie/IF/wiki/Spruce-Planks-Font-(Dutch))
 * [[Stone Font]]
 * [[Watermelon Font]]
 * [[White Font]]
