@@ -31,7 +31,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Rode font](https://github.com/stefvanschie/IF/wiki/Red-Font-(Dutch))
 * [Roze font](https://github.com/stefvanschie/IF/wiki/Pink-Font-(Dutch))
 * [Sparrenhoutenplankenfont](https://github.com/stefvanschie/IF/wiki/Spruce-Planks-Font-(Dutch))
-* [[Stone Font]]
+* [Stenenfont](https://github.com/stefvanschie/IF/wiki/Stone-Font-(Dutch))
 * [[Watermelon Font]]
 * [[White Font]]
 * [[Yellow Font]]
