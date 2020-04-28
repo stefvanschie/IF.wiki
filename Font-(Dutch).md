@@ -32,7 +32,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Roze font](https://github.com/stefvanschie/IF/wiki/Pink-Font-(Dutch))
 * [Sparrenhoutenplankenfont](https://github.com/stefvanschie/IF/wiki/Spruce-Planks-Font-(Dutch))
 * [Stenenfont](https://github.com/stefvanschie/IF/wiki/Stone-Font-(Dutch))
-* [[Watermelon Font]]
+* [Watermeloenenfont](https://github.com/stefvanschie/IF/wiki/Watermelon-Font-(Dutch))
 * [[White Font]]
 * [[Yellow Font]]
 * [Zwarte font](https://github.com/stefvanschie/IF/wiki/Black-Font-(Dutch))
