@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/White-Font-(Dutch))
+
 The white font is a font where the characters are displayed on a white background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (118)
