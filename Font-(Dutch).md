@@ -11,6 +11,7 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Diamantenfont](https://github.com/stefvanschie/IF/wiki/Diamond-Font-(Dutch))
 * [Eikenhoutenfont](https://github.com/stefvanschie/IF/wiki/Oak-Log-Font-(Dutch))
 * [Eikenhoutenplankenfont](https://github.com/stefvanschie/IF/wiki/Oak-Planks-Font-(Dutch))
+* [Gele font](https://github.com/stefvanschie/IF/wiki/Yellow-Font-(Dutch))
 * [Gouden font](https://github.com/stefvanschie/IF/wiki/Gold-Font-(Dutch))
 * [Grijze font](https://github.com/stefvanschie/IF/wiki/Gray-Font-(Dutch))
 * [Groene font](https://github.com/stefvanschie/IF/wiki/Green-Font-(Dutch))
@@ -34,7 +35,6 @@ Informatie over het standaardteken en de tekens beschikbaar voor een font kunnen
 * [Stenenfont](https://github.com/stefvanschie/IF/wiki/Stone-Font-(Dutch))
 * [Watermeloenenfont](https://github.com/stefvanschie/IF/wiki/Watermelon-Font-(Dutch))
 * [Witte font](https://github.com/stefvanschie/IF/wiki/White-Font-(Dutch))
-* [[Yellow Font]]
 * [Zwarte font](https://github.com/stefvanschie/IF/wiki/Black-Font-(Dutch))
 
 Je kan ook je eigen font maken als je dit wilt en dat wordt hier uitgelegd.
