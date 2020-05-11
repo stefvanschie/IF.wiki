@@ -1,3 +1,5 @@
+Languages: [Nederlands (Dutch)](https://github.com/stefvanschie/IF/wiki/Cycle-Button-(Dutch))
+
 The cycle button cycles between different specified panes in a loop when clicked on it as to denote the selected option. Note that this works differently from a button. While with a button you click on it to execute an action, with a cycle button you click on it as to rotate to the next option.
 
 You can create a cycle button by calling its constructor:
