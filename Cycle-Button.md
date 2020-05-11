@@ -22,7 +22,7 @@ You can create a cycle button using the `cyclebutton` element.
 ```XML
 <cyclebutton x="0" y="0" length="9" height="6"/>
 ```
-Inside you can specify the different panes that should be provided as options. The order of the pane sin the XML file will be the same as in the cycle button.
+Inside you can specify the different panes that should be provided as options. The order of the panes in the XML file will be the same as in the cycle button.
 ```XML
 <cyclebutton x="0" y="0" length="9" height="6">
   <staticpane x="0" y="0" length="9" height="6"/>
