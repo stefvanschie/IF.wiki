@@ -11,7 +11,7 @@ Er zijn op dit moment vier ingebouwde panelen:
 En vijf ingebouwde UI-elementen:
 * [Percentage Bar](https://github.com/stefvanschie/IF/wiki/Percentage-Bar-(Dutch))
 * [Label](https://github.com/stefvanschie/IF/wiki/Label-(Dutch))
-* [Cycle Button](https://github.com/stefvanschie/IF/wiki/Cycle-Button)
+* [Cycle Button](https://github.com/stefvanschie/IF/wiki/Cycle-Button-(Dutch))
 * [Toggle Button](https://github.com/stefvanschie/IF/wiki/Toggle-Button)
 * [Slider](https://github.com/stefvanschie/IF/wiki/Slider)
 
