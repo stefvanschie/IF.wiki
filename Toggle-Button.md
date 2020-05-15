@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Toggle-Button-(Dutch))
+
 A toggle button switches between two different states: enabled and disabled (these can, however, be interpreted as you like such as on/off, yes/no, etc.). These two states are toggled by clicking on the button.
 
 To create such a toggle button you invoke its constructor:
