@@ -33,10 +33,10 @@ You can also specify a default value by setting the `value` attribute.
 ```
 You can also specify the orientation with the `orientation` attribute.
 ```XML
-<percentagebar x="0" y="0" length="9" height="6" orientation="vertical"/>
+<slider x="0" y="0" length="9" height="6" orientation="vertical"/>
 ```
 And specify that it should flip by using the `flipHorizontally` and `flipVertically` attributes.
 ```XML
-<percentagebar x="0" y="0" length="9" height="6" flipHorizontally="true"/>
-<percentagebar x="0" y="0" length="9" height="6" flipVertically="true"/>
+<slider x="0" y="0" length="9" height="6" flipHorizontally="true"/>
+<slider x="0" y="0" length="9" height="6" flipVertically="true"/>
 ```
