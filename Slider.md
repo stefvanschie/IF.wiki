@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Slider-(Dutch))
+
 A slider is similar to a percentage bar in that it displays a part of a whole. The difference is that with a slider the user can manually change this value that is used. This is done by clicking on the slider to adjust it's percentage.
 
 To create such a slider, you may invoke its constructor.
