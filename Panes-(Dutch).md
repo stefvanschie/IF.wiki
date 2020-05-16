@@ -13,7 +13,7 @@ En vijf ingebouwde UI-elementen:
 * [Label](https://github.com/stefvanschie/IF/wiki/Label-(Dutch))
 * [Cycle Button](https://github.com/stefvanschie/IF/wiki/Cycle-Button-(Dutch))
 * [Toggle Button](https://github.com/stefvanschie/IF/wiki/Toggle-Button-(Dutch))
-* [Slider](https://github.com/stefvanschie/IF/wiki/Slider)
+* [Slider](https://github.com/stefvanschie/IF/wiki/Slider-(Dutch))
 
 UI-elementen worden door het framework ook beschouwd als panelen.
 
