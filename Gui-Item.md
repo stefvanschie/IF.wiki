@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Gui-Item-(Dutch))
+
 Gui Items differ slightly from a normal ItemStack in the way that they have an action assigned to them. That action will be called once someone clicks on that item, so you don't have to register any InventoryClickEvents anymore.
 
 Creating a Gui Item is really simple, just take your normal ItemStack and put it in the GuiItem constructor.
