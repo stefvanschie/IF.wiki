@@ -77,11 +77,11 @@ So we can specify a display name to set as the display name for the item with th
 We can also specify a custom skull texture to use. This works only when the item is a skull item with damage value three.
 You can either specify the `owner` which takes the name of the owner and sets the texture to that player's skull or you specify the `id` which is the id from a minecraft texture that will be loaded from the internet. As an example when you have a texture like this one: `http://textures.minecraft.net/texture/7c57f9192e81eb6897c24ecd4935cfb5a731a6f9a57abb51f2b35e8b4be7ebc`, you specify the id, which is the last part with all the numbers and letters: `7c57f9192e81eb6897c24ecd4935cfb5a731a6f9a57abb51f2b35e8b4be7ebc`.
 ```xml
-<item id="stone">
+<item id="player_head">
   <skull owner="notch"/>
 </item>
 
-<item id="stone">
+<item id="player_head">
   <skull id="7c57f9192e81eb6897c24ecd4935cfb5a731a6f9a57abb51f2b35e8b4be7ebc"/>
 </item>
 ```
