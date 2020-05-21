@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/XML-(Dutch))
+
 A large part of this plugin is about controlling the behavior of a GUI by using XML files. If you're unfamiliar with the XML format, you can find a small overview of the workings of an XML file as well as the terminology used to describe several parts of XML files. Note that this is not a complete reference for the XML format. This page only explains the XML format to an extent needed for the workings of this framework.
 
 XML files are stored in a .xml file.
