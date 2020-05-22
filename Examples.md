@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Examples-(Dutch))
+
 ## Multi-page GUI
 ### Code
 ```java
