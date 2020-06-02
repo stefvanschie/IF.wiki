@@ -15,4 +15,4 @@ Elk paneel heeft nu een `clear` methode nodig. Deze methode moet alle panelen of
 De `display` en `click` methodes zijn aangepast en de `display` methode heeft nu ook een `Gui` en `PlayerInventory` parameter en de `click` methode heeft een `Gui` parameter. In het `Gui` is `onLocalClick` hernoemd naar `onTopClick` en hetzelfde geldt voor het XML. In de panelen is `onLocalClick` verandert naar `onClick` en hetzelfde voor het XML.
 
 ## 0.6.0
-In `Pane` `setOnLocalClick` is veranderd naar `setOnClick`. Wanneer je een eigen eigenschap toevoegd moet `registerProperty` gebruikt worden in plaats van aan `getPropertyMappings` toe te voegen.
+In `Pane` `setOnLocalClick` is veranderd naar `setOnClick`. Wanneer je een eigen eigenschap toevoegd moet `registerProperty` gebruikt worden in plaats van aan `getPropertyMappings` toe te voegen. De methodes om een callback op te vragen (`getOnClose`, `getAction`, `getOnTopClick`, etc.) zijn vervangen door een methode die direct deze callback aanroept met foutafhandelingsfunctionaliteit.
