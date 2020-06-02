@@ -18,3 +18,7 @@ Every pane now needs a clear method. This method should clear any panes/items ad
 
 The display and click methods have been updated with the display method having an additional Gui and PlayerInventory parameter and the click method having an additional Gui parameter.
 Inside Gui, onLocalClick was renamed to onTopClick with the same holding true for XML. Inside the panes onLocalClick was changed to onClick, same for XML.
+
+## 0.6.0
+
+In `Pane` `setOnLocalClick` has been changed to `setOnClick`. When adding a custom property, `registerProperty` should be used instead of adding to `getPropertyMappings`.
