@@ -4,10 +4,10 @@ GUIs zijn het belangrijkste gedeelte van het framework en het beginpunt for elk 
 
 Oké, laten we kijken hoe je GUIs maakt.
 
-Om een GUI te maken, maak je simpelweg een nieuw `Gui` object. De `Gui` heeft drie parameters. De eerste is de hoofdklasse van je plugin. De tweede is het aantal rijen dat de GUI heeft en de deerde is de titel van de GUI.
+Om een GUI te maken, maak je simpelweg een nieuw `Gui` object. De `Gui` heeft twee parameters. De eerste is het aantal rijen dat de GUI heeft en de tweede is de titel van de GUI.
 >Zie hoe de GUI het aantal rijen die de GUI heeft verwacht, niet het aantal slots. Waar je normaal gesproken 36 slots zou specificeren, specificeer je nu 4 rijen.
 ```java
-Gui gui = new Gui(plugin, 5, "Mijn GUI");
+Gui gui = new Gui(5, "Mijn GUI");
 ```
 Dit maakt een GUI met 5 rijen en een titel die zegt "Mijn GUI".
 
@@ -41,9 +41,9 @@ Collection<GuiItem> items = gui.getItems();
 Inventory inventory = gui.getInventory();
 ```
 ## XML
-Als je een XML-bestand hebt gedefinieerd kan je deze inladen door `load` aan te roepen op de `Gui` klasse. Deze neemt drie parameters: the hoofdklasse van je plugin, de klasse waarin je de GUI wilt laden en de input stream die verwijst naar het XML-bestand.
+Als je een XML-bestand hebt gedefinieerd kan je deze inladen door `load` aan te roepen op de `Gui` klasse. Deze neemt drie parameters: de klasse waarin je de GUI wilt laden en de input stream die verwijst naar het XML-bestand.
 ```java
-Gui gui = Gui.load(plugin, this, myXMLFile);
+Gui gui = Gui.load(this, myXMLFile);
 ```
 Oké, de hoofdklasse van de plugin spreekt voor zich.
 De tweede parameter is echter iets anders. Als je functies of velden hebt gespecificeerd die aangeroepen moeten worden moet je de klasse specificeren waarin deze functies en velden zijn. Dat is waar de tweede parameter voor is. Dit is bijna altijd de klasse waarin je werkt, dus als je niet zeker weet wat te doen, specificeer gewoon `this`.
