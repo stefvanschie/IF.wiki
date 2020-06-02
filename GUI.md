@@ -4,11 +4,11 @@ GUIs are the main part of the framework and the entry point for every pane and i
 
 Alright, let's see how to create GUIs.
 
-To create a GUI simply create a new `Gui` object. The `Gui` takes in three parameters. The first one is the main class of your plugin. The second one is the amount of _rows_ the GUI has and the third one is the title of the GUI.
+To create a GUI simply create a new `Gui` object. The `Gui` takes in two parameters. The first one is the amount of _rows_ the GUI has and the second one is the title of the GUI.
 
 > See how the GUI takes in the amount of rows the GUI has, not the amount of slots. So where as you would previously specify 36 slots, you'd now specify 4 rows.
 ```java
-Gui gui = new Gui(plugin, 5, "My GUI");
+Gui gui = new Gui(5, "My GUI");
 ```
 This will create a GUI with 5 rows and a title saying "My GUI".
 
@@ -44,9 +44,9 @@ Inventory inventory = gui.getInventory();
 ```
 ## XML
 
-If you have an XML file defined for your GUI, you can load it by calling `load` on the `Gui` class. This takes in three parameters; the main plugin class, the class you want to load the GUI into and the input stream pointing to the XML file.
+If you have an XML file defined for your GUI, you can load it by calling `load` on the `Gui` class. This takes in two parameters; the class you want to load the GUI into and the input stream pointing to the XML file.
 ```java
-Gui gui = Gui.load(plugin, this, myXMLFile);
+Gui gui = Gui.load(this, myXMLFile);
 ```
 Alright, so the plugin is self-explanatory, just the main class of your plugin.  
 The second parameter is a little different though. If you have specified any kind of methods or fields that will be accessed you need to specify the class in which these methods and fields are located. That's what the second parameter is for. This will almost always be the class you're in, so if you aren't really sure what to do, just specify `this`.  
