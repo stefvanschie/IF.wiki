@@ -86,3 +86,86 @@ gui.show((HumanEntity) sender);
   </staticpane>
 </gui>
 ```
+
+## Eigen paneel
+Een willekeurig paneel die items op een willekeurige plek in het paneel plaatst.
+
+```java
+class WillekeurigPaneel extends Pane {
+
+  private final GuiItem[] items;
+
+  public WillekeurigPaneel(int x, int y, int lengte, int hoogte, Priority prioriteit) {
+    super(x, y, lengte, hoogte, prioriteit);
+
+    items = new GuiItem[lengte * hoogte];
+  }
+
+  @Override
+  public void display(Gui gui, Inventory inventaris, PlayerInventory dlspelerInventaris, int paneelOffsetX, int paneelOffsetY, int maximumLengte, int maximumHoogte) {
+    for (int index = 0; index < items.length; index++) {
+      GuiItem item = items[i];
+
+      if (item == null || !item.isVisible()) {
+        continue;
+      }
+
+      int x = index % Math.min(lengte, maximumLengte);
+      int y = index / Math.min(hoogte, maximumHoogte);
+
+      if (getY() + y + paneelOffsetY >= gui.getRows()) {
+      
+  gui.setState(Gui.State.BOTTOM);
+
+        if (getY() + y + paneelOffsetY == gui.getRows() + 3) {
+          spelerInventaris.setItem(getX() + x + paneelOffsetX, item.getItem());
+        } else {
+          spelerInventaris.setItem((((getY() + y + paneelOffsetY) - gui.getRows()) + 1) * 9 + (getX() + x + paneelOffsetX), item.getItem());
+        }
+      } else {
+        if (x + paneelOffsetX > 9 || y + paneelOffsetY > inventaris.getSize() / 9) {
+          continue;
+        }
+
+        inventaris.setItem((getX() + x + paneelOffsetX) * getLength() + getY() + y + paneelOffsetY, item.getItem());
+      }
+    }
+  }
+
+  @Override
+  public boolean click(Gui gui, InventoryClickEvent event, int paneelOffsetX, int paneelOffsetY, int maximumLengte, int maximumHoogte) {
+    ItemStack itemStack = event.getCurrentItem();
+
+    if (itemStack == null) {
+      return false;
+    }
+
+    GuiItem item = findMatchingItem(Arrays.asList(items), itemStack);
+
+    if (item == null) {
+      return false;
+    }
+
+    item.callAction(event);
+
+    return true;
+  }
+
+  public void itemToevoegen(GuiItem item) {
+    items[ThreadLocalRandom.current().nextInt(items.length)] = item;
+  }
+
+  @Override
+  public Collection<GuiItem> getItems() {
+    return Arrays.asList(items);
+  }
+
+  @Override
+  public Collection<Pane> getPanes() {
+    return new ArrayList<>();
+  }
+
+  @Override
+  public void clear() {}
+}
+```
