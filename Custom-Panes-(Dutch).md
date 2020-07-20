@@ -53,11 +53,11 @@ if (x + paneelOffsetX > 9 || y + paneelOffsetY > inventaris.getSize() / 9 + 4) {
 ```
 Nu we aan alle criteria voldoen kunnen we het item in het paneel plaatsen.
 ```java
-inventory.setItem((start.getX() + x + paneelOffsetX) * getLength() + y + paneelOffsetY, item.getItem());
+inventory.setItem((getX() + x + paneelOffsetX) * getLength() + y + paneelOffsetY, item.getItem());
 ```
 Echter kan ons item ook onder de initiële inventaris in de onderste helft terecht komen dat wordt gerepresenteerd door de `PlayerInventory`. Eerst moeten we controleren of ons y-coördinaat buiten de initiële inventaris is.
 ```java
-if (start.getY() + y + paneelOffsetY >= gui.getRows()) {
+if (getY() + y + paneelOffsetY >= gui.getRows()) {
 
 }
 ```
@@ -71,13 +71,13 @@ Dit laat ons GUI weten dat we in de onderste helft zijn en het zal nu de spelers
 
 Helaas voor ons is de nummering in de onderste helft van de inventaris iets lastiger om mee te werken. De eerste rij is de hotbar, met rij één tot en met drie de inventaris van de speler van boven naar beneden. Eerst gaan we kijken of ons item in de hotbar geplaatst moet worden.
 ```java
-if (start.getY() + y + paneelOffsetY == gui.getRows() + 3) {
+if (getY() + y + paneelOffsetY == gui.getRows() + 3) {
 
 } else {
 
 }
 ```
-In het `if`-blok kunnen we dan het item op de coördinaten `start.getX() + x + paneelOffsetX` plaatsen. Omdat de y hier nul is, kunnen we dat gedeelte helemaal negeren. In het `else`-blok kunnen we de juiste positie als volgt berekenen `(((start.getY() + y + paneelOffsetY) - gui.getRows()) + 1) * 9 + (start.getX() + x + paneelOffsetX)`
+In het `if`-blok kunnen we dan het item op de coördinaten `getX() + x + paneelOffsetX` plaatsen. Omdat de y hier nul is, kunnen we dat gedeelte helemaal negeren. In het `else`-blok kunnen we de juiste positie als volgt berekenen `(((getY() + y + paneelOffsetY) - gui.getRows()) + 1) * 9 + (getX() + x + paneelOffsetX)`
 
 Nu zijn we klaar met het `display`-gedeelte dus nu moeten we naar het uitvoeren van klikken gaan. Ga naar de `click` functie en verwijder de `super` aanroep. De `click`-functie is makkelijker, omdat we al gegevens van de item hebben die we kunnen gebruiken.
 
@@ -103,7 +103,7 @@ if (item == null) {
 ```
 Nu we het juiste item hebben gevonden, kunnen we de code die hier aan vast hangt aanroepen.
 ```java
-item.getAction().accept(event);
+item.callAction(event);
 
 return true;
 ```
