@@ -85,3 +85,86 @@ gui.show((HumanEntity) sender);
   </staticpane>
 </gui>
 ```
+
+## Custom Pane
+A random pane which adds items at a random position into the pane.
+
+```java
+class RandomPane extends Pane {
+
+  private final GuiItem[] items;
+
+  public RandomPane(int x, int y, int length, int height, Priority priority) {
+    super(x, y, length, height, priority);
+
+    items = new GuiItem[length * height];
+  }
+
+  @Override
+  public void display(Gui gui, Inventory inventory, PlayerInventory playerInventory, int paneOffsetX, int paneOffsetY, int maxLemgth, int maxHeight) {
+    for (int i = 0; i < items.length; i++) {
+      GuiItem item = items[i];
+
+      if (item == null || !item.isVisible()) {
+        continue;
+      }
+
+      int x = index % Math.min(length, maxLength);
+      int y = index / Math.min(height, maxHeight);
+
+      if (getY() + y + paneOffsetY >= gui.getRows()) {
+      
+  gui.setState(Gui.State.BOTTOM);
+
+        if (getY() + y + paneOffsetY == gui.getRows() + 3) {
+          playerInventory.setItem(getX() + x + paneOffsetX, item.getItem());
+        } else {
+          playerInventory.setItem((((getY() + y + paneOffsetY) - gui.getRows()) + 1) * 9 + (getX() + x + paneOffsetX), item.getItem());
+        }
+      } else {
+        if (x + paneOffsetX > 9 || y + paneOffsetY > inventory.getSize() / 9) {
+          continue;
+        }
+
+        inventory.setItem((getX() + x + paneOffsetX) * getLength() + getY() + y + paneOffsetY, item.getItem());
+      }
+    }
+  }
+
+  @Override
+  public boolean click(Gui Gui, InventoryClickEvent event, int paneOffsetX, int paneOffsetY, int maxLength, int maxHeight) {
+    ItemStack itemStack = event.getCurrentItem();
+
+    if (itemStack == null) {
+      return false;
+    }
+
+    GuiItem item = findMatchingItem(Arrays.asList(items), itemStack);
+
+    if (item == null) {
+      return false;
+    }
+
+    item.callAction(event);
+
+    return true;
+  }
+
+  public void addItem(GuiItem item) {
+    items[ThreadLocalRandom.current().nextInt(items.length)] = item;
+  }
+
+  @Override
+  public Collection<GuiItem> getItems() {
+    return Arrays.asList(items);
+  }
+
+  @Override
+  public Collection<Pane> getPanes() {
+    return new ArrayList<>();
+  }
+
+  @Override
+  public void clear() {}
+}
+```
