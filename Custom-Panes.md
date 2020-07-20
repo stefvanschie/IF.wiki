@@ -53,11 +53,11 @@ if (x + paneOffsetX > 9 || y + paneOffsetY > inventory.getSize() / 9) {
 ```
 Now since we've met all criteria, we can set the item in the pane.
 ```java
-inventory.setItem((start.getX() + x + paneOffsetX) * getLength() + start.getY() + y + paneOffsetY, item.getItem());
+inventory.setItem((getX() + x + paneOffsetX) * getLength() + getY() + y + paneOffsetY, item.getItem());
 ```
 However, our pane can also extend beyond the initial given inventory into the bottom-half of the GUI, which is represented by the PlayerInventory. First we have to check if our final y coordinate extends beyond the initial size of the GUI:
 ```java
-if (start.getY() + y + paneOffsetY >= gui.getRows()) {
+if (getY() + y + paneOffsetY >= gui.getRows()) {
 
 }
 ```
@@ -71,14 +71,14 @@ This let's our GUI know that we're going into the bottom-half and it will now ca
 
 Now, sadly for us, the numbering in the bottom-half of the inventory is a little bit more difficult to work with. The first row is the hotbar with row 1-3 being the inventory of the player from top to bottom. First we're going to check if our intended position is in the bottom area:
 ```java
-if (start.getY() + y + paneOffsetY == gui.getRows() + 3) {
+if (getY() + y + paneOffsetY == gui.getRows() + 3) {
 
 } else {
 
 }
 ```
 In the if block we can then put our item in the inventory at the following coordinates: `start.getX() + x + paneOffsetX`. Since the y is 0 here, we can ignore that part entirely.
-In the else statement we can calculate the correct position as follows: `(((start.getY() + y + paneOffsetY) - gui.getRows()) + 1) * 9 + (start.getX() + x + paneOffsetX)`
+In the else statement we can calculate the correct position as follows: `(((getY() + y + paneOffsetY) - gui.getRows()) + 1) * 9 + (getX() + x + paneOffsetX)`
 
 Alright, now we're done for the display part, now we need to go over to click handling. So go to the `click` method and remove the super call. The item stores internal data we can use to identify the item, which is what we'll be making use of here. First we have to check if we actually clicked on an item, though.
 ```java
@@ -102,7 +102,7 @@ if (item == null) {
 ```
 Now that we know we have the correct item, we can call the code attached to it and then return `true`.
 ```java
-item.getAction().accept(event);
+item.callAction(event);
 
 return true;
 ```
