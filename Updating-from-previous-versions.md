@@ -22,3 +22,7 @@ Inside Gui, onLocalClick was renamed to onTopClick with the same holding true fo
 ## 0.6.0
 
 In `Pane` `setOnLocalClick` has been changed to `setOnClick`. When adding a custom property, `registerProperty` should be used instead of adding to `getPropertyMappings`. The methods to retrieve a callback (`getOnClose`, `getAction`, `getOnTopClick`, etc.) have been replaced with a method that directly calls the callback with error handling functionality.
+
+## 0.7.0
+
+In `GuiItem` the `copy` method now also copies the internal `UUID`.
