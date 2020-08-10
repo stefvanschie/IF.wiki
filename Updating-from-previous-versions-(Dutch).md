@@ -16,3 +16,6 @@ De `display` en `click` methodes zijn aangepast en de `display` methode heeft nu
 
 ## 0.6.0
 In `Pane` `setOnLocalClick` is veranderd naar `setOnClick`. Wanneer je een eigen eigenschap toevoegd moet `registerProperty` gebruikt worden in plaats van aan `getPropertyMappings` toe te voegen. De methodes om een callback op te vragen (`getOnClose`, `getAction`, `getOnTopClick`, etc.) zijn vervangen door een methode die direct deze callback aanroept met foutafhandelingsfunctionaliteit.
+
+## 0.7.0
+In `Gui` kopieert de `copy` methode nu ook de interne `UUID`.
