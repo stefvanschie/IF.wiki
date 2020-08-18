@@ -1,5 +1,50 @@
 Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Examples)
 
+## Navigator
+```java
+Gui gui = new Gui(3, "Navigator");
+
+gui.setOnGlobalClick(event -> event.setCancelled(true));
+
+OutlinePane achtergrond = new OutlinePane(0, 0, 9, 3, Pane.Priority.LOWEST);
+achtergrond.addItem(new GuiItem(new ItemStack(Material.BLACK_STAINED_GLASS_PANE)));
+achtergrond.setRepeat(true);
+
+gui.addPane(achtergrond);
+        
+OutlinePane navigatiePaneel = new OutlinePane(3, 1, 3, 1);
+
+ItemStack winkel = new ItemStack(Material.CHEST);
+ItemMeta winkelMeta = winkel.getItemMeta();
+winkelMeta.setDisplayName("Winkel");
+winkel.setItemMeta(winkelMeta);
+
+navigatiePaneel.addItem(new GuiItem(winkel, event -> {
+    //navigeer naar de winkel
+}));
+
+ItemStack baken = new ItemStack(Material.BEACON);
+ItemMeta bakennMeta = baken.getItemMeta();
+bakenMeta.setDisplayName("Spawn");
+baken.setItemMeta(bakenMeta);
+
+navigatiePaneel.addItem(new GuiItem(baken, event -> {
+    //navigeer naar spawn
+}));
+
+ItemStack bed = new ItemStack(Material.RED_BED);
+ItemMeta bedMeta = bed.getItemMeta();
+bedMeta.setDisplayName("Thuis");
+bed.setItemMeta(bedMeta);
+
+navigatiePaneel.addItem(new GuiItem(bed, event -> {
+    //navigeer naar huis
+}));
+
+gui.addPane(navigatiePaneel);
+```
+![Het navigator GUI zoals geproduceerd door bovenstaand stukje code](https://i.imgur.com/CnfYvqb.png)
+
 ## GUI met meerdere pagina's
 ### Code
 ```java
