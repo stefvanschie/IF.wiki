@@ -1,6 +1,6 @@
 Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Custom-Panes-(Dutch))
 
-You can also create your own custom panes if you feel like the current panes don't work well for the inventory you want to create. Creating Custom Panes can be tricky however, so we'll be going trough how to make your own custom pane in this tutorial, step by step. You can also take a look at the default panes in this framework and see how these work.
+You can also create your own custom panes if you feel like the current panes don't work well for the inventory you want to create. Creating Custom Panes can be tricky however, so we'll be going through how to make your own custom pane in this tutorial, step by step. You can also take a look at the default panes in this framework and see how these work.
 
 As an example I'll be showing how to create a RandomPane. This pane allows you to add items and it will show them in a random position. So, first we create a class named RandomPane and we make it extend Pane, which is a default class for every pane.
 ```java
