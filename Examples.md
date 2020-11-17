@@ -2,7 +2,7 @@ Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Examples
 
 ## Navigator
 ```java
-Gui gui = new Gui(3, "Navigator");
+ChestGui gui = new ChestGui(3, "Navigator");
 
 gui.setOnGlobalClick(event -> event.setCancelled(true));
 
@@ -48,7 +48,7 @@ gui.addPane(navigationPane);
 ## Multi-page GUI
 ### Code
 ```java
-Gui gui = new Gui(plugin, 6, "Pages!");
+ChestGui gui = new ChestGui(plugin, 6, "Pages!");
 
 PaginatedPane pane = new PaginatedPane(0, 0, 9, 5);
 
@@ -146,7 +146,7 @@ class RandomPane extends Pane {
   }
 
   @Override
-  public void display(Gui gui, Inventory inventory, PlayerInventory playerInventory, int paneOffsetX, int paneOffsetY, int maxLemgth, int maxHeight) {
+  public void display(InventoryComponent inventoryComponent, int paneOffsetX, int paneOffsetY, int maxLength, int maxHeight) {
     for (int i = 0; i < items.length; i++) {
       GuiItem item = items[i];
 
@@ -155,29 +155,18 @@ class RandomPane extends Pane {
       }
 
       int x = index % Math.min(length, maxLength);
-      int y = index / Math.min(height, maxHeight);
+      int y = index / Math.min(length, maxLength);
 
-      if (getY() + y + paneOffsetY >= gui.getRows()) {
-      
-  gui.setState(Gui.State.BOTTOM);
-
-        if (getY() + y + paneOffsetY == gui.getRows() + 3) {
-          playerInventory.setItem(getX() + x + paneOffsetX, item.getItem());
-        } else {
-          playerInventory.setItem((((getY() + y + paneOffsetY) - gui.getRows()) + 1) * 9 + (getX() + x + paneOffsetX), item.getItem());
-        }
-      } else {
-        if (x + paneOffsetX > 9 || y + paneOffsetY > inventory.getSize() / 9) {
-          continue;
-        }
-
-        inventory.setItem((getX() + x + paneOffsetX) * getLength() + getY() + y + paneOffsetY, item.getItem());
+      if (x + paneOffsetX > Math.min(length, maxLength) || y + paneOffsetY > Math.min(height, maxHeight)) {
+        continue;
       }
+
+      inventoryComponent.setItem(item.getItem(), getX() + x + paneOffsetX, getY() + y + paneOffsetY);
     }
   }
 
   @Override
-  public boolean click(Gui Gui, InventoryClickEvent event, int paneOffsetX, int paneOffsetY, int maxLength, int maxHeight) {
+  public boolean click(Gui Gui, InventoryClickEvent event, int slot, int paneOffsetX, int paneOffsetY, int maxLength, int maxHeight) {
     ItemStack itemStack = event.getCurrentItem();
 
     if (itemStack == null) {
