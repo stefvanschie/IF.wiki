@@ -4,12 +4,13 @@ GUIs zijn het belangrijkste gedeelte van het framework en het beginpunt for elk 
 
 Oké, laten we kijken hoe je GUIs maakt.
 
-Om een GUI te maken, maak je simpelweg een nieuw `Gui` object. De `Gui` heeft twee parameters. De eerste is het aantal rijen dat de GUI heeft en de tweede is de titel van de GUI.
+Om een GUI te maken, maak je simpelweg een nieuw `ChestGui` object. De `ChestGui` heeft twee parameters. De eerste is het aantal rijen dat de GUI heeft en de tweede is de titel van de GUI.
 >Zie hoe de GUI het aantal rijen die de GUI heeft verwacht, niet het aantal slots. Waar je normaal gesproken 36 slots zou specificeren, specificeer je nu 4 rijen.
 ```java
-Gui gui = new Gui(5, "Mijn GUI");
+ChestGui gui = new ChestGui(5, "Mijn GUI");
 ```
 Dit maakt een GUI met 5 rijen en een titel die zegt "Mijn GUI".
+>Alhoewel je misschien andere soorten guis wil maken dan kisten is het aan te raden om eerst deze pagina te volgen als je onbekend bent met dit framework. Daarna kan je zien hoe je andere soorten guis maakt.
 
 Houd er rekening mee dat dit het aantal rijen is voor de bovenste helft van de inventaris, de vier rijen in het onderste gedeelte zijn niet inbegrepen in dit aantal.
 
@@ -43,11 +44,12 @@ Inventory inventory = gui.getInventory();
 ## XML
 Als je een XML-bestand hebt gedefinieerd kan je deze inladen door `load` aan te roepen op de `Gui` klasse. Deze neemt drie parameters: de klasse waarin je de GUI wilt laden en de input stream die verwijst naar het XML-bestand.
 ```java
-Gui gui = Gui.load(this, myXMLFile);
+ChestGui gui = ChestGui.load(this, myXMLFile);
 ```
-Oké, de hoofdklasse van de plugin spreekt voor zich.
-De tweede parameter is echter iets anders. Als je functies of velden hebt gespecificeerd die aangeroepen moeten worden moet je de klasse specificeren waarin deze functies en velden zijn. Dat is waar de tweede parameter voor is. Dit is bijna altijd de klasse waarin je werkt, dus als je niet zeker weet wat te doen, specificeer gewoon `this`.
-De derde parameter is de InputStream naar je XML-bestand. Er is een ingebouwde functie in Bukkit om deze te krijgen, namelijk
+> Je kan in de code specificeren welk soort gui je wil (zoals hier is laten zien) of dit in het XML-bestand specificeren en dan kna je deze laden via `Gui.load`. Op de pagina voor andere soorten guis wordt uitgelegd hoe dit werkt.
+
+Als je functies of velden hebt gespecificeerd die aangeroepen moeten worden moet je de klasse specificeren waarin deze functies en velden zijn. Dat is waar de eerste parameter voor is. Dit is bijna altijd de klasse waarin je werkt, dus als je niet zeker weet wat te doen, specificeer gewoon `this`.
+De tweede parameter is de InputStream naar je XML-bestand. Er is een ingebouwde functie in Bukkit om deze te krijgen, namelijk
 ```java
 InputStream inputStream = plugin.getResource("gui.xml");
 ```
@@ -71,7 +73,7 @@ In het XML-bestand:
 ```
 In de code:
 ```java
-Gui gui; //dit veld wordt geïnitialiseerd met de GUI
+ChestGui gui; //dit veld wordt geïnitialiseerd met de GUI
 ```
 #### onTopClick attribuut
 Je kan ook een `onTopClick` attribuut specificeren. Hier kan je een functienaam specificeren die aangeroepen wordt zodra iemand op de bovenste helft van de GUi heeft geklikt.
