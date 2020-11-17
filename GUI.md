@@ -4,13 +4,14 @@ GUIs are the main part of the framework and the entry point for every pane and i
 
 Alright, let's see how to create GUIs.
 
-To create a GUI simply create a new `Gui` object. The `Gui` takes in two parameters. The first one is the amount of _rows_ the GUI has and the second one is the title of the GUI.
+To create a GUI simply create a new `ChestGui` object. The `ChestGui` takes in two parameters. The first one is the amount of _rows_ the GUI has and the second one is the title of the GUI.
 
 > See how the GUI takes in the amount of rows the GUI has, not the amount of slots. So where as you would previously specify 36 slots, you'd now specify 4 rows.
 ```java
-Gui gui = new Gui(5, "My GUI");
+ChestGui gui = new ChestGui(5, "My GUI");
 ```
 This will create a GUI with 5 rows and a title saying "My GUI".
+> While you might want to create other types of guis than a chest, it's recommended to follow this first if you're unfamiliar with this framework. Afterwards you can see how to create different types of guis.
 
 Keep in mind that this is the amount of rows present in the top-half of the inventory, the four rows in the bottom part are not included into the count needed to specify in the constructor parameters.
 
@@ -44,13 +45,14 @@ Inventory inventory = gui.getInventory();
 ```
 ## XML
 
-If you have an XML file defined for your GUI, you can load it by calling `load` on the `Gui` class. This takes in two parameters; the class you want to load the GUI into and the input stream pointing to the XML file.
+If you have an XML file defined for your GUI, you can load it by calling `load` on the `ChestGui` class. This takes in two parameters; the class you want to load the GUI into and the input stream pointing to the XML file.
 ```java
-Gui gui = Gui.load(this, myXMLFile);
+ChestGui gui = ChestGui.load(this, myXMLFile);
 ```
-Alright, so the plugin is self-explanatory, just the main class of your plugin.  
-The second parameter is a little different though. If you have specified any kind of methods or fields that will be accessed you need to specify the class in which these methods and fields are located. That's what the second parameter is for. This will almost always be the class you're in, so if you aren't really sure what to do, just specify `this`.  
-The third parameter is the InputStream to your XML file. There is a built-in method in Bukkit for getting this, namely
+> You can either specify in the code which type of gui you want (as done here) or specify this in the XML file and then you can load the XML file via `Gui.load`, on the pages for different types of guis is explained how this can be done.
+
+If you have specified any kind of methods or fields that will be accessed you need to specify the class in which these methods and fields are located. That's what the firsy parameter is for. This will almost always be the class you're in, so if you aren't really sure what to do, just specify `this`.  
+The second parameter is the InputStream to your XML file. There is a built-in method in Bukkit for getting this, namely
 ```java
 InputStream inputStream = plugin.getResource("gui.xml");
 ```
@@ -74,7 +76,7 @@ In the XML file:
 ```
 In the code:
 ```java
-Gui gui; //this field will get initialized with the gui
+ChestGui gui; //this field will get initialized with the gui
 ```
 #### onTopClick attribute
 You can also specify an onTopClick attribute. Here you can specify the method name of the method that will be called once someone has clicked on the top-half of the GUI.
