@@ -42,42 +42,19 @@ if (item == null || !item.isVisible()) {
 ```
 Nu moeten we de juiste x en y coordinaten bereken gebaseerd op onze index. Dit kunnen we doen met behulp van de deel- en modulusoperator.
 ```java
-int x = index % Math.min(length, maximumLengte);
-int y = index / Math.min(height, maximumHoogte);
+int x = index % Math.min(lengte, maximumLengte);
+int y = index / Math.min(lengte, maximumLengte);
 ```
 Nu willen we kijken of deze locatie binnen de GUI is. Houd er rekening mee dat je de paneel-offset moet toevoegen voor elk item.
 ```java
-if (x + paneelOffsetX > 9 || y + paneelOffsetY > inventaris.getSize() / 9 + 4) {
+if (x + paneelOffsetX > Math.min(lengte, maximumLengte) || y + paneelOffsetY > Math.max(hoogte, maximumHoogte)) {
     continue;
 }
 ```
 Nu we aan alle criteria voldoen kunnen we het item in het paneel plaatsen.
 ```java
-inventory.setItem((getX() + x + paneelOffsetX) * getLength() + y + paneelOffsetY, item.getItem());
+inventory.setItem(item.getItem(), getX() + x + paneelOffsetX, getY() + y + paneelOffsetY);
 ```
-Echter kan ons item ook onder de initiële inventaris in de onderste helft terecht komen dat wordt gerepresenteerd door de `PlayerInventory`. Eerst moeten we controleren of ons y-coördinaat buiten de initiële inventaris is.
-```java
-if (getY() + y + paneelOffsetY >= gui.getRows()) {
-
-}
-```
-Je kan hier een `else`-blok aan hangen en de code die we hiervoor hebben geschreven daar in stoppen, want als we niet in de onderste helft zijn, kunnen we het item in de bovenste helft plaatsen.
-
-In dit `if`-blok moeten we eerst het volgende aanroepen.
-```java
-gui.setState(Gui.State.BOTTOM);
-```
-Dit laat ons GUI weten dat we in de onderste helft zijn en het zal nu de spelers' inventarissen onthouden en legen. Roep **niet** `gui.setState(Gui.State.TOP)` aan wanneer je iets in de bovenste helft van de inventaris stopt. Het framework regelt de bovenste helft zelf.
-
-Helaas voor ons is de nummering in de onderste helft van de inventaris iets lastiger om mee te werken. De eerste rij is de hotbar, met rij één tot en met drie de inventaris van de speler van boven naar beneden. Eerst gaan we kijken of ons item in de hotbar geplaatst moet worden.
-```java
-if (getY() + y + paneelOffsetY == gui.getRows() + 3) {
-
-} else {
-
-}
-```
-In het `if`-blok kunnen we dan het item op de coördinaten `getX() + x + paneelOffsetX` plaatsen. Omdat de y hier nul is, kunnen we dat gedeelte helemaal negeren. In het `else`-blok kunnen we de juiste positie als volgt berekenen `(((getY() + y + paneelOffsetY) - gui.getRows()) + 1) * 9 + (getX() + x + paneelOffsetX)`
 
 Nu zijn we klaar met het `display`-gedeelte dus nu moeten we naar het uitvoeren van klikken gaan. Ga naar de `click` functie en verwijder de `super` aanroep. De `click`-functie is makkelijker, omdat we al gegevens van de item hebben die we kunnen gebruiken.
 
