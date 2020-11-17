@@ -47,38 +47,14 @@ int y = index / Math.min(length, maxLength);
 ```
 Now we want to check if these locations are inside the GUI. Keep in mind to apply the pane offset for each item.
 ```java
-if (x + paneOffsetX > 9 || y + paneOffsetY > inventory.getSize() / 9) {
+if (x + paneOffsetX > Math.min(length, maxLength) || y + paneOffsetY > Math.min(height, maxHeight)) {
   continue;
 }
 ```
 Now since we've met all criteria, we can set the item in the pane.
 ```java
-inventory.setItem((getX() + x + paneOffsetX) * getLength() + getY() + y + paneOffsetY, item.getItem());
+inventoryComponent.setItem(item.getItem(), getX() + x + paneOffsetX, getY() + y + paneOffsetY);
 ```
-However, our pane can also extend beyond the initial given inventory into the bottom-half of the GUI, which is represented by the PlayerInventory. First we have to check if our final y coordinate extends beyond the initial size of the GUI:
-```java
-if (getY() + y + paneOffsetY >= gui.getRows()) {
-
-}
-```
-You can attach an else-block to this and put the statement we wrote before into there, since if we do not go into the bottom-half we can put it into the normal inventory.
-
-Inside the if block we will first need to call the following:
-```java
-gui.setState(Gui.State.BOTTOM);
-```
-This let's our GUI know that we're going into the bottom-half and it will now cache and clear player inventories correctly for us. Do **not** call `gui.setState(Gui.State.TOP)` when you put something in the top-half of the inventory, however. The library will take care of ensuring the top state.
-
-Now, sadly for us, the numbering in the bottom-half of the inventory is a little bit more difficult to work with. The first row is the hotbar with row 1-3 being the inventory of the player from top to bottom. First we're going to check if our intended position is in the bottom area:
-```java
-if (getY() + y + paneOffsetY == gui.getRows() + 3) {
-
-} else {
-
-}
-```
-In the if block we can then put our item in the inventory at the following coordinates: `start.getX() + x + paneOffsetX`. Since the y is 0 here, we can ignore that part entirely.
-In the else statement we can calculate the correct position as follows: `(((getY() + y + paneOffsetY) - gui.getRows()) + 1) * 9 + (getX() + x + paneOffsetX)`
 
 Alright, now we're done for the display part, now we need to go over to click handling. So go to the `click` method and remove the super call. The item stores internal data we can use to identify the item, which is what we'll be making use of here. First we have to check if we actually clicked on an item, though.
 ```java
