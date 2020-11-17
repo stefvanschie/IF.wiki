@@ -2,7 +2,7 @@ Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Examples)
 
 ## Navigator
 ```java
-Gui gui = new Gui(3, "Navigator");
+ChestGui gui = new ChestGui(3, "Navigator");
 
 gui.setOnGlobalClick(event -> event.setCancelled(true));
 
@@ -48,7 +48,7 @@ gui.addPane(navigatiePaneel);
 ## GUI met meerdere pagina's
 ### Code
 ```java
-Gui gui = new Gui(plugin, 6, "Pagina's!");
+ChestGui gui = new ChestGui(plugin, 6, "Pagina's!");
 
 PaginatedPane paneel = new PaginatedPane(0, 0, 9, 5);
 
@@ -147,7 +147,7 @@ class WillekeurigPaneel extends Pane {
   }
 
   @Override
-  public void display(Gui gui, Inventory inventaris, PlayerInventory dlspelerInventaris, int paneelOffsetX, int paneelOffsetY, int maximumLengte, int maximumHoogte) {
+  public void display(InventoryComponent inventariscomponent, int paneelOffsetX, int paneelOffsetY, int maximumLengte, int maximumHoogte) {
     for (int index = 0; index < items.length; index++) {
       GuiItem item = items[i];
 
@@ -156,29 +156,18 @@ class WillekeurigPaneel extends Pane {
       }
 
       int x = index % Math.min(lengte, maximumLengte);
-      int y = index / Math.min(hoogte, maximumHoogte);
+      int y = index / Math.min(lengte, maximumLengte);
 
-      if (getY() + y + paneelOffsetY >= gui.getRows()) {
-      
-  gui.setState(Gui.State.BOTTOM);
-
-        if (getY() + y + paneelOffsetY == gui.getRows() + 3) {
-          spelerInventaris.setItem(getX() + x + paneelOffsetX, item.getItem());
-        } else {
-          spelerInventaris.setItem((((getY() + y + paneelOffsetY) - gui.getRows()) + 1) * 9 + (getX() + x + paneelOffsetX), item.getItem());
-        }
-      } else {
-        if (x + paneelOffsetX > 9 || y + paneelOffsetY > inventaris.getSize() / 9) {
-          continue;
-        }
-
-        inventaris.setItem((getX() + x + paneelOffsetX) * getLength() + getY() + y + paneelOffsetY, item.getItem());
+      if (x + paneelOffsetX > Math.min(lengte, maximumLengte) || y + paneelOffsetY > Math.min(hoogte, maximumHoogte)) {
+        continue;
       }
+
+      inventariscomponent.setItem(item.getItem(), getX() + x + paneelOffsetX, getY() + y + paneelOffsetY);
     }
   }
 
   @Override
-  public boolean click(Gui gui, InventoryClickEvent event, int paneelOffsetX, int paneelOffsetY, int maximumLengte, int maximumHoogte) {
+  public boolean click(Gui gui, InventoryClickEvent event, int slot, int paneelOffsetX, int paneelOffsetY, int maximumLengte, int maximumHoogte) {
     ItemStack itemStack = event.getCurrentItem();
 
     if (itemStack == null) {
