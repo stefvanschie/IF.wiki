@@ -1,5 +1,3 @@
-**Deze pagina is onder constructie**
-
 Languages: [[Engels (English)|https://github.com/stefvanschie/IF/wiki/GUI-types]]
 
 Om te zien hoe een kist-gui werkt, zie de [[GUI|https://github.com/stefvanschie/IF/wiki/GUI-(Dutch)]] pagina; die pagina is ook een goede introductie voor guis in het algemeen.
@@ -56,3 +54,44 @@ De werkbank heeft twee inventariscomponenten: invoer en uitkomst die kunnen word
 De dispenser en dropper werken identiek. Elk heeft één inventariscomponent: inhoud die kan worden opgeroepen via `getContentsComponent`. Deze heeft een drie-bij-drie gebied van slots.
 
 ![De rode rand toont het inhoud-component](https://i.imgur.com/n59HEbM.png)
+
+### Betoveringstafel
+De betoveringstafel heeft één inventariscomponent: invoer die kan worden opgeroepen via `getInputComponent`. Deze heeft één slot.
+
+![De rode rand toont het invoercomponent](https://i.imgur.com/e0ZiA5g.png)
+
+### Slijpsteen
+De slijpsteen heeft twee inventariscomponenten: items en resultaat die kunnen worden opegroepen via `getItemsComponent` en `getResultComponent`. De eerste heeft een één-bij-twee gebied van slots en de tweede heeft één slot.
+
+![De rode rand toont het items-component; de blauwe rand toont het resultaatcomponent](https://i.imgur.com/Rvjnk9c.png)
+
+### Trechter
+De trechter heeft één inventariscomponent: slots die kan worden opgeroepen via `getSlotsComponent`. Deze heeft een vijf-bij-één gebied van slots.
+
+![De rode rand toont het slots-component](https://i.imgur.com/7Qhm2tz.png)
+
+### Smeedstafel
+De smeedstafel heeft drie inventariscomponenten: eerste item, tweede item en resultaat die kunnen worden opgeroepen via `getFirstItemComponent`, `getSecondItemComponent` en `getResultaatComponent`. Deze hebben allemaal één slot.
+
+![De rode rand toont het eerste-item-component; de blauwe rand toont het tweede-item-component; de groene rand toont het resultaatcomponent](https://i.imgur.com/ngNfaVa.png)
+
+### Steenzaag
+De steenzaag heeft twee inventariscomponenten: invoer en resultaat die kunnen worden opgeroepen via `getInputComponent` en `getResultComponent`. Deze hebben beiden één slot.
+
+![De rode rand toont het invoercomponent; de blauwe rand toont het resultaatcomponent](https://i.imgur.com/sL5mX09.png)
+
+## XML
+Er zijn twee manieren om de soort gui te veranderen wanneer je met XML werkt. De eerste optie is om niet het soort gui te specificeren in het XML-bestand, maar dit te specificeren wanneer je het XML-bestand laadt. In dit geval wordt het soort gui waarmee je het XML-bestand laadt het soort gui dat wordt gebruikt. Bijvoorbeeld, een XML-bestand laden via `CraftingTableGui.load` zal een gui van een werkbank maken. De tweede optie is om het soort gui in het XML-bestand te specificeren. Dit kan gedaan worden door het `type`-attribuut toe te voegen aan de `XML`-tag. Dit bepaald welk soort gui het XML-bestand representeert.
+```xml
+<gui title="Mijn kartografietafel" type="cartography-table" />
+```
+Zowel het soort in het XML-bestand als in de codering specificeren is ook toegestaan, maar je kan geen XML-bestand zonder type inladen via `Gui.load`: tenminste één van de opties moet aanwezig zijn.
+
+Om een specific inventariscomponent te gebruiken in een XML-bestand moet je een nieuwe tag aan het `gui`-element toevoegen. Deze `tag` moet `component` heten en moet een `naam`-attribuut hebben die de naam van het inventariscomponent specificeert. De componentnamen zijn op dezelfde manier geschreven als op deze pagina met streepjes in plaats van spaties.
+```xml
+<gui title="Mijn betoveringstafel" type="enchanting-table">
+  <component name="input">
+    <staticpane x="0" y="0" length="2" height="1" />
+  </component>
+</gui>
+```
