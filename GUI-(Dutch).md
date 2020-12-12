@@ -35,6 +35,14 @@ Gebruik deze functies niet voor klikken op individuele items; er zijn veel makke
 
 Het verschild tussen de verschillende soorten klik is als volgt. Boven- en onderkant worden alleen aangeroepen wanneer de speler op de bovenste of onderste helft klikt respectievelijk. Globale klik wordt aangeroepen zolang je in de inventaris klikt. Buiten-klik wordt aangeroepen als je buiten de inventaris klikt.
 
+Hetzelfde systeem dat gebruikt wordt voor klikken bestaat ook voor slepen. De enige uitzondering hierop is dat er geen buiten-sleep is omdat items niet buiten de gui kunnen worden gesleept. Als het slepen door zowel de boven- als de onderkant gaat worden zowel de boven- en onderkant aangeroepen. Dit in tegenstelling tot het klikken waarbij de boven- en onderkant niet beiden voor dezelfde klik kunnen worden aangeroepen.
+
+```java
+gui.setOnTopDrag(event -> {});
+gui.setOnBottomDrag(event -> {});
+gui.setOnGlobalDrag(event -> {});
+```
+
 Als je wilt, voor welke reden dan ook, kan je ook alle panelen, alle items en de inventaris zelf krijgen van de GUI.
 ```java
 Collection<Pane> panes = gui.getPanes();
