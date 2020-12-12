@@ -37,6 +37,14 @@ Don't use these methods for click events on single items; there are much easier 
 
 The difference between the different clicks is as follows. Top and bottom will only be called when a player clicks in the top-half/bottom-half of the inventory respectively. Global click will fire as long as you click inside the inventory. Outside click will fire when you clicked outside of the inventory.
 
+The same overall system used for clicks is in place for drag events, which can be defined on gui level. The only exception is that there is not outside drag event, since items cannot be dragged outside of the gui. In case a drag goes both in the top and bottom area of the gui, both events for the top and bottom half will be fired, unlike the clicks where the top or bottom are mutually exclusive.
+
+```java
+gui.setOnTopDrag(event -> {});
+gui.setOnBottomDrag(event -> {});
+gui.setOnGlobalDrag(event -> {});
+```
+
 If you want to for any particular reason, you can also get all the panes, all the items and the inventory itself from the GUI.
 ```java
 Collection<Pane> panes = gui.getPanes();
