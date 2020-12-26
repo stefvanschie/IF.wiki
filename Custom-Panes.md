@@ -42,8 +42,8 @@ if (item == null || !item.isVisible()) {
 ```
 Now we want to calculate the correct x and y coordinates based on our index, which we can do by using division and the modulo operator.
 ```java
-int x = index % Math.min(length, maxLength);
-int y = index / Math.min(length, maxLength);
+int x = index % inventoryComponent.getLength();
+int y = index / inventoryComponent.getLength();
 ```
 Now we want to check if these locations are inside the GUI. Keep in mind to apply the pane offset for each item.
 ```java
