@@ -42,8 +42,8 @@ if (item == null || !item.isVisible()) {
 ```
 Nu moeten we de juiste x en y coordinaten bereken gebaseerd op onze index. Dit kunnen we doen met behulp van de deel- en modulusoperator.
 ```java
-int x = index % Math.min(lengte, maximumLengte);
-int y = index / Math.min(lengte, maximumLengte);
+int x = index % inventarisComponent.getLength();
+int y = index / inventarisComponent.getLength();
 ```
 Nu willen we kijken of deze locatie binnen de GUI is. Houd er rekening mee dat je de paneel-offset moet toevoegen voor elk item.
 ```java
