@@ -21,6 +21,11 @@ If you want to change the amount of rows or the title later, you can call `setRo
 
 There are also getters for the amount of rows and the title, `getRows` and `getTitle` (resp.).
 
+To show the created gui to a player, you can call `Gui#show` with the player you want to show the gui to.
+```java
+gui.show(thePlayer);
+```
+
 If you make any change to any part of the GUI, you'll have to update it. You can do so by calling `update` on the GUI object to update the GUI for every player that is currently viewing it.
 ```java
 gui.update();
