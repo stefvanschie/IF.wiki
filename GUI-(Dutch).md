@@ -19,6 +19,11 @@ Als je het aantal rijen of de titel wil veranderen kan je `setRows` en `setTitle
 
 Er zijn ook functies om het aantal rijen en de titel te krijgen: `getRows` en `getTitle` respectievelijk.
 
+Om de gemaakte gui aan een speler te laten zien kan je `Gui#show` aanroepen met de speler aan wie je de gui wilt laten zien.
+```java
+gui.show(deSpeler);
+```
+
 Als je verandering maakt aan een gedeelte van de GUI, moet je deze bijwerken. Dit kan je doen door `update` op het GUI object aan te roepen om de GUI bij te werken voor elke speler die deze bekijkt.
 ```java
 gui.update();
