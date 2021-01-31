@@ -53,7 +53,7 @@ if (x + paneelOffsetX > Math.min(lengte, maximumLengte) || y + paneelOffsetY > M
 ```
 Nu we aan alle criteria voldoen kunnen we het item in het paneel plaatsen.
 ```java
-inventory.setItem(item.getItem(), getX() + x + paneelOffsetX, getY() + y + paneelOffsetY);
+inventory.setItem(item, getX() + x + paneelOffsetX, getY() + y + paneelOffsetY);
 ```
 
 Nu zijn we klaar met het `display`-gedeelte dus nu moeten we naar het uitvoeren van klikken gaan. Ga naar de `click` functie en verwijder de `super` aanroep. De `click`-functie is makkelijker, omdat we al gegevens van de item hebben die we kunnen gebruiken.
