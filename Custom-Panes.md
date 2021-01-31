@@ -53,7 +53,7 @@ if (x + paneOffsetX > Math.min(length, maxLength) || y + paneOffsetY > Math.min(
 ```
 Now since we've met all criteria, we can set the item in the pane.
 ```java
-inventoryComponent.setItem(item.getItem(), getX() + x + paneOffsetX, getY() + y + paneOffsetY);
+inventoryComponent.setItem(item, getX() + x + paneOffsetX, getY() + y + paneOffsetY);
 ```
 
 Alright, now we're done for the display part, now we need to go over to click handling. So go to the `click` method and remove the super call. The item stores internal data we can use to identify the item, which is what we'll be making use of here. First we have to check if we actually clicked on an item, though.
