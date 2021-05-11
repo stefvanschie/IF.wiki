@@ -6,7 +6,7 @@ ChestGui gui = new ChestGui(3, "Navigator");
 
 gui.setOnGlobalClick(event -> event.setCancelled(true));
 
-OutlinePane background = new OutlinePane(0, 0, 9, 3, Pane.Priority.LOWEST);
+OutlinePane background = new OutlinePane(0, 0, 9, 3, Priority.LOWEST);
 background.addItem(new GuiItem(new ItemStack(Material.BLACK_STAINED_GLASS_PANE)));
 background.setRepeat(true);
 
