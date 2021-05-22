@@ -45,6 +45,56 @@ gui.addPane(navigatiePaneel);
 ```
 ![Het navigator GUI zoals geproduceerd door bovenstaand stukje code](https://i.imgur.com/CnfYvqb.png)
 
+## Amount selector
+```java
+ChestGui gui = new ChestGui(3, "Select amount");
+
+ItemStack item = new ItemStack(Material.DIAMOND);
+
+OutlinePane itemPaneel = new OutlinePane(4, 1, 1, 1);
+itemPaneel.addItem(new GuiItem(item));
+
+Label minder = new Label(2, 1, 1, 1, Font.OAK_PLANKS);
+minder.setText("-");
+minder.setVisible(false);
+
+Label meer = new Label(6, 1, 1, 1, Font.OAK_PLANKS);
+meer.setText("+");
+
+if (item.getMaxStackSize() == 1) {
+    meer.setVisible(false);
+}
+
+minder.setOnClick(event -> {
+    item.setAmount(item.getAmount() - 1);
+
+    if (item.getAmount() == 1) {
+        minder.setVisible(false);
+    }
+
+    meer.setVisible(true);
+
+    gui.update();
+});
+
+meer.setOnClick(event -> {
+    item.setAmount(item.getAmount() + 1);
+
+    minder.setVisible(true);
+
+    if (item.getAmount() == item.getMaxStackSize()) {
+        meer.setVisible(false);
+    }
+
+    gui.update();
+});
+
+gui.addPane(itemPaneel);
+gui.addPane(minder);
+gui.addPane(meer);
+```
+![The amount selector GUI as produced by the above code snippet](https://i.imgur.com/CZ1q7W0.png)
+
 ## GUI met meerdere pagina's
 ### Code
 ```java
