@@ -10,6 +10,10 @@ Je kan ook programmatisch tussen deze twee opties wisselen door de `toggle` meth
 ```java
 wisselKnop.toggle();
 ```
+Om te kijken of de wisselknop op dit moment aan of uit staat kan je `isEnabled` aanroepen. Deze retourneert `true` als de wisselknop aan staat en `false` als deze uit staat.
+```java
+boolean aan = wisselKnop.isEnabled();
+```
 
 ## XML
 Alles van [Panes](https://github.com/stefvanschie/IF/wiki/Panes-(Dutch)) kan hier ook gebruikt worden.
