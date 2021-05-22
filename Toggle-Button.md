@@ -10,6 +10,10 @@ You can also toggle between these options, if you wish to do so, programmaticall
 ```java
 toggleButton.toggle();
 ```
+To view whether the toggle button is currently enabled or disabled, you can call `isEnabled`, which returns true if the button is enabled and false if it is not.
+```java
+boolean enabled = toggleButton.isEnabled();
+```
 
 ## XML
 Everything from [[Panes]] also applies here.
