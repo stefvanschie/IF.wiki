@@ -45,6 +45,56 @@ gui.addPane(navigationPane);
 ```
 ![The navigator GUI as produced by the above code snippet](https://i.imgur.com/CnfYvqb.png)
 
+## Amount selector
+```java
+ChestGui gui = new ChestGui(3, "Select amount");
+
+ItemStack item = new ItemStack(Material.DIAMOND);
+
+OutlinePane itemPane = new OutlinePane(4, 1, 1, 1);
+itemPane.addItem(new GuiItem(item));
+
+Label decrement = new Label(2, 1, 1, 1, Font.OAK_PLANKS);
+decrement.setText("-");
+decrement.setVisible(false);
+
+Label increment = new Label(6, 1, 1, 1, Font.OAK_PLANKS);
+increment.setText("+");
+
+if (item.getMaxStackSize() == 1) {
+    increment.setVisible(false);
+}
+
+decrement.setOnClick(event -> {
+    item.setAmount(item.getAmount() - 1);
+
+    if (item.getAmount() == 1) {
+        decrement.setVisible(false);
+    }
+
+    increment.setVisible(true);
+
+    gui.update();
+});
+
+increment.setOnClick(event -> {
+    item.setAmount(item.getAmount() + 1);
+
+    decrement.setVisible(true);
+
+    if (item.getAmount() == item.getMaxStackSize()) {
+        increment.setVisible(false);
+    }
+
+    gui.update();
+});
+
+gui.addPane(itemPane);
+gui.addPane(decrement);
+gui.addPane(increment);
+```
+![The amount selector GUI as produced by the above code snippet](https://i.imgur.com/CZ1q7W0.png)
+
 ## Multi-page GUI
 ### Code
 ```java
