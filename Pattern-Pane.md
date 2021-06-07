@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Pattern-Pane-(Dutch))
+
 The pattern pane allows you to specify a pattern based on which the pane will be filled with the corresponding items. This allows you to easily specify complex arrangements of items, which would otherwise require a tedious amount of manual placement. A pattern for the pane is created by specifying multiple lines of characters in which each character represents some item. For example, the following pattern has a border of items, a single item in the center and the center row is taken up by a different item yet.
 ```
 111111111
