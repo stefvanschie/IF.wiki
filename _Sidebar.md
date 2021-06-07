@@ -7,6 +7,7 @@
     * [[Outline Pane]]
     * [[Paginated Pane]]
     * [[Masonry Pane]]
+    * [[Pattern Pane]]
     * [[Custom Panes]]
   * Components
     * [[Percentage Bar]]
