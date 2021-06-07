@@ -1,4 +1,4 @@
-Languages: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Pattern-Pane)
+Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Pattern-Pane)
 
 Met het patronenpaneel kan je makkelijk een patroon aangeven waarop het paneel wordt gevuld met de bijbehorende items. Dit zorgt ervoor dat je makkelijk een ingewikkelde formatie van items kan specificeren, die anders veel handmatig werk zou kosten. Een patroon voor het paneel kan je maken door meerdere regels tekens neer te zetten, waarin elk teken voor een item staat. Bijvoorbeeld, het volgende patroon heeft een rand van items, één los item in het midden en de middelste rij bestaat uit weer een ander item.
 ```
