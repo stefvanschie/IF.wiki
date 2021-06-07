@@ -23,12 +23,12 @@ pane.bindItem('1', new GuiItem(new ItemStack(Material.GRAY_STAINED_GLASS_PANE)))
 Now all ones in our pattern will correspond to a gray stained glass pane. Any character appearing in the pattern that is not bound to a character will simply not be shown.
 
 You can also flip the items in the pane horizontally or vertically or both at the same time. When flipping the items horizontally all items are moved along the x-axis and when flipping the items vertically all items are moved along the y-axis. You can flip the pane horizontally and vertically respectively as follows:
-```
+```java
 pane.flipHorizontally(true);
 pane.flipVertically(true);
 ```
 You can also specify a rotation for square panes. There are four different rotations; 0, 90, 180, 270. These rotations are in degrees. Each rotation is applied clockwise, if you want a counter-clockwise rotation, you'll have to calculate the amount of degrees the pane would be rotated if you went clockwise. You can set the rotation as follows:
-```
+```java
 pane.setRotation(90);
 ```
 This will have set the rotation of the pane to ninety degrees.
