@@ -15,7 +15,7 @@ Dit maakt een GUI met 5 rijen en een titel die zegt "Mijn GUI".
 Houd er rekening mee dat dit het aantal rijen is voor de bovenste helft van de inventaris, de vier rijen in het onderste gedeelte zijn niet inbegrepen in dit aantal.
 
 Als je het aantal rijen of de titel wil veranderen kan je `setRows` en `setTitle` aanroepen (resp.).
->Na elke functie-aanroep op een GUI of paneel moet je handmatig de GUI bijwerken. Deze twee functies zijn echter een uitzondering. Vanwege technische redenen zullen deze functies zelf de GUI bijwerken. Als het mogelijk is, roep deze functies als laatste in een reeks zodat je de GUI niet weer hoeft bij te werken.
+>Na elke functie-aanroep op een GUI of paneel moet je handmatig de GUI bijwerken.
 
 Er zijn ook functies om het aantal rijen en de titel te krijgen: `getRows` en `getTitle` respectievelijk.
 
