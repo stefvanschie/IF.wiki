@@ -70,6 +70,13 @@ De trechter heeft één inventariscomponent: slots die kan worden opgeroepen via
 
 ![De rode rand toont het slots-component](https://i.imgur.com/7Qhm2tz.png)
 
+### Handelaar
+De handelaar heeft één inventariscomponent: input die kan worden opgeroepen via `getInputComponent`. Deze heeft een twee-bij-één gebied van slots.
+
+![De rode rand toont het input-component](https://i.imgur.com/JtaxLJv.png)
+
+Je kan ook ruilen aan de handelaar toevoegen via `addTrade`.
+
 ### Smeedstafel
 De smeedstafel heeft drie inventariscomponenten: eerste item, tweede item en resultaat die kunnen worden opgeroepen via `getFirstItemComponent`, `getSecondItemComponent` en `getResultaatComponent`. Deze hebben allemaal één slot.
 
