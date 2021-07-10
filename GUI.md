@@ -10,7 +10,7 @@ To create a GUI simply create a new `ChestGui` object. The `ChestGui` takes in t
 ```java
 ChestGui gui = new ChestGui(5, "My GUI");
 ```
-This will create a GUI with 5 rows and a title saying "My GUI".
+This will create a GUI with 5 rows and a title saying "My GUI". You can also use Adventure components for the title. To do this, wrap your `Component` into a `ComponentHolder` via `ComponentHolder.of` and pass this as the title of the gui.
 > While you might want to create other types of guis than a chest, it's recommended to follow this first if you're unfamiliar with this framework. Afterwards you can see how to create different types of guis.
 
 Keep in mind that this is the amount of rows present in the top-half of the inventory, the four rows in the bottom part are not included into the count needed to specify in the constructor parameters.
