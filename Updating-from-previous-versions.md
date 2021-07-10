@@ -36,3 +36,7 @@ The constructor for guis can no longer be called with a `Plugin`: remove this pa
 ## 0.9.0
 
 Code related to setting the state of a gui should be removed; the framework now handles this itself and doesn't require additional code to decide the state for it. The click method in panes now take in the upper `InventoryComponent` in which the pane resides. Please add this parameter to your method signature for custom panes.
+
+## 0.10.0
+
+`Gui#setTitle` and `ChestGui#setRows` no longer auto-update the gui and need to be updated manually after setting them. `Gui#getInventory` and `Gui#createInventory` have been moved to `InventoryBased`. `NamedGui#createInventory(String)` no longer exists.
