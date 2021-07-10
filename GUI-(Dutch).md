@@ -9,7 +9,7 @@ Om een GUI te maken, maak je simpelweg een nieuw `ChestGui` object. De `ChestGui
 ```java
 ChestGui gui = new ChestGui(5, "Mijn GUI");
 ```
-Dit maakt een GUI met 5 rijen en een titel die zegt "Mijn GUI".
+Dit maakt een GUI met 5 rijen en een titel die zegt "Mijn GUI". Je kan ook componenten van Adventure gebruiken voor de titel. Om dit te doen, stop je `Component` in een `ComponentHolder` via `ComponentHolder.of` en gebruik deze als titel voor de gui.
 >Alhoewel je misschien andere soorten guis wil maken dan kisten is het aan te raden om eerst deze pagina te volgen als je onbekend bent met dit framework. Daarna kan je zien hoe je andere soorten guis maakt.
 
 Houd er rekening mee dat dit het aantal rijen is voor de bovenste helft van de inventaris, de vier rijen in het onderste gedeelte zijn niet inbegrepen in dit aantal.
