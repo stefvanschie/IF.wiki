@@ -71,6 +71,13 @@ The hopper has one inventory component: slots which can be accessed via `getSlot
 
 ![The red border shows the slots component](https://i.imgur.com/7Qhm2tz.png)
 
+### Merchant
+The merchant has one inventory component: input which can be accessed via `getInputComponent`. This represents a two by one area of slots.
+
+![The red border shows the input component](https://i.imgur.com/JtaxLJv.png)
+
+You can also add trades to the merchant gui via `addTrade`.
+
 ### Smithing table
 The smiting table has three inventory components: first item, second item and result which can be accessed via `getFirstItemComponent`, `getSecondItemComponent` and `getResultComponent`. These all represent one slot.
 
