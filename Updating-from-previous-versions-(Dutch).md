@@ -29,3 +29,6 @@ De constructor voor guis kunnen niet langer worden aangeroepen met een `Plugin`:
 ## 0.9.0
 
 Codering gerelateerd aan het veranderen van de gui staat moet worden verwijderd; het framework doet dit nu zelf en heeft geen extra code nodig om de staat te bepalen. De `click` methode in panelen hebben nu de bovenliggende `InventoryComponent` waarin het paneel zich bevindt als parameter. Voeg deze parameter toe aan je parameterlijst voor eigen panelen.
+
+## 0.10.0
+`Gui#setTitle` en `ChestGui#setRows`  updaten niet meer automatische de gui en moeten handmatig worden ge-updatet nadat deze gebruikt worden. `Gui#getInventory` en `Gui#createInventory` zijn verplaatst naar `InventoryBased`. `NamedGui#createInventory(String)` bestaat niet meer.
