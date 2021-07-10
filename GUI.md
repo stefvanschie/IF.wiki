@@ -17,7 +17,7 @@ Keep in mind that this is the amount of rows present in the top-half of the inve
 
 If you want to change the amount of rows or the title later, you can call `setRows` and `setTitle` respectively.
 
-> Every method called on a GUI or pane requires you to update the GUI manually. These two methods are an exception however. Due to technical reasons, these two methods will cause an update by themselves. If possible, call these methods last in a chain as you don't have to update the GUI again.
+> Every method called on a GUI or pane requires you to update the GUI manually.
 
 There are also getters for the amount of rows and the title, `getRows` and `getTitle` (resp.).
 
