@@ -45,7 +45,7 @@ paneel.setRepeat(true);
 ```
 Nu zullen de items in het paneel herhaald worden voor het volledige paneel.
 
-Als laatste kan je ook een maskeer specificeren voor het paneel. Een masker is een manier om aan te geven welke plekken wel een item mogen hebben en welke plekken moeten worden overgeslagen en daarom geen item moeten krijgen. In tegenstelling tot het gat-eigenschap die hierboven is uitgelegd, kan je hiermee elke hoeveelheid plekken in elke positie plaatsen die je wilt, terwijl het gat alleen maar aangeeft dat elke zoveel plekken overgeslagen moeten worden. Om een masker te maken, moet je eerst de `Mask` constructor aanroepen met de plekken die je graag wilt gebruiken.
+Je kan ook een masker specificeren voor het paneel. Een masker is een manier om aan te geven welke plekken wel een item mogen hebben en welke plekken moeten worden overgeslagen en daarom geen item moeten krijgen. In tegenstelling tot het gat-eigenschap die hierboven is uitgelegd, kan je hiermee elke hoeveelheid plekken in elke positie plaatsen die je wilt, terwijl het gat alleen maar aangeeft dat elke zoveel plekken overgeslagen moeten worden. Om een masker te maken, moet je eerst de `Mask` constructor aanroepen met de plekken die je graag wilt gebruiken.
 ```java
 new Mask(
     "01",
@@ -57,6 +57,11 @@ Dit maakt een masker, waar alleen deplek in de rechterboven hoek en de plek in d
 paneel.applyMask(masker);
 ```
 Wanneer een masker is gespecificeerd op het paneel, zal de gat-eigenschap niet elke zoveel plekken overslaan zoals normaal, maar alleen de plekken overslaan die in het masker gespecificeerd zijn. Bijvoorbeeld, als een maskeer is gespecificeerd met maar vier 'geactiveerde' plekken en een gat van één is gespcificeerd, zulleen alleen de eerste en derde plek dit gespecificeerd zijn in het masker een item krijgen: de tweede en vierde plek krijgen niets, onafhankelijk hoe deze plekken gepositioneerd zijn in relatie tot andere plekken.
+
+Als laatste kan je een uitlijning specificeren. Standaard staat deze ingesteld op `begin` waar de items links/bovenaan worden uitgelijnd (afhankelijk van de oriëntatie). Je kan ook de uitlijning naar midden aanpassen, om de items in het paneel te centreren. Centreren hangt af van de oriëntatie: voor een horizontale oriëntatie worden de items horizontaal gecentreerd en voor een verticale oriëntatie worden de items verticaal gecentreerd. Houd er rekening mee dat het midden afhankelijk is van het masker, waardoor items visueel niet gecentreerd kunnen lijken als een masker bepaalde slots uitgeschakeld heeft. Als er twee slots het midden zijn, worden de items geplaatst in het slot naar links/boven.
+```java
+paneel.align(OutlinePane.Alignment.CENTER);
+```
 
 ## XML
 Alles dat is laten zien in [Panes](https://github.com/stefvanschie/IF/wiki/Panes-(Dutch)) kan ook in het Outline Pane gebruikt worden.
@@ -88,6 +93,11 @@ Je kan ook het gat specificeren met het `gap`-attribuut met de hoevelheeid lege 
 ```xml
 <outlinepane x="0" y="0" length="9" height="6" gap="1"/>
 ```
-Als laatste kan je herhalen aan of uit zetten door het `repeat`-attribuut te specificeren en of `true` of `false` als waarde te specificeren.
+Je kan herhalen aan of uit zetten door het `repeat`-attribuut te specificeren en of `true` of `false` als waarde te specificeren.
 ```xml
 <outlinepane x="0" y="0" length="9" height="6" repeat="true"/>
+```
+Als laatste kan je een uitlijning opgeven door het `alignment`-attribuut te specificeren en `begin` of `center` als waarde te geven.
+```xml
+<outlinepane x="0" y="0" length="9" height="6" alignment="center"/>
+```
