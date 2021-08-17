@@ -93,7 +93,7 @@ Next you can set the gap to any value by specifying the `gap` attribute with the
 ```xml
 <outlinepane x="0" y="0" length="9" height="6" gap="1"/>
 ```
-Last of all, you can set repeat on/off by adding the `repeat` attribute and providing either `true` or `false` as the value.
+You can set repeat on/off by adding the `repeat` attribute and providing either `true` or `false` as the value.
 ```xml
 <outlinepane x="0" y="0" length="9" height="6" repeat="true"/>
 ```
