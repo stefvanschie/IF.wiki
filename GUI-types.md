@@ -1,4 +1,4 @@
-Talen: [[Dutch (Nederlands)| GUI types (Dutch)]]
+Languages: [[Dutch (Nederlands)| GUI types (Dutch)]]
 
 For how a chest gui works, please see [[GUI]]; that page is also a good introduction to GUIs overall.
 
