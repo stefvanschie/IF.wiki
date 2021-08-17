@@ -1,4 +1,4 @@
-Languages: [[Engels (English)|https://github.com/stefvanschie/IF/wiki/GUI-types]]
+Talen: [[Engels (English)|https://github.com/stefvanschie/IF/wiki/GUI-types]]
 
 Om te zien hoe een kist-gui werkt, zie de [[GUI|https://github.com/stefvanschie/IF/wiki/GUI-(Dutch)]] pagina; die pagina is ook een goede introductie voor guis in het algemeen.
 
@@ -75,7 +75,8 @@ De handelaar heeft één inventariscomponent: input die kan worden opgeroepen vi
 
 ![De rode rand toont het input-component](https://i.imgur.com/JtaxLJv.png)
 
-Je kan ook ruilen aan de handelaar toevoegen via `addTrade`.
+Je kan ook ruilen aan de handelaar toevoegen via `addTrade`. Deze ruil kan eventueel ook een korting hebben door aan te geven hoeveel korting deze ruil heeft. Bijvoorbeeld, als een item van vijf naar twee stuks is afgeprijsd, is de korting drie.
+Je kan ook de ervaring en niveau van een handelaar aanpassen, via `setExperience` en `setLevel`. De ervaring wordt getoond in een balk aan de bovenkant. Houd er rekening mee dat de hoeveelheid ervaring een handelaar kan hebben verschilt afhankelijk van het niveau van de handelaar. Als een handelaar geen ruilen heeft, zal de ervaringsbalk niet worden getoond. Het niveau wordt tekstueel getoond aan het einde van de titel van de gui en bepaalt hoeveel ervaring kan worden gespecificeerd.
 
 ### Smeedstafel
 De smeedstafel heeft drie inventariscomponenten: eerste item, tweede item en resultaat die kunnen worden opgeroepen via `getFirstItemComponent`, `getSecondItemComponent` en `getResultaatComponent`. Deze hebben allemaal één slot.
