@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Navigator-(Dutch))
+
 ## Navigator
 
 Example code for a navigator gui. This gui can for example be used to let the player travel to different places.
