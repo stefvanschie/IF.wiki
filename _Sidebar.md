@@ -20,4 +20,5 @@
 * [[XML]]
 * Examples
   * [[Navigator]]
+  * [[Amount selector]]
 * [[Updating from previous versions]]
