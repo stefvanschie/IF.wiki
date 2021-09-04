@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Amount-selector-(Dutch))
+
 ## Amount selector
 
 Example code for creating an amount selector. This can, for example, be used to let players decide how much of an item they want to buy or sell in a shop.
