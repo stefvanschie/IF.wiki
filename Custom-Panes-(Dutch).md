@@ -96,6 +96,79 @@ Als je wilt dat je paneel eigenschappen heeft voor bijvoorbeeld oriëntatie of d
 
 En dan ben je nu klaar. Als je je paneel met XML wilt laten werken kan je nog de stappen hieronder volgen.
 
+<details>
+  <summary>Bekijk volledige code</summary>
+
+```java
+class WillekeurigPaneel extends Pane {
+
+  private final GuiItem[] items;
+
+  public WillekeurigPaneel(int x, int y, int lengte, int hoogte, Priority prioriteit) {
+    super(x, y, lengte, hoogte, prioriteit);
+
+    items = new GuiItem[lengte * hoogte];
+  }
+
+  @Override
+  public void display(InventoryComponent inventariscomponent, int paneelOffsetX, int paneelOffsetY, int maximumLengte, int maximumHoogte) {
+    for (int index = 0; index < items.length; index++) {
+      GuiItem item = items[i];
+
+      if (item == null || !item.isVisible()) {
+        continue;
+      }
+
+      int x = index % Math.min(lengte, maximumLengte);
+      int y = index / Math.min(lengte, maximumLengte);
+
+      if (x + paneelOffsetX > Math.min(lengte, maximumLengte) || y + paneelOffsetY > Math.min(hoogte, maximumHoogte)) {
+        continue;
+      }
+
+      inventariscomponent.setItem(item.getItem(), getX() + x + paneelOffsetX, getY() + y + paneelOffsetY);
+    }
+  }
+
+  @Override
+  public boolean click(Gui gui, InventoryClickEvent event, int slot, int paneelOffsetX, int paneelOffsetY, int maximumLengte, int maximumHoogte) {
+    ItemStack itemStack = event.getCurrentItem();
+
+    if (itemStack == null) {
+      return false;
+    }
+
+    GuiItem item = findMatchingItem(Arrays.asList(items), itemStack);
+
+    if (item == null) {
+      return false;
+    }
+
+    item.callAction(event);
+
+    return true;
+  }
+
+  public void itemToevoegen(GuiItem item) {
+    items[ThreadLocalRandom.current().nextInt(items.length)] = item;
+  }
+
+  @Override
+  public Collection<GuiItem> getItems() {
+    return Arrays.asList(items);
+  }
+
+  @Override
+  public Collection<Pane> getPanes() {
+    return new ArrayList<>();
+  }
+
+  @Override
+  public void clear() {}
+}
+```
+</details>
+
 ## XML
 Om je paneel te laten werken met XML moeten we deze eerst registreren. Je kan je paneel als volgt registreren.
 ```java
