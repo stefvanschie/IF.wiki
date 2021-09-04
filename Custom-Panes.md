@@ -97,6 +97,79 @@ If you'd like to have properties for your pane, such as making it orientable, fl
 
 And that's it, if you want to make your pane available with XML, follow the steps below, otherwise you're done.
 
+<details>
+  <summary>View full code</summary>
+
+```java
+class RandomPane extends Pane {
+
+  private final GuiItem[] items;
+
+  public RandomPane(int x, int y, int length, int height, Priority priority) {
+    super(x, y, length, height, priority);
+
+    items = new GuiItem[length * height];
+  }
+
+  @Override
+  public void display(InventoryComponent inventoryComponent, int paneOffsetX, int paneOffsetY, int maxLength, int maxHeight) {
+    for (int i = 0; i < items.length; i++) {
+      GuiItem item = items[i];
+
+      if (item == null || !item.isVisible()) {
+        continue;
+      }
+
+      int x = index % Math.min(length, maxLength);
+      int y = index / Math.min(length, maxLength);
+
+      if (x + paneOffsetX > Math.min(length, maxLength) || y + paneOffsetY > Math.min(height, maxHeight)) {
+        continue;
+      }
+
+      inventoryComponent.setItem(item.getItem(), getX() + x + paneOffsetX, getY() + y + paneOffsetY);
+    }
+  }
+
+  @Override
+  public boolean click(Gui Gui, InventoryClickEvent event, int slot, int paneOffsetX, int paneOffsetY, int maxLength, int maxHeight) {
+    ItemStack itemStack = event.getCurrentItem();
+
+    if (itemStack == null) {
+      return false;
+    }
+
+    GuiItem item = findMatchingItem(Arrays.asList(items), itemStack);
+
+    if (item == null) {
+      return false;
+    }
+
+    item.callAction(event);
+
+    return true;
+  }
+
+  public void addItem(GuiItem item) {
+    items[ThreadLocalRandom.current().nextInt(items.length)] = item;
+  }
+
+  @Override
+  public Collection<GuiItem> getItems() {
+    return Arrays.asList(items);
+  }
+
+  @Override
+  public Collection<Pane> getPanes() {
+    return new ArrayList<>();
+  }
+
+  @Override
+  public void clear() {}
+}
+```
+</details>
+
 ## XML
 Alright to make your pane at least somewhat possible to work with XML we'll first have to register it. You can register your pane like so:
 ```java
