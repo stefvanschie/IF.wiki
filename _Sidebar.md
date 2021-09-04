@@ -18,5 +18,6 @@
     * [[Slider]]
   * [[GUI Item]]
 * [[XML]]
-* [[Examples]]
+* Examples
+  * [[Navigator]]
 * [[Updating from previous versions]]
