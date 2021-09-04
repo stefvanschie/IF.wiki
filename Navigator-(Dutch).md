@@ -1,4 +1,4 @@
-Languages: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Navigator)
+Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Navigator)
 
 ## Navigator
 
