@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Shop-(Dutch))
+
 ## Shop
 
 Example code for a shop gui. This gui can be used to let players buy items.
