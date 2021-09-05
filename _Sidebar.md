@@ -21,4 +21,5 @@
 * Examples
   * [[Navigator]]
   * [[Amount selector]]
+  * [[Shop]]
 * [[Updating from previous versions]]
