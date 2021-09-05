@@ -1,0 +1,53 @@
+Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Shop)
+
+## Winkel
+
+Voorbeeldcode voor een winkel-gui. Deze gui kan wordne gebruikt om spelers items te laten kopen.
+
+![De winkel gui volgens onderstaande code](https://i.imgur.com/3AMuWO2.png)
+
+### Code
+```java
+ChestGui gui = new ChestGui(6, "Shop");
+
+PaginatedPane paginas = new PaginatedPane(0, 0, 9, 5);
+paginas.populateWithItemStacks(Arrays.asList(
+    new ItemStack(Material.GOLDEN_SWORD),
+    new ItemStack(Material.LIGHT_GRAY_GLAZED_TERRACOTTA, 16),
+    new ItemStack(Material.COOKED_COD, 64)
+));
+paginas.setOnClick(event -> {
+    //koop item
+});
+
+gui.addPane(paginas);
+
+OutlinePane achtergrond = new OutlinePane(0, 5, 9, 1);
+achtergrond.addItem(new GuiItem(new ItemStack(Material.BLACK_STAINED_GLASS_PANE)));
+achtergrond.setRepeat(true);
+achtergrond.setPriority(Pane.Priority.LOWEST);
+
+gui.addPane(achtergrond);
+
+StaticPane navigatie = new StaticPane(0, 5, 9, 1);
+navigatie.addItem(new GuiItem(new ItemStack(Material.RED_WOOL), event -> {
+    if (paginas.getPage() > 0) {
+        paginas.setPage(paginas.getPage() - 1);
+
+        gui.update();
+    }
+ }), 0, 0);
+
+navigatie.addItem(new GuiItem(new ItemStack(Material.GREEN_WOOL), event -> {
+    if (paginas.getPage() < paginas.getPages() - 1) {
+        paginas.setPage(paginas.getPage() + 1);
+
+        gui.update();
+    }
+}), 8, 0);
+
+navigatie.addItem(new GuiItem(new ItemStack(Material.BARRIER), event ->
+    event.getWhoClicked().closeInventory()), 4, 0);
+
+gui.addPane(navigatie);
+```
