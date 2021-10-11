@@ -33,7 +33,7 @@ A pair of tags with the same name and indentation together with the text or chil
   ...
 </pets> This is an element
 ```
-We can see that in the case of `pets`, nothing is above i, e.g. it has no parent. In this case `pets` is the _top-level element_. Every file can only have one top-level element.
+We can see that in the case of `pets`, nothing is above it, i.e. it has no parent. In this case `pets` is the _top-level element_. Every file can only have one top-level element.
 
 Each element can have children.
 ```xml
