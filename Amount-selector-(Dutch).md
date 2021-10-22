@@ -54,3 +54,14 @@ gui.addPane(itemPaneel);
 gui.addPane(minder);
 gui.addPane(meer);
 ```
+
+### XML
+```xml
+<chestgui title="Selecteer hoeveelheid" rows="3">
+  <outlinepane x="4" y="1" length="1" height="1">
+    <item id="diamond" />
+  </outlinepane>
+  <label x="2" y="1" length="1" height="1" font="oak_planks" text="-" visible="false" />
+  <label x="6" y="1" length="1" height="1" font="oak_planks" text="+" />
+</chestgui>
+```
