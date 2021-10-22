@@ -50,3 +50,23 @@ navigatiePaneel.addItem(new GuiItem(bed, event -> {
 
 gui.addPane(navigatiePaneel);
 ```
+
+### XML
+```xml
+<chestgui title="Navigator" rows="3">
+  <outlinepane x="0" y="0" length="9" height="3" priority="lowest" repeat="true">
+    <item id="black_stained_glass_pane" />
+  </outlinepane>
+  <outlinepane x="3" y="1" length="3" height="1">
+    <item id="chest">
+      <displayname>Winkel</displayname>
+    </item>
+    <item id="beacon">
+      <displayname>Spawn</displayname>
+    </item>
+    <item id="red_bed">
+      <displayname>Thuis</displayname>
+    </item>
+  </outlinepane>
+</chestgui>
+```
