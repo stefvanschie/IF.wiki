@@ -51,3 +51,24 @@ navigatie.addItem(new GuiItem(new ItemStack(Material.BARRIER), event ->
 
 gui.addPane(navigatie);
 ```
+
+### XML
+```xml
+<chestgui title="Winkel" rows="6">
+  <paginatedpane x="0" y="0" length="9" height="5">
+    <outlinepane x="0" y="0" length="9" height="5">
+      <item id="golden_sword" />
+      <item id="light_gray_glazed_terracotta" amount="16" />
+      <item id="cooked_cod" amount="64" />
+    </outlinepane>
+  </paginatedpane>
+  <outlinepane x="0" y="5" length="9" height="1" priority="lowest" repeat="true">
+    <item id="black_stained_glass_pane" />
+  </outlinepane>
+  <staticpane x="0" y="5" length="9" height="1">
+    <item id="red_wool" x="0" y="0" />
+    <item id="barrier" x="4" y="0" />
+    <item id="green_wool" x="8" y="0" />
+  </staticpane>
+</chestgui>
+```
