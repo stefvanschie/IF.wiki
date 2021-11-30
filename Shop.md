@@ -56,11 +56,13 @@ gui.addPane(navigation);
 ```xml
 <chestgui title="Shop" rows="6">
   <paginatedpane x="0" y="0" length="9" height="5">
-    <outlinepane x="0" y="0" length="9" height="5">
-      <item id="golden_sword" />
-      <item id="light_gray_glazed_terracotta" amount="16" />
-      <item id="cooked_cod" amount="64" />
-    </outlinepane>
+    <page>
+      <outlinepane x="0" y="0" length="9" height="5">
+        <item id="golden_sword" />
+        <item id="light_gray_glazed_terracotta" amount="16" />
+        <item id="cooked_cod" amount="64" />
+      </outlinepane>
+    </page>
   </paginatedpane>
   <outlinepane x="0" y="5" length="9" height="1" priority="lowest" repeat="true">
     <item id="black_stained_glass_pane" />
