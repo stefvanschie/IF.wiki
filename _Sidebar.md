@@ -22,4 +22,5 @@
   * [[Navigator]]
   * [[Amount selector]]
   * [[Shop]]
+  * [[Drawing]]
 * [[Updating from previous versions]]
