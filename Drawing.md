@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Drawing-(Dutch))
+
 ## Drawing
 
 Example code for a drawing gui. Players can select a color from the palette on the bottom and draw on the canvas above by clicking with the selected color on each slot.
@@ -46,15 +48,7 @@ canvas.setOnClick(event -> {
 OutlinePane selection = new OutlinePane(0, 6, 9, 1);
 
 for (Material color : palette) {
-    selection.addItem(new GuiItem(new ItemStack(color), event -> {
-        ItemStack clicked = event.getCurrentItem();
-
-        if (clicked == null) {
-            return;
-        }
-
-        event.getWhoClicked().setItemOnCursor(new ItemStack(color));
-    }));
+    selection.addItem(new GuiItem(new ItemStack(color), event -> event.getWhoClicked().setItemOnCursor(new ItemStack(color))));
 }
 
 gui.addPane(background);
