@@ -12,6 +12,18 @@ label.setText("Ik ben tekst!");
 ```
 Houd er rekening mee dat er niet een hoofd is voor elk teken en dat verschillende fonts verschillende tekens wel en niet ondersteunen. Als een teken niet gevonden kan worden zal deze eerst de hoofdletter of kleine letter hiervan geprobeerd worden. Als deze ook niet bestaat wordt een standaardteken gebruikt.
 
+Normaal gesproken zijn de items die worden getoond verder niet veranderd. Als je wilt veranderen hoe een item er uit ziet, zoals bijvoorbeeld zijn naam veranderen, dan kan je de `setText` methode gebruiken met een processor. Hier kan je aangeven hoe elk item moet worden veranderd.
+```java
+label.setText("Ik ben tekst!", (teken, item) -> {
+    ItemMeta meta = item.getItemMeta();
+    meta.setDisplayName(Character.toString(teken));
+    item.setItemMeta(meta);
+
+    return new GuiItem(item);
+});
+```
+Deze code verandert de naam van elk item naar het teken dat hij toont.
+
 ## XML
 Alles dat is laten zien op [Panes](https://github.com/stefvanschie/IF/wiki/Panes-(Dutch)) kan hier ook gebruikt worden.
 
