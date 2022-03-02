@@ -12,6 +12,18 @@ label.setText("I'm text!")
 ```
 Keep in mind that there isn't a head for every character and that different fonts may have a different range of usable characters. If a character can't be found the upper/lowercase version of that character will be tried. If that one doesn't exist either, or if there is no upper/lowercase version of the character, a default character will be used.
 
+By default the heads displayed in the inventory don't have any changes made to them. If you want to change the item's appearance, such as changing its name, you can use the `setText` method with a processor attached, in which you can specify how the item should be transformed.
+```java
+label.setText("I'm text!", (character, item) -> {
+    ItemMeta meta = item.getItemMeta();
+    meta.setDisplayName(Character.toString(character));
+    item.setItemMeta(meta);
+
+    return new GuiItem(item);
+});
+```
+The abovve code changes the name of each character to be the character it displays.
+
 ## XML
 Everything shown at [[Panes]] can be used here as well.
 
