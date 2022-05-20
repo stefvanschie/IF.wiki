@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/PIN-(Dutch))
+
 ## PIN
 
 Example code for a PIN gui. Players can enter their PIN code by clicking on the numbers in the top part of the gui.
