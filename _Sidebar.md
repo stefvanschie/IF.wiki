@@ -23,4 +23,5 @@
   * [[Amount selector]]
   * [[Shop]]
   * [[Drawing]]
+  * [[PIN]]
 * [[Updating from previous versions]]
