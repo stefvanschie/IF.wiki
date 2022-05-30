@@ -76,7 +76,7 @@ So we can specify a display name to set as the display name for the item with th
 ```
 And we can specify a custom model data to set for the item with the `modeldata` element.
 ```xml
-<item id="stone">
+<item id="paper">
   <modeldata>1</modeldata>
 </item>
 ```
