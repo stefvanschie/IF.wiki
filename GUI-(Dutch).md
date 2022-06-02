@@ -24,7 +24,7 @@ Om de gemaakte gui aan een speler te laten zien kan je `Gui#show` aanroepen met 
 gui.show(deSpeler);
 ```
 
-Als je verandering maakt aan een gedeelte van de GUI, moet je deze bijwerken. Dit kan je doen door `update` op het GUI object aan te roepen om de GUI bij te werken voor elke speler die deze bekijkt.
+Als je verandering maakt aan een gedeelte van de GUI, moet je deze bijwerken. Dit kan je doen door `update` op het GUI object aan te roepen om de GUI bij te werken voor elke speler die deze bekijkt. **Als je de gui niet update na deze te wijzigen kan de gui mogelijk niet meer correct werken.**
 ```java
 gui.update();
 ```
