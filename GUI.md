@@ -26,7 +26,7 @@ To show the created gui to a player, you can call `Gui#show` with the player you
 gui.show(thePlayer);
 ```
 
-If you make any change to any part of the GUI, you'll have to update it. You can do so by calling `update` on the GUI object to update the GUI for every player that is currently viewing it.
+If you make any change to any part of the GUI, you'll have to update it. You can do so by calling `update` on the GUI object to update the GUI for every player that is currently viewing it. **Failing to update the gui after making a set of changes may cause the gui to no longer behave correctly.**
 ```java
 gui.update();
 ```
