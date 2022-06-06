@@ -22,7 +22,7 @@ label.setText("I'm text!", (character, item) -> {
     return new GuiItem(item);
 });
 ```
-The abovve code changes the name of each character to be the character it displays.
+The above code changes the name of each character to be the character it displays.
 
 ## XML
 Everything shown at [[Panes]] can be used here as well.
