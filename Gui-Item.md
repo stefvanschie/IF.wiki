@@ -103,6 +103,12 @@ We can also specify enchantments with the `enchantments` element with multiple `
   </enchantments>
 </item>
 ```
+If your item requires a custom model data to be set (e.g., because of a resource pack), you can specify that in the XML as well with the `modeldata` element.
+```xml
+<item id="stone">
+  <modeldata>1</modeldata>
+</item>
+```
 Now, the last thing is a tad more complicated. Alright, imagine we have a GUI in which we can change our flight speed to five different settings. One for default, one for slightly faster, one for even faster, etc. Now each item points to a different method, but you notice the methods end up looking very similar:
 ```java
 public void flightSpeed1(InventoryClickEvent event) {
