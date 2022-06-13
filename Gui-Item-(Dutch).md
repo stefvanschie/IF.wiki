@@ -102,6 +102,12 @@ We kunnen ook betoveringen specificeren met het `enchantments`-elements met meer
   </enchantments>
 </item>
 ```
+Als je item model data nodig heeft, bijvoorbeeld vanwege een bronpakket, kan je deze specificeren via het `modeldata`-element.
+```xml
+<item id="stone">
+  <modeldata>1</modeldata>
+</item>
+```
 Het laatste ding dat je kan doen is iets ingewikkelder. Neem als voorbeeld een GUi waarin we onze vliegsnelheid kunnen aanpassen naar vijf verschillende instellingen. Eén voor de standaardsnelheid, één voor iets sneller, één voor nog iets sneller, etc. Elk item verwijst naar een andere methode, maar je kan zien dat de methodes erg op elkaar lijken.
 ```java
 public void flightSpeed1(InventoryClickEvent event) {
