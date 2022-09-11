@@ -8,7 +8,7 @@ PercentageBar percentageBar = new PercentageBar(0, 0, 9, 6);
 ```
 To set its percentage you can call `setPercentage` with the desired percentage. The percentage is represented as a float within the range (0,1). 0.5, for example, would equal 50%. If you don't set a percentage, it will be equal to 0.
 ```java
-percentageBar.setPercengtage(0.5F);
+percentageBar.setPercentage(0.5F);
 ```
 By default the percentage bar will be displayed horizontally. This means that the bar will fill up in a horizontal manner. You can also specify that it should fill up vertically, by changing its orientation as follows:
 ```java
