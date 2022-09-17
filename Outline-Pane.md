@@ -17,6 +17,8 @@ pane.insertItem(new GuiItem(new ItemStack(Material.STONE)), 1);
 ```
 This inserts the item in the first index of the list (second element). Now this item will be shown as the second one.
 
+When an item is made invisible, the pane is displayed as if the item was never added to the pane. This means that there won't be an empty space, but the items beyond the hidden item will move back to fill up the space where the item would otherwise be. This is different from adding an empty item (air) to the pane, which will leave an empty spot.
+
 If you want to change the orientation of the pane as described in the first paragraph, you can call `setOrientation` with the preferred orientation:
 ```java
 pane.setOrientation(Orientable.Orientation.VERTICAL);
