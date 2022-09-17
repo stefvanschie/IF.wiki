@@ -16,6 +16,8 @@ paneel.isnertItem(new GuiItem(new ItemStack(Material.STONE)), 1);
 ```
 Dit voegt het item in de eerste index van de lijst toe (tweede element). Nu zal dit item als de tweede worden laten zien.
 
+Wanneer een item onzichtbaar wordt gemaakt, wordt het paneel getoond alsof dit item nooit aan het paneel was toegevoegd. Dit betekent dat er geen lege plek ontstaat, maar dat alle items na het verborgen item terugschuiven om het gat op te vullen. Dit is anders dan een leeg item (lucht) aan het paneel toevoegen, waarbij wel een gat ontstaat.
+
 Als je de oriëntatie van het paneel wilt veranderen zoals beschreven in de eerste paragraaf, kan je `setOrientation` aanroepen met de gewenste oriëntatie.
 ```java
 paneel.setOrientation(Orientable.Orientation.VERTICAL);
