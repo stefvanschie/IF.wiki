@@ -1,6 +1,5 @@
 ## Item Palette
 The purpose of this GUI is to let players choose an item out of all(or just portion of) the items in Minecraft, without having to deal with the pain of paging logic.\
-The palette features back/next buttons represented by 2 skulls.\
 Example of a palette with only flammable items:\
 ![fcWdMvh](https://user-images.githubusercontent.com/69223217/208232899-2040a33c-cfd3-499a-91c2-0d8a6278ab5d.gif)
 
