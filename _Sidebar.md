@@ -24,4 +24,5 @@
   * [[Shop]]
   * [[Drawing]]
   * [[PIN]]
+  * [[Item Palette]]
 * [[Updating from previous versions]]
