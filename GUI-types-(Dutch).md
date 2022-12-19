@@ -23,6 +23,8 @@ Het aambeeld-gui heeft drie inventariscomponenten: eerste item, tweede item en r
 
 Het aambeeld-gui ondersteunt ook een `getRenameText`, die de tekst die op dit moment in het aambeeld is getypet retourneert.
 
+De indicator die aangeeft hoeveel de uitvoering kost kan worden aangepast met `setCost`. Houd er rekening mee dat dit alleen visueel is, er zal nooit ervaring van de speler worden weggenomen.
+
 ### Baken
 Het baken-gui heeft één inventariscomponent: betaalitem die kan worden opgeroepen via `getPaymentItemComponent`. Dit inventariscomponent bevat één slot.
 
