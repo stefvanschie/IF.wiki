@@ -15,6 +15,11 @@ To view whether the toggle button is currently enabled or disabled, you can call
 boolean enabled = toggleButton.isEnabled();
 ```
 
+You can also prevent the player from using the button by calling `allowToggle`.
+```java
+toggleButton.allowToggle(false);
+```
+
 ## XML
 Everything from [[Panes]] also applies here.
 
