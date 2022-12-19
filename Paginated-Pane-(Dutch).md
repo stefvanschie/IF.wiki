@@ -12,6 +12,11 @@ paneel.addPane(0, anderPaneel);
 ```
 Hier is `0` de pagina (pagina's zijn nul-geïndexeerd) en het paneel dat je wilt toevoegen (in dit geval `anderPaneel`). Pagina's hoeven niet per se op volgorde te zijn: je kan een vijfde pagina toevoegen (index vier) zonder een vierde pagina te hebben (index drie) of je kan negatieve pagina's hebben zoals -1, -2, etc. maar dit wordt afgeraden. Wat je kan doen is meerdere panelen toevoegen aan dezelfde pagina. Als je dezelfde code weer aanroept, maar met een ander paneel zal dit paneel worden toegevoegd aan het paneel dat je al had.
 
+Als je het paneel in een nieuwe pagina wilt plaatsen kan je gebruik maken van `addPage`. Dit plaatst het paneel automatisch op een nieuwe pagina, direct na de laatste pagina.
+```java
+paneel.addPage(anderPaneel);
+```
+
 Panelen zijn relatief aan het paneel erboven, dus als je de Paginated Pane positioneerd op positie (1,1) en een paneel toevoegt op positie (0,0) zal het paneel uiteindelijk op positie (1,1) komen.
 
 Je kan ook de pagina die het paneel moet tonen veranderen door `setPage` aan te roepen.
