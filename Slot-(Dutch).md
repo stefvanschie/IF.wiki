@@ -1,16 +1,16 @@
 Talen: [[Engels (English)|Slot]]
 
 ## Slots
-In plaats van de coordinaten in een paneel direct aaan te geven kan je ook gebruik maken van een slot. Een slot duidt een positie aan, maar je kan deze positie op verschillende manieren aangeven. Er zijn twee manieren op een positie aan te duiden: via een x en y coordinatenpaar en met een index.
+In plaats van de coördinaten in een paneel direct aan te geven kan je ook gebruik maken van een slot. Een slot duidt een positie aan, maar je kan deze positie op verschillende manieren aangeven. Er zijn twee manieren op een positie aan te duiden: via een x en y coördinatenpaar en met een index.
 
 ### XY coordinaten
-Een x en y coordinatenpaar werkt hetzelfde als de coordinaten direct te specificeren in een paneel. Ze direct specificeren in een paneel is simpelweg een envoudigere manier om hetzelfde te doen. Als je expliciet wilt zijn kan je ook een slot gebruiken.
+Een x en y coördinatenpaar werkt hetzelfde als de coördinaten direct te specificeren in een paneel. Ze direct specificeren in een paneel is simpelweg een eenvoudigere manier om hetzelfde te doen. Als je expliciet wilt zijn kan je ook een slot gebruiken.
 ```java
 StaticPane paneel = new StaticPane(Slot.fromXY(0, 0), 9, 6);
 ```
 
 ### Index
-De tweede manier om een positie te specificeren is via een index. Een index geeft de positie aan door de slots te tellen in de bovenliggende container, van links naar rechts, boven naar beneden. De positie is waar deze telling overlapt met de index. Bijvoorbeeld, wanneer je een paneel in een 9 bij 6 paneel plaatst, komt index 28 overeen met de positie (3, 1) als x en y coordinaten (3 * 9 + 1 = 28).
+De tweede manier om een positie te specificeren is via een index. Een index geeft de positie aan door de slots te tellen in de bovenliggende container, van links naar rechts, boven naar beneden. De positie is waar deze telling overlapt met de index. Bijvoorbeeld, wanneer je een paneel in een 9 bij 6 paneel plaatst, komt index 28 overeen met de positie (3, 1) als x en y coördinaten (3 * 9 + 1 = 28).
 ```java
 StaticPane paneel = new StaticPane(Slot.fromIndex(28), 9, 6);
 ```
