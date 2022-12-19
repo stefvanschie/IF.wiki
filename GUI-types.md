@@ -24,6 +24,8 @@ The anvil gui has three inventory components: first item, second item and result
 
 The anvil gui also supports a `getRenameText`, which returns the text currently typed in the name text field of the gui.
 
+The visual indicator of how much the operation costs can be changed by using `setCost`. Note that this is purely visual and no experience will ever be removed from the player.
+
 ### Beacon
 The beacon gui has one inventory component: payment item which can be accessed via `getPaymentItem`. This inventory component represents one item.
 
