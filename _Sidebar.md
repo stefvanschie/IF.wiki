@@ -17,6 +17,7 @@
     * [[Toggle Button]]
     * [[Slider]]
   * [[GUI Item]]
+  * [[Slot]]
 * [[XML]]
 * Examples
   * [[Navigator]]
