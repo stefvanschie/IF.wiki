@@ -15,6 +15,11 @@ Om te kijken of de wisselknop op dit moment aan of uit staat kan je `isEnabled` 
 boolean aan = wisselKnop.isEnabled();
 ```
 
+Je kan er ook voor zorgen dat de speler de knop niet meer kan gebruiken met `allowToggle`.
+```java
+wisselKnop.allowToggle(false);
+```
+
 ## XML
 Alles van [Panes](https://github.com/stefvanschie/IF/wiki/Panes-(Dutch)) kan hier ook gebruikt worden.
 
