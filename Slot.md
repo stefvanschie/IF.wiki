@@ -1,5 +1,5 @@
 ## Slots
-Instead of specifying the coordinates in the pane directly, you can also make use of a slot. A slot specifies a position, but allows you to specify the position in different ways. There are two ways to specify a position: from an x and y coordinate pair and from a position.
+Instead of specifying the coordinates in the pane directly, you can also make use of a slot. A slot specifies a position, but allows you to specify the position in different ways. There are two ways to specify a position: from an x and y coordinate pair and from an index.
 
 ### XY coordinates
 Specifying an x and y coordinate pair works the same as specifying the coordinates directly in the pane. Specifying them directly in the pane simply acts as a simpler way to achieve the same thing. If you want to be explicit, you can also use a slot.
