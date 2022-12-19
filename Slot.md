@@ -1,3 +1,5 @@
+Languages: [[Dutch (Nederlands)|Slot (Dutch)]]
+
 ## Slots
 Instead of specifying the coordinates in the pane directly, you can also make use of a slot. A slot specifies a position, but allows you to specify the position in different ways. There are two ways to specify a position: from an x and y coordinate pair and from an index.
 
