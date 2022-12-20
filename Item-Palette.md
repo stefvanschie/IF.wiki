@@ -35,7 +35,7 @@ private GuiItem getDisplayItem(Material material)
 ```
 
 ### Code
-ItemPaletteGUI: https://pastebin.com/NzMSaLtb \
+ItemPaletteGUI: https://pastebin.com/BU0i5Zms \
 InventoryUtils: https://pastebin.com/M7DFLAJc
 
 ### XML
