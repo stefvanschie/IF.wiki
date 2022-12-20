@@ -4,10 +4,7 @@ Example of a palette with only flammable items:\
 ![fcWdMvh](https://user-images.githubusercontent.com/69223217/208232899-2040a33c-cfd3-499a-91c2-0d8a6278ab5d.gif)
 
 
-### Code
-ItemPaletteGUI: https://pastebin.com/NzMSaLtb \
-InventoryUtils: https://pastebin.com/M7DFLAJc
-
+### Usage
 ```java
 ItemPaletteGUI itemPalette = new ItemPaletteGUI.Builder("Choose an Item:")
 		.show(Material::isFlammable) //decide what items are displayed(e.g. flammable only)
@@ -16,6 +13,7 @@ ItemPaletteGUI itemPalette = new ItemPaletteGUI.Builder("Choose an Item:")
 
 itemPalette.show(player);
 ```
+
 Helper method that attaches an action to every displayed Material:
 ```java
 private GuiItem getDisplayItem(Material material) 
@@ -35,6 +33,10 @@ private GuiItem getDisplayItem(Material material)
 	});
 }
 ```
+
+### Code
+ItemPaletteGUI: https://pastebin.com/NzMSaLtb \
+InventoryUtils: https://pastebin.com/M7DFLAJc
 
 ### XML
 Coming Soon...
