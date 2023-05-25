@@ -83,12 +83,14 @@ You can also set the experience and level of the merchant, via `setExperience` a
 
 ### Modern smithing table
 _The modern smithing table is only available for Minecraft versions 1.19.4 and higher._
+
 The modern smithing table has two inventory components: the input, and the result which can be accessed via `getInputComponent` and `getResultComponent`. The input component consists of three slots placed horizontally and the result component consist of one slot.
 
 [[/images/modern-smithing-table.png|The red area shows the input component; the blue area shows the result component.]]
 
 ### Legacy smithing table
-_The legacy smithing table is only available for Minecraft versions from 1.16 up to and including 1.19.4. For future versions, please see [modern smithing table](https://github.com/stefvanschie/IF/wiki/GUI-types#Modern_Smithing_Table)._
+_The legacy smithing table is only available for Minecraft versions from 1.16 up to and including 1.19.4. For future versions, please see [modern smithing table](https://github.com/stefvanschie/IF/wiki/GUI-types#Modern-smithing-table)._
+
 The legacy smiting table has three inventory components: first item, second item and result which can be accessed via `getFirstItemComponent`, `getSecondItemComponent` and `getResultComponent`. These all represent one slot.
 
 ![The red border shows the first item component; the blue border shows the second item component; the green border shows the result component](https://i.imgur.com/ngNfaVa.png)
