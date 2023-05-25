@@ -81,8 +81,15 @@ The merchant has one inventory component: input which can be accessed via `getIn
 You can also add trades to the merchant gui via `addTrade`. This trade can optionally have a discount attached to it, by specifying the amount the item is discounted by. E.g., if an item dropped from five to two, the discount would be three.
 You can also set the experience and level of the merchant, via `setExperience` and `setLevel`. The experience will show up in a bar at the top. Please note that the amount of experience a merchant can have differs based on the level set. If a merchant has no trades, the experience bar will not show up. The level will attach the textual level of the merchant to the end of the gui title and determines the amount of experience that can be set.
 
-### Smithing table
-The smiting table has three inventory components: first item, second item and result which can be accessed via `getFirstItemComponent`, `getSecondItemComponent` and `getResultComponent`. These all represent one slot.
+### Modern smithing table
+_The modern smithing table is only available for Minecraft versions 1.19.4 and higher._
+The modern smithing table has two inventory components: the input, and the result which can be accessed via `getInputComponent` and `getResultComponent`. The input component consists of three slots placed horizontally and the result component consist of one slot.
+
+[[/images/modern-smithing-table.png|The red area shows the input component; the blue area shows the result component.]]
+
+### Legacy smithing table
+_The legacy smithing table is only available for Minecraft versions from 1.16 up to and including 1.19.4. For future versions, please see [modern smithing table](https://github.com/stefvanschie/IF/wiki/GUI-types#Modern_Smithing_Table)._
+The legacy smiting table has three inventory components: first item, second item and result which can be accessed via `getFirstItemComponent`, `getSecondItemComponent` and `getResultComponent`. These all represent one slot.
 
 ![The red border shows the first item component; the blue border shows the second item component; the green border shows the result component](https://i.imgur.com/ngNfaVa.png)
 
