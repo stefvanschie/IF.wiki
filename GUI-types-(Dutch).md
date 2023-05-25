@@ -80,8 +80,17 @@ De handelaar heeft één inventariscomponent: input die kan worden opgeroepen vi
 Je kan ook ruilen aan de handelaar toevoegen via `addTrade`. Deze ruil kan eventueel ook een korting hebben door aan te geven hoeveel korting deze ruil heeft. Bijvoorbeeld, als een item van vijf naar twee stuks is afgeprijsd, is de korting drie.
 Je kan ook de ervaring en niveau van een handelaar aanpassen, via `setExperience` en `setLevel`. De ervaring wordt getoond in een balk aan de bovenkant. Houd er rekening mee dat de hoeveelheid ervaring een handelaar kan hebben verschilt afhankelijk van het niveau van de handelaar. Als een handelaar geen ruilen heeft, zal de ervaringsbalk niet worden getoond. Het niveau wordt tekstueel getoond aan het einde van de titel van de gui en bepaalt hoeveel ervaring kan worden gespecificeerd.
 
-### Smeedstafel
-De smeedstafel heeft drie inventariscomponenten: eerste item, tweede item en resultaat die kunnen worden opgeroepen via `getFirstItemComponent`, `getSecondItemComponent` en `getResultaatComponent`. Deze hebben allemaal één slot.
+### Moderne smeedstafel
+_De moderne smeedstafel is alleen beschikbaar vanaf Minecraft versie 1.19.4._
+
+De moderne smeedstafel heeft twee inventariscomponenten: de invoer en het resultaat die kunnen worden opgeroepen via `getInputComponent` en `getResultComponent`. Het invoercomponent bestaat uit een gebied van drie-bij-één slots. Het resultaatcomponent bestaat uit één slot.
+
+[[/images/modern-smithing-table.png|Het rode gebied toont het invoercomponent; het blauwe gebied toont het resultaatcomponent.]]
+
+### Klassieke smeedstafel
+_De klassieke smeedstafel is alleen beschikbaar vanaf Minecraft versie 1.16 tot en met 1.19.4. Voor hogere versies, gebruik de [moderne smeedstafel](https://github.com/stefvanschie/IF/wiki/GUI-types-%28Dutch%29#moderne-smeedstafel)_.
+
+De klassieke smeedstafel heeft drie inventariscomponenten: eerste item, tweede item en resultaat die kunnen worden opgeroepen via `getFirstItemComponent`, `getSecondItemComponent` en `getResultComponent`. Deze hebben allemaal één slot.
 
 ![De rode rand toont het eerste-item-component; de blauwe rand toont het tweede-item-component; de groene rand toont het resultaatcomponent](https://i.imgur.com/ngNfaVa.png)
 
