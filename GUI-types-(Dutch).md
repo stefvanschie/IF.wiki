@@ -21,7 +21,13 @@ Het aambeeld-gui heeft drie inventariscomponenten: eerste item, tweede item en r
 
 ![De rode rand toont het eerste-itemcomponent; de blauwe rand toont het tweede-itemcomponent; de groene rand toont het resultaat-component](https://i.imgur.com/f0KVmOR.png)
 
-Het aambeeld-gui ondersteunt ook een `getRenameText`, die de tekst die op dit moment in het aambeeld is getypet retourneert.
+Het aambeeld-gui ondersteunt ook een `getRenameText`, die de tekst die op dit moment in het aambeeld is getypet retourneert. Als de invoer voor de naam wordt veranderd kan je dit detecteren doormiddel van `setOnNameInputChanged`.
+```java
+AnvilGui gui = new AnvilGui("Aambeeld");
+gui.setOnNameInputChanged(nieuweNaam -> {
+  //codering om uit te voeren als de naaminvoer verandert
+});
+```
 
 De indicator die aangeeft hoeveel de uitvoering kost kan worden aangepast met `setCost`. Houd er rekening mee dat dit alleen visueel is, er zal nooit ervaring van de speler worden weggenomen.
 
