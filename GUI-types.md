@@ -22,7 +22,14 @@ The anvil gui has three inventory components: first item, second item and result
 
 ![The red border shows the first item component; the blue border shows the second item component; the green border shows the result component](https://i.imgur.com/f0KVmOR.png)
 
-The anvil gui also supports a `getRenameText`, which returns the text currently typed in the name text field of the gui.
+The anvil gui also supports a `getRenameText`, which returns the text currently typed in the name text field of the gui. Listening to changes of this text input can be done with `setOnNameInputChanged`.
+
+```java
+AnvilGui gui = new AnvilGui("Anvil");
+gui.setOnNameInputChanged(newName -> {
+  //code to execute when the name input changes
+});
+```
 
 The visual indicator of how much the operation costs can be changed by using `setCost`. Note that this is purely visual and no experience will ever be removed from the player.
 
