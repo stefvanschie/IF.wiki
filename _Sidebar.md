@@ -19,11 +19,3 @@
   * [[GUI Item]]
   * [[Slot]]
 * [[XML]]
-* Examples
-  * [[Navigator]]
-  * [[Amount selector]]
-  * [[Shop]]
-  * [[Drawing]]
-  * [[PIN]]
-  * [[Item Palette]]
-* [[Updating from previous versions]]
