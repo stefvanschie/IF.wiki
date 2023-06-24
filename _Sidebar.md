@@ -18,6 +18,7 @@
     * [[Slider]]
   * [[GUI Item]]
   * [[Slot]]
+* [[XML]]
 * Examples
   * [[Navigator]]
   * [[Amount selector]]
@@ -26,4 +27,3 @@
   * [[PIN]]
   * [[Item Palette]]
 * [[Updating from previous versions]]
-* [[XML]]
