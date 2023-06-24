@@ -1,1 +1,1 @@
-я случайно удалил, простите
+I accidentally deleted, sorry
