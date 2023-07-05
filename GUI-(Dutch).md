@@ -1,4 +1,4 @@
-Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/GUI)
+Talen: [![Engels (English)](https://img.shields.io/badge/Engels(English)-Click%20me-purple?style=flat-square)](https://github.com/stefvanschie/IF/wiki/GUI)
 
 GUIs zijn het belangrijkste gedeelte van het framework en het beginpunt for elk paneel en inventaris. De GUI is altijd het hoogste gedeelte van de inventaris. Eén GUI heeft dezelfde eigenschappen voor elke persoon die deze bekijkt. Als twee spelers dezelfde GUI bekijken en je verandert de titel van de GUI, zullen beide spelers de nieuwe titel zien. Als je wilt dat het gedrag van een GUI verschillend is voor elke speler, moet je voor elke speler een andere GUI maken.
 
