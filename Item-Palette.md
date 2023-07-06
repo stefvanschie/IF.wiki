@@ -1,6 +1,6 @@
 ## Item Palette
 This GUI allows players to select 1 item from all(or just portion of) the items in Minecraft, without having to deal with the pain of paging logic.\
-Example(plus code) of a palette with only flammable items:\
+Example of a palette with only flammable items:\
 ![fcWdMvh](https://user-images.githubusercontent.com/69223217/208232899-2040a33c-cfd3-499a-91c2-0d8a6278ab5d.gif)
 
 
