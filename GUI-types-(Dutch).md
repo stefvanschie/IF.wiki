@@ -105,6 +105,13 @@ De steenzaag heeft twee inventariscomponenten: invoer en resultaat die kunnen wo
 
 ![De rode rand toont het invoercomponent; de blauwe rand toont het resultaatcomponent](https://i.imgur.com/sL5mX09.png)
 
+### Vervaardigingsmachine
+_De vervaardigingsmachine is alleen beschikbaar in Minecraft versie 1.20.3 en hoger._
+
+De vervaardigingsmachine heeft één inventariscomponent: invoer, die kan worden aangeroepen via `getInputComponent`. De invoer bestaat uit een gebied van drie-bij-drie slots.
+
+[[/images/crafter.png|Het rode gebied toont het invoercomponent.]]
+
 ## XML
 Er zijn twee manieren om de soort gui te veranderen wanneer je met XML werkt. De eerste optie is om niet het soort gui te specificeren in het XML-bestand, maar dit te specificeren wanneer je het XML-bestand laadt. In dit geval wordt het soort gui waarmee je het XML-bestand laadt het soort gui dat wordt gebruikt. Bijvoorbeeld, een XML-bestand laden via `CraftingTableGui.load` zal een gui van een werkbank maken. De tweede optie is om het soort gui in het XML-bestand te specificeren. Dit kan gedaan worden door het `type`-attribuut toe te voegen aan de `XML`-tag. Dit bepaald welk soort gui het XML-bestand representeert.
 ```xml
