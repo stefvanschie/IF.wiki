@@ -55,6 +55,13 @@ The cartography table has three inventory components: map, paper and output whic
 
 ![The red border shows the map component; the blue border shows the paper component; the green border shows the output component](https://i.imgur.com/0Md2A86.png)
 
+### Crafter
+_The crafter is only available for Minecraft version 1.20.3 and higher._
+
+The crafter has one inventory component: input, which can be accessed via `getInputComponent`. The input represents a three by three area of slots.
+
+[[/images/crafter.png|The red area shows the input component.]]
+
 ### Crafting table
 The crafting table has two inventory components: input and output which can be accessed via `getInputComponent` and `getOuputComponent`. The input represents a three by three area of slots, while the output represents one slot.
 
