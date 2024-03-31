@@ -1,5 +1,5 @@
 ### Pages
-* [[Ig]]
+* [[IF]]
   * [[GUI]]
     * [[GUI types]]
   * [[Panes]]
