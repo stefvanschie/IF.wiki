@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Paging-Buttons-(Dutch))
+
 The `PagingButtons` component provides a simple way for users to change pages in a `PaginatedPane`. The component consists of two items that provide a way for the player to go back or forward a page. The items are placed at the first and last slot of the component. If the player is at the first or last page, the back or forward item will be invisible.
 
 ```java
