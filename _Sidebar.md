@@ -16,6 +16,7 @@
     * [[Percentage Bar]]
     * [[Cycle Button]]
     * [[Slider]]
+    * [[Paging Buttons]]
   * [[GUI Item]]
   * [[Slot]]
 * [[XML]]
