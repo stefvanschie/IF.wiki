@@ -48,6 +48,8 @@ gui.setOnBottomDrag(event -> {});
 gui.setOnGlobalDrag(event -> {});
 ```
 
+De titel van een GUI kan aangepast worden met de `setTitle` methode. Deze methode kan je gebruiken met zowel een `String` als een `Component`. Nadat je dit doet moet je de GUI updaten.
+
 Als je wilt, voor welke reden dan ook, kan je ook alle panelen, alle items en de inventaris zelf krijgen van de GUI.
 ```java
 Collection<Pane> panes = gui.getPanes();
