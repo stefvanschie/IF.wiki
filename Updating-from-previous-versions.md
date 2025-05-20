@@ -40,3 +40,7 @@ Code related to setting the state of a gui should be removed; the framework now 
 ## 0.10.0
 
 `Gui#setTitle` and `ChestGui#setRows` no longer auto-update the gui and need to be updated manually after setting them. `Gui#getInventory` and `Gui#createInventory` have been moved to `InventoryBased`. `NamedGui#createInventory(String)` no longer exists.
+
+## 0.11.0
+
+Minecraft version 1.14 and 1.15 are no longer supported.
