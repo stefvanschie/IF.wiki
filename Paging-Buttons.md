@@ -11,7 +11,7 @@ PagingButtons pagingButtons = new PagingButtons(Slot.fromXY(0, 0), 9, pages);
 By default, both items will be arrows. You can change the items with the `setBackwardButton` and `setForwardButton` methods.
 
 ```java
-pagingButtons.setBackwardButton(new GuiItem(new ItemStack(Material.CANDLE));
+pagingButtons.setBackwardButton(new GuiItem(new ItemStack(Material.CANDLE)));
 pagingButtons.setForwardButton(new GuiItem(new ItemStack(Material.OXEYE_DAISY)));
 ```
 
