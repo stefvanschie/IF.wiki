@@ -3,7 +3,7 @@ Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Birch-Pl
 The birch planks font is a font where the characters are displayed on a birch planks background. The default character used is ' ' (\u0020).
 
 ## Supported Characters (118)
-![All supported characters as shown in a GUI](../images/fonts/birch-planks-font.png)
+[[/images/fonts/birch-planks-font.png|All supported characters as shown in a GUI]]
 
 |   | ! | " | # | $ | % | & | ' | ( |
 |---|---|---|---|---|---|---|---|---|
