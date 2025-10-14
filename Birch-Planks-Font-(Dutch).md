@@ -3,7 +3,7 @@ Talen: [Engels (English)](https://github.com/stefvanschie/IF/wiki/Birch-Planks-F
 Het berkenhoutenplankenfont is een font waar de tekens worden weergegeven op een barkenhoutenplankenachtergrond. Het standaardteken dat wordt gebruikt is ' ' (\u0020).
 
 ## Ondersteunde tekens (118)
-![Alle ondersteunde tekens zoals ze in een GUI worden getoond](../images/fonts/birch-planks-font.png)
+[[/images/fonts/birch-planks-font.png|Alle ondersteunde tekens zoals ze in een GUI worden getoond]]
 
 |   | ! | " | # | $ | % | & | ' | ( |
 |---|---|---|---|---|---|---|---|---|
