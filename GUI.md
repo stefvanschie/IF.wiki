@@ -50,6 +50,8 @@ gui.setOnBottomDrag(event -> {});
 gui.setOnGlobalDrag(event -> {});
 ```
 
+For GUIs that have a title, you can edit the title with the `setTitle` method. This can be used either with a `String` or a `Component`. Note that you should update the GUI after doing this.
+
 If you want to for any particular reason, you can also get all the panes, all the items and the inventory itself from the GUI.
 ```java
 Collection<Pane> panes = gui.getPanes();

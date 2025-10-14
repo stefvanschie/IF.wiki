@@ -32,3 +32,6 @@ Codering gerelateerd aan het veranderen van de gui staat moet worden verwijderd;
 
 ## 0.10.0
 `Gui#setTitle` en `ChestGui#setRows`  updaten niet meer automatische de gui en moeten handmatig worden ge-updatet nadat deze gebruikt worden. `Gui#getInventory` en `Gui#createInventory` zijn verplaatst naar `InventoryBased`. `NamedGui#createInventory(String)` bestaat niet meer.
+
+## 0.11.0
+Minecraft versie 1.14 en 1.15 worden niet langer ondersteund.
