@@ -20,6 +20,8 @@ You can also prevent the player from using the button by calling `allowToggle`.
 toggleButton.allowToggle(false);
 ```
 
+[[/images/gifs/toggle-button.gif|A GIF showing the functionality of a toggle button]]
+
 ## XML
 Everything from [[Panes]] also applies here.
 
