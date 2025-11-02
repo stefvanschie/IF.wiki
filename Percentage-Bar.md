@@ -20,6 +20,8 @@ percentageBar.flipHorizontally(true);
 percentageBar.flipVertically(true);
 ```
 
+[[\images\gifs\percentage-bar.gif|A gif of a percentage bar]]
+
 ## XML
 All attributes shown in [[Panes]] are also applicable here
 
