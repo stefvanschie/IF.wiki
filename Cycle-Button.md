@@ -15,6 +15,8 @@ If you want to manually cycle to the next option, you can call `cycle`:
 cycleButton.cycle();
 ```
 
+[[/images/gifs/cycle-button.gif|A gif of a cycle button]]
+
 ## XML
 Everything in [[Panes]] can also be applied here.
 
