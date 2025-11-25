@@ -15,6 +15,8 @@ pagingButtons.setBackwardButton(new GuiItem(new ItemStack(Material.CANDLE)));
 pagingButtons.setForwardButton(new GuiItem(new ItemStack(Material.OXEYE_DAISY)));
 ```
 
+[[/images/gifs/paging-buttons.gif|A gif of paging buttons]]
+
 ## XML
 Everything from [[Panes]] also applies here.
 
