@@ -20,6 +20,8 @@ slider.flipHorizontally(true);
 slider.flipVertically(true);
 ```
 
+[[/images/gifs/slider.gif|A gif of a slider]]
+
 ## XML
 Everything stated in [[Panes]] also applies here.
 
