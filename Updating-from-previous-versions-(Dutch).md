@@ -35,3 +35,16 @@ Codering gerelateerd aan het veranderen van de gui staat moet worden verwijderd;
 
 ## 0.11.0
 Minecraft versie 1.14 en 1.15 worden niet langer ondersteund.
+
+
+## 0.12.0
+- Minecraft versies 1.16.1-1.16.4, 1.17.0, 1.18.0-1.18.1 en 1.19.0-1.19.3 worden niet langer ondersteund.
+- De pagina's in `PaginatedPane` moeten nu opeenvolgend zijn. Bijvoorbeeld, pagina 0, 1, 2, etc.
+- `InventoryComponent` heet nu `GuiComponent`.
+- Verouderde methodes zijn verwijderd, zoals `Pane#getX`, `Pane#getY`, `Pane#setX` en `Pane#setY`. De `Plugin` parametr op `load` methodes in panelen is nu verplicht.
+- `Pane#loadItem` is verplaatst naar `GuiItem`.
+- `Label` heeft nu `Pane` als superklasse in plaats van `OutlinePane`.
+- Verschillende hulpmethodes in `StaticPane` werken nu voor alle soorten slots, in plaats van alleen het soort slot dat gespecificeerd wordt.
+- Wanneer een item wordt gedropped of een gui gesloten wordt zullen interne identificeercodes worden verwijderd van deze items.
+- `Pane#draw` en `Pane#click` hebben andere parameters en retourneerwaardes.
+- Slots worden niet langer gedefinieerd op panelen, maar op de container waar ze aan worden toegevoegd.
