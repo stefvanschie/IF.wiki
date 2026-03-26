@@ -44,3 +44,15 @@ Code related to setting the state of a gui should be removed; the framework now 
 ## 0.11.0
 
 Minecraft version 1.14 and 1.15 are no longer supported.
+
+## 0.12.0
+- Minecraft versions 1.16.1-1.16.4, 1.17.0, 1.18.0-1.18.1, and 1.19.0-1.19.3 are no longer supported.
+- The pages in a paginated pane now need to be continuous, so page 0, 1, 2, etc.
+- `InventoryComponent` has been renamed to `GuiComponent`.
+- Deprecated methods have been removed, such as `Pane#getX`, `Pane#getY`, `Pane#setX`, and `Pane#setY`. The `Plugin` parameter on `load` methods on panes is now mandatory.
+- `Pane#loadItem` is moved to `GuiItem`.
+- `Label` now extends `Pane` instead of `OutlinePane`.
+- Several utility methods in `StaticPane` now work across all slot types, instead of only the slot type specified.
+- When an item is dropped or a gui is closed, remaining items with internal identifiers will have these stripped.
+- Altered signature of `Pane#draw` and `Pane#click`.
+- Slots are no longer specified on panes, but rather their parent container.
