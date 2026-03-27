@@ -38,13 +38,24 @@ Minecraft versie 1.14 en 1.15 worden niet langer ondersteund.
 
 
 ## 0.12.0
-- Minecraft versies 1.16.1-1.16.4, 1.17.0, 1.18.0-1.18.1 en 1.19.0-1.19.3 worden niet langer ondersteund.
-- De pagina's in `PaginatedPane` moeten nu opeenvolgend zijn. Bijvoorbeeld, pagina 0, 1, 2, etc.
-- `InventoryComponent` heet nu `GuiComponent`.
-- Verouderde methodes zijn verwijderd, zoals `Pane#getX`, `Pane#getY`, `Pane#setX` en `Pane#setY`. De `Plugin` parametr op `load` methodes in panelen is nu verplicht.
-- `Pane#loadItem` is verplaatst naar `GuiItem`.
-- `Label` heeft nu `Pane` als superklasse in plaats van `OutlinePane`.
-- Verschillende hulpmethodes in `StaticPane` werken nu voor alle soorten slots, in plaats van alleen het soort slot dat gespecificeerd wordt.
-- Wanneer een item wordt gedropped of een gui gesloten wordt zullen interne identificeercodes worden verwijderd van deze items.
-- `Pane#draw` en `Pane#click` hebben andere parameters en retourneerwaardes.
-- Slots worden niet langer gedefinieerd op panelen, maar op de container waar ze aan worden toegevoegd.
+Minecraft versies 1.16.1-1.16.4, 1.17.0, 1.18.0-1.18.1 en 1.19.0-1.19.3 worden niet langer ondersteund.
+
+De pagina's in `PaginatedPane` moeten nu opeenvolgend zijn. Bijvoorbeeld, pagina 0, 1, 2, etc.
+
+`InventoryComponent` heet nu `GuiComponent`. Je kan alle vorige referenties wijzigen naar de nieuwe naam om dit op te lossen.
+
+Verouderde methodes zijn verwijderd, zoals `Pane#getX`, `Pane#getY`, `Pane#setX` en `Pane#setY`. Panelen hebben nu zelf geen slot meer, maar alleen de container waar ze aan worden toegevoegd. Als je de locatie van een paneel wil weten, moet deze bij de container worden opgevraagd.
+
+De `Plugin` parameter op `load` methodes in panelen is nu verplicht. Door je eigen plugin als derde argument toe te voegen kan je gebruik maken van de andere `load` methode.
+
+`Pane#loadItem` is verplaatst naar `GuiItem`.
+
+`Label` heeft nu `Pane` als superklasse in plaats van `OutlinePane`.
+
+Verschillende hulpmethodes in `StaticPane` werken nu voor alle soorten slots, in plaats van alleen het soort slot dat gespecificeerd wordt. Het wordt niet aangeraden om verschillende soorten slots met elkaar te combineren, maar mocht je toch alleen één specifiek soort slot willen, dan kan je deze eruit filteren.
+
+Wanneer een item wordt gedropped of een gui gesloten wordt zullen interne identificeercodes worden verwijderd van deze items.
+
+`Pane#draw` en `Pane#click` hebben andere parameters en retourneerwaardes. Bekijk de wikipagina over het maken van je eigen panelen voor de bijgewerkte documentatie.
+
+Slots worden niet langer gedefinieerd op panelen, maar op de container waar ze aan worden toegevoegd. Je kan het slotargument van de constructor van een paneel weghalen en deze toevoegen aan de methode die je gebruikt om een paneel aan een container toe te voegen.
