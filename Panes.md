@@ -6,6 +6,7 @@ There are currently four built-in panes:
 * [[Static Pane]]
 * [[Outline Pane]]
 * [[Paginated Pane]]
+* [[Pattern Pane]]
 * [[Masonry Pane]]
 
 And five built-in UI elements:
@@ -14,6 +15,7 @@ And five built-in UI elements:
 * [[Cycle Button]]
 * [[Toggle Button]]
 * [[Slider]]
+* [[Paging Buttons]]
 
 UI elements are also considered panes as far as the framework is concerned.
 
@@ -38,8 +40,7 @@ These panes work by themselves and are all UI elements. They use a built-in styl
 
 ---
 
-Every pane has some properties. An example of this is the start location. The start location has an x and a y value. This is the distance from the top-left corner of the GUI to the pane's location. A location of (1,1) means that the pane is positioned one to the right and one down from the top-left corner.
-Each pane also has a length and a height. The length is the amount of slots the pane occupies on the horizontal axis. The height is the amount of slots the pane occupies on the vertical axis.
+Every pane has some properties. An example of this is the length and height. The length is the amount of slots the pane occupies on the horizontal axis. The height is the amount of slots the pane occupies on the vertical axis.
 
 For every pane you can also set it to visible/invisible, where when it is invisible, it will not render. You can also set a click property which will be called whenever someone clicks on the pane.
 
@@ -56,9 +57,9 @@ Monitor should not be used in production and only to test things.
 
 To create a pane, simply call the constructor of the pane with the necessary parameters. As an example we'll be using StaticPane, but you can substitute this for any pane.
 ```java
-StaticPane pane = new StaticPane(0, 0, 9, 6, Pane.Priority.HIGH);
+StaticPane pane = new StaticPane(9, 6, Pane.Priority.HIGH);
 ```
-This will create a pane which starts in the top-left corner, has a length of nine and a height of six and a high priority. The priority parameter is optional.
+This will create a pane which has a length of nine and a height of six and a high priority. The priority parameter is optional.
 
 You can set the visibility of the pane, by calling `setVisible`.
 ```java
@@ -74,9 +75,9 @@ pane.setPriority(Pane.Priority.LOW); //sets the priority to low
 ```
 Any changes done on the pane will only be applied after you call `update` on the underlying GUI.
 
-To add the pane to the GUI, call `addPane` on the GUI.
+To add the pane to the GUI, call `addPane` on the GUI. Here we place the pane at (0,0), so the top-left corner of the gui.
 ```java
-gui.addPane(pane);
+gui.addPane(pane, Slot.fromXY(0, 0));
 ```
 
 Panes can extend beyond the rows provided in the inventory into the bottom-half of the inventory, which is the player's inventory. Simply imagine that the bottom four rows were part of your inventory; they behave exactly like every other row in the GUI. When you move a pane into the bottom-half of the inventory, the inventory of the player will be cached and cleared. Unlike normally, where the player could still see his inventory when the GUI is open, it will now be empty to make space for the panes at the bottom. The inventory of the player will be restored when they close the inventory, or when all panes that (partially) occupy the bottom-half of the GUI are gone and the GUI has been updated.
@@ -93,7 +94,7 @@ You are required to assign the length and height attributes to the pane in order
 ```
 ### Optional attributes
 #### x and y attributes
-The `x` and `y` attributes denote where the pane should be placed. Some panes, such as the [[masonry pane|Masonry Pane]] decide this themselves and will override them. If these attributes are not specified, the pane will take a default of 0 for both coordinates.
+The `x` and `y` attributes denote where the pane should be placed. Some panes, such as the [[masonry pane|Masonry Pane]] decide this themselves and will override them.
 ```xml
 <staticpane x="0" y="0" length="9" height="6"/>
 ```
