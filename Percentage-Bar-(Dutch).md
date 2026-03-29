@@ -4,7 +4,7 @@ Een percentagebalk is gebruikt om een deel van een geheel te laten zien. Dit UI-
 
 Je kan een percentagebalk maken door de constructor aan te roepen.
 ```java
-PercentageBar percentageBalk = new PercentageBar(0, 0, 9, 6);
+PercentageBar percentageBalk = new PercentageBar(9, 6);
 ```
 Om het percentage te veranderen roep je `setPercentage` aan met het gewenste percentage. Het percentage is gerepresenteerd als een float met een bereik van (0,1). 0,5, bijvoorbeeld is gelijk aan 50%. Als je geen percentage aangeeft is deze 0%.
 ```java
