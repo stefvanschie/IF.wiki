@@ -125,7 +125,7 @@ class RandomPane extends Pane {
       int x = index % getLength();
       int y = index / getLength();
 
-      container.setItem(item.getItem(), x, y);
+      container.setItem(item, x, y);
     }
   }
 
