@@ -26,15 +26,20 @@ This will add the item somewhere randomly in our pane (it is possible for one it
 
 Now we need to tell how to render this array of items. Go over to your `display` method and remove the super call. Now we'll be adding the items in the correct spot in the provided inventory. Keep a few things in mind though: any item that is invisible, should not be rendered and any item outside the GUI, should not be rendered.
 
-Alright, so we want to start by looping over every item we have in our array while remembering the index it had.
+We need to return a `GuiItemContainer`, which is going to contain all of our items. We'll first need to create one with the same dimensions as our pane.
 ```java
-for (int i = 0; i < items.length; i++) {
+GuiItemContainer container = new GuiItemContainer(getLength(), getHeight());
+```
+
+Alright, now we want to start by looping over every item we have in our array while remembering the index it had.
+```java
+for (int index = 0; index < this.items.length; index++) {
 
 }
 ```
 Inside of here we want to get the item and check whether the item is okay according to the implementation details shown above.
 ```java
-GuiItem item = items[i];
+GuiItem item = this.items[index];
 
 if (item == null || !item.isVisible()) {
   continue;
@@ -42,18 +47,13 @@ if (item == null || !item.isVisible()) {
 ```
 Now we want to calculate the correct x and y coordinates based on our index, which we can do by using division and the modulo operator.
 ```java
-int x = index % inventoryComponent.getLength();
-int y = index / inventoryComponent.getLength();
+int x = index % getLength();
+int y = index / getLength();
 ```
-Now we want to check if these locations are inside the GUI. Keep in mind to apply the pane offset for each item.
+
+Now we can set the item in the pane.
 ```java
-if (x + paneOffsetX > Math.min(length, maxLength) || y + paneOffsetY > Math.min(height, maxHeight)) {
-  continue;
-}
-```
-Now since we've met all criteria, we can set the item in the pane.
-```java
-inventoryComponent.setItem(item, getX() + x + paneOffsetX, getY() + y + paneOffsetY);
+container.setItem(item, x, y);
 ```
 
 Alright, now we're done for the display part, now we need to go over to click handling. So go to the `click` method and remove the super call. The item stores internal data we can use to identify the item, which is what we'll be making use of here. First we have to check if we actually clicked on an item, though.
@@ -105,29 +105,27 @@ class RandomPane extends Pane {
 
   private final GuiItem[] items;
 
-  public RandomPane(int x, int y, int length, int height, Priority priority) {
-    super(x, y, length, height, priority);
+  public RandomPane(int length, int height, Priority priority) {
+    super(length, height, priority);
 
-    items = new GuiItem[length * height];
+    this.items = new GuiItem[length * height];
   }
 
   @Override
-  public void display(InventoryComponent inventoryComponent, int paneOffsetX, int paneOffsetY, int maxLength, int maxHeight) {
-    for (int i = 0; i < items.length; i++) {
-      GuiItem item = items[i];
+  public GuiItemContainer display() {
+    GuiItemContainer container = new GuiItemContainer(getLength(), getHeight());
+
+    for (int index = 0; index < this.items.length; index++) {
+      GuiItem item = this.items[index];
 
       if (item == null || !item.isVisible()) {
         continue;
       }
 
-      int x = index % Math.min(length, maxLength);
-      int y = index / Math.min(length, maxLength);
+      int x = index % getLength();
+      int y = index / getLength();
 
-      if (x + paneOffsetX > Math.min(length, maxLength) || y + paneOffsetY > Math.min(height, maxHeight)) {
-        continue;
-      }
-
-      inventoryComponent.setItem(item.getItem(), getX() + x + paneOffsetX, getY() + y + paneOffsetY);
+      container.setItem(item.getItem(), x, y);
     }
   }
 
@@ -227,7 +225,7 @@ Element child = (Element) item;
 ```
 Now that we have the element we can add it to our random pane. We can load the item with another internal method, so we don't have to worry about that.
 ```java
-randomPane.addItem(Pane.loadItem(instance, child));
+randomPane.addItem(GuiItem.loadItem(instance, child));
 ```
 And now, outside of the for loop, you can return the pane and you're done.
 ```java
