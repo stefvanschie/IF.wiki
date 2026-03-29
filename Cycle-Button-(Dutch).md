@@ -4,7 +4,7 @@ De roteerknop roteert door verschillende panelen in een cyclus wanneer er op wor
 
 Je kan een roteerknop creëren door de constructor aan te roepen.
 ```java
-CycleButton roteerKnop = new CycleButton(0, 0, 9, 6);
+CycleButton roteerKnop = new CycleButton(9, 6);
 ```
 Je kan dan een nieuwe optie aan de lijst toevoegen door `addPane` erop aan te roepen en het paneel te specificeren die je als optie wilt zien.
 ```java
