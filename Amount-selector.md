@@ -12,14 +12,14 @@ ChestGui gui = new ChestGui(3, "Select amount");
 
 ItemStack item = new ItemStack(Material.DIAMOND);
 
-OutlinePane itemPane = new OutlinePane(4, 1, 1, 1);
+OutlinePane itemPane = new OutlinePane(1, 1);
 itemPane.addItem(new GuiItem(item));
 
-Label decrement = new Label(2, 1, 1, 1, Font.OAK_PLANKS);
+Label decrement = new Label(1, 1, Font.OAK_PLANKS);
 decrement.setText("-");
 decrement.setVisible(false);
 
-Label increment = new Label(6, 1, 1, 1, Font.OAK_PLANKS);
+Label increment = new Label(1, 1, Font.OAK_PLANKS);
 increment.setText("+");
 
 if (item.getMaxStackSize() == 1) {
@@ -50,9 +50,9 @@ increment.setOnClick(event -> {
     gui.update();
 });
 
-gui.addPane(itemPane);
-gui.addPane(decrement);
-gui.addPane(increment);
+gui.addPane(itemPane, Slot.fromXY(4, 1));
+gui.addPane(decrement, Slot.fromXY(2, 1));
+gui.addPane(increment, Slot.fromXY(6, 1));
 ```
 
 ### XML
