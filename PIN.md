@@ -12,13 +12,13 @@ DropperGui gui = new DropperGui("PIN");
 
 gui.setOnGlobalClick(event -> event.setCancelled(true));
 
-Label input = new Label(0, 0, 3, 3, Font.LIGHT_GRAY);
+Label input = new Label(3, 3, Font.LIGHT_GRAY);
 
 input.setText("123456789", (character, item) -> new GuiItem(item, event -> {
     //player clicked on character
 }));
 
-gui.getContentsComponent().addPane(input);
+gui.getContentsComponent().addPane(input, Slot.fromXY(0, 0));
 ```
 
 ### XML
