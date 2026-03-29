@@ -4,7 +4,7 @@ A toggle button switches between two different states: enabled and disabled (the
 
 To create such a toggle button you invoke its constructor:
 ```java
-ToggleButton toggleButton = new ToggleButton(0, 0, 9, 6);
+ToggleButton toggleButton = new ToggleButton(9, 6);
 ```
 You can also toggle between these options, if you wish to do so, programmatically by invoking the `toggle` method.
 ```java
