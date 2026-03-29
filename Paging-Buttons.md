@@ -5,7 +5,7 @@ The `PagingButtons` component provides a simple way for users to change pages in
 ```java
 PaginatedPane pages = ...; // the pages to change by the buttons
 
-PagingButtons pagingButtons = new PagingButtons(Slot.fromXY(0, 0), 9, pages);
+PagingButtons pagingButtons = new PagingButtons(9, pages);
 ```
 
 By default, both items will be arrows. You can change the items with the `setBackwardButton` and `setForwardButton` methods.
