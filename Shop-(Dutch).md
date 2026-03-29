@@ -10,7 +10,7 @@ Voorbeeldcode voor een winkel-gui. Deze gui kan wordne gebruikt om spelers items
 ```java
 ChestGui gui = new ChestGui(6, "Shop");
 
-PaginatedPane paginas = new PaginatedPane(0, 0, 9, 5);
+PaginatedPane paginas = new PaginatedPane(9, 5);
 paginas.populateWithItemStacks(Arrays.asList(
     new ItemStack(Material.GOLDEN_SWORD),
     new ItemStack(Material.LIGHT_GRAY_GLAZED_TERRACOTTA, 16),
@@ -20,16 +20,16 @@ paginas.setOnClick(event -> {
     //koop item
 });
 
-gui.addPane(paginas);
+gui.addPane(paginas, Slot.fromXY(0, 0));
 
-OutlinePane achtergrond = new OutlinePane(0, 5, 9, 1);
+OutlinePane achtergrond = new OutlinePane(9, 1);
 achtergrond.addItem(new GuiItem(new ItemStack(Material.BLACK_STAINED_GLASS_PANE)));
 achtergrond.setRepeat(true);
 achtergrond.setPriority(Pane.Priority.LOWEST);
 
-gui.addPane(achtergrond);
+gui.addPane(achtergrond, Slot.fromXY(0, 5));
 
-StaticPane navigatie = new StaticPane(0, 5, 9, 1);
+StaticPane navigatie = new StaticPane(9, 1);
 navigatie.addItem(new GuiItem(new ItemStack(Material.RED_WOOL), event -> {
     if (paginas.getPage() > 0) {
         paginas.setPage(paginas.getPage() - 1);
@@ -49,7 +49,7 @@ navigatie.addItem(new GuiItem(new ItemStack(Material.GREEN_WOOL), event -> {
 navigatie.addItem(new GuiItem(new ItemStack(Material.BARRIER), event ->
     event.getWhoClicked().closeInventory()), 4, 0);
 
-gui.addPane(navigatie);
+gui.addPane(navigatie, Slot.fromXY(0, 5));
 ```
 
 ### XML
