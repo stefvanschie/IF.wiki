@@ -16,7 +16,7 @@ Pattern patroon = new Pattern(
 ```
 Je kan deze dan gebruiken om je paneel te maken door de standaard constructor aan te roepen voor `PatternPane`. Houd er rekening mee dat de grootte van het patroon en het paneel hetzelfde moeten zijn.
 ```java
-PatternPane paneel = new PatternPane(0, 0, 9, 3, patroon);
+PatternPane paneel = new PatternPane(9, 3, patroon);
 ```
 Om ervoor te zorgen dat ons paneel een item kan tonen, moeten we aangeven welk teken tot welk item behoort. We kunnen dit doen door een specifiek item te koppelen aan een teken in het paneel.
 ```
