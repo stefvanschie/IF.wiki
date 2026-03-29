@@ -5,7 +5,7 @@ You can also set the orientation to `VERTICAL`. The items will still start in th
 
 To create an Outline Pane simply call the constructor for it:
 ```java
-OutlinePane pane = new OutlinePane(0, 0, 9, 6);
+OutlinePane pane = new OutlinePane(9, 6);
 ```
 To add items simply call addItem with the desired item:
 ```java
