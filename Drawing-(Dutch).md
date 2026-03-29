@@ -24,11 +24,11 @@ ChestGui gui = new ChestGui(6, "Tekening");
 
 gui.setOnGlobalClick(event -> event.setCancelled(true));
 
-OutlinePane achtergrond = new OutlinePane(0, 0, 9, 6, Pane.Priority.LOWEST);
+OutlinePane achtergrond = new OutlinePane(9, 6, Pane.Priority.LOWEST);
 achtergrond.addItem(new GuiItem(new ItemStack(Material.WHITE_STAINED_GLASS_PANE)));
 achtergrond.setRepeat(true);
 
-StaticPane canvas = new StaticPane(0, 0, 9, 6);
+StaticPane canvas = new StaticPane(9, 6);
 
 canvas.setOnClick(event -> {
     ItemStack cursor = event.getCursor();
@@ -45,15 +45,15 @@ canvas.setOnClick(event -> {
     gui.update();
 });
 
-OutlinePane selectie = new OutlinePane(0, 6, 9, 1);
+OutlinePane selectie = new OutlinePane(9, 1);
 
 for (Material kleur : palet) {
     selectie.addItem(new GuiItem(new ItemStack(kleur), event -> event.getWhoClicked().setItemOnCursor(new ItemStack(kleur))));
 }
 
-gui.addPane(achtergrond);
-gui.addPane(canvas);
-gui.addPane(selectie);
+gui.addPane(achtergrond, Slot.fromXY(0, 0));
+gui.addPane(canvas, Slot.fromXY(0, 0));
+gui.addPane(selectie, Slot.fromXY(0, 6));
 ```
 
 ### XML
