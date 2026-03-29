@@ -4,7 +4,7 @@ Het outline paneel is verreweg het meest geavanceerde paneel in dit framework. H
 
 Om een Outline Pane te creëren roep je simpelweg de constructor aan.
 ```java
-OutlinePane paneel = enw OutlinePane(0, 0, 9, 6);
+OutlinePane paneel = enw OutlinePane(9, 6);
 ```
 Om een item toe te voegen kan je `addItem` aanroepen met het gewenste item.
 ```java
@@ -35,7 +35,7 @@ paneel.setRotation(90);
 ```
 Dit maakt de rotatie van het paneel negentig graden.
 
-Je kan ook een gat specificeren voor het paneel. Een gat is de hoeveelheid lege plekken tussen elk item. Als je het gat naar één zet zal er een lege plek tussen elk item zitten. Met een gat van twee, twee lege plekken, etc. Houd er rekening mee dat de lege plekken ook om het paneel heen draaien. Als je bijvoorbeeld een lege plek hebt aan de rechterkant van een rij, zal er een lege plek komen aan de linkerkant van de volgende rij. Een te groot gat, of te veel items kan er voor zorgendat de items buiten het paneel gaan. Items die buiten het paneel zijn, worden genegeerd. Om dit gat te specificeren, kan je `setGap` aanroepen.
+Je kan ook een gat specificeren voor het paneel. Een gat is de hoeveelheid lege plekken tussen elk item. Als je het gat naar één zet zal er een lege plek tussen elk item zitten. Met een gat van twee, twee lege plekken, etc. Houd er rekening mee dat de lege plekken ook om het paneel heen draaien. Als je bijvoorbeeld een lege plek hebt aan de rechterkant van een rij, zal er een lege plek komen aan de linkerkant van de volgende rij. Een te groot gat, of te veel items kan er voor zorgen dat de items buiten het paneel gaan. Items die buiten het paneel zijn, worden genegeerd. Om dit gat te specificeren, kan je `setGap` aanroepen.
 ```java
 paneel.setGap(1);
 ```
