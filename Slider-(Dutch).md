@@ -4,7 +4,7 @@ Een schuiver lijkt op een percentagebalk, want het toont een gedeelte van een ge
 
 Om een schuiver te maken, kan je de constructor aanroepen.
 ```java
-Slider schuiver = new Slider(0, 0, 9, 6);
+Slider schuiver = new Slider(9, 6);
 ```
 Je kan dan, als je wil, de waarde veranderen door `setValue` aan te roepen Houd er rekening mee dat deze waarde een kommagetal is in het bereik van (0,1).
 ```java
