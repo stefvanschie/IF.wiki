@@ -4,7 +4,7 @@ Een label kan worden gebruikt om tekst te tonen in de GUI. Voor elk teken wordt 
 
 Om een label te maken kan je de constructor aanroepen die ook een font nodig heeft.
 ```java
-Label label = new Label(0, 0, 9, 6, Font.WHITE);
+Label label = new Label(9, 6, Font.WHITE);
 ```
 Je kan dan de tekst die getoond wordt aanpassen met `setText`.
 ```java
