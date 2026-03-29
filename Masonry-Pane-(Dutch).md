@@ -6,7 +6,7 @@ Het paneel plaatst de panelen op volgorde, being tin de linkerboven hoek en gaat
 
 Om een masonry pane te maken, roep je gewoon de constructor aan.
 ```java
-MasonryPane paneel = new MasonryPane(0, 0, 9, 6);
+MasonryPane paneel = new MasonryPane(9, 6);
 ```
 Om panelen eraan toe te voegen kan je `addPane` aanroepen met het gewenste paneel.
 ```java
