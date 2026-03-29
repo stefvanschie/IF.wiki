@@ -6,7 +6,7 @@ The pane will place the panes in order, starting in the top-left corner and maki
 
 To create a masonry pane, simply call the constructor for it:
 ```java
-MasonryPane pane = new MasonryPane(0, 0, 9, 6);
+MasonryPane pane = new MasonryPane(9, 6);
 ```
 To add panes to it, simply call `addPane` with the desired pane.
 ```java
