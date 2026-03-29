@@ -16,7 +16,7 @@ Pattern pattern = new Pattern(
 ```
 You can then use this in creating your pane, by calling the standard constructor for the `PatternPane`. Keep in mind that the dimensions of your pattern and the pane have to match.
 ```java
-PatternPane pane = new PatternPane(0, 0, 9, 3, pattern);
+PatternPane pane = new PatternPane(9, 3, pattern);
 ```
 To make our pane show any item, we have to tell which character corresponds to which item. We can do this by binding a specific item to a character on the pane.
 ```java
