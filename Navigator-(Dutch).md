@@ -13,13 +13,13 @@ ChestGui gui = new ChestGui(3, "Navigator");
 
 gui.setOnGlobalClick(event -> event.setCancelled(true));
 
-OutlinePane achtergrond = new OutlinePane(0, 0, 9, 3, Pane.Priority.LOWEST);
+OutlinePane achtergrond = new OutlinePane(9, 3, Pane.Priority.LOWEST);
 achtergrond.addItem(new GuiItem(new ItemStack(Material.BLACK_STAINED_GLASS_PANE)));
 achtergrond.setRepeat(true);
 
-gui.addPane(achtergrond);
+gui.addPane(achtergrond, Slot.fromXY(0, 0));
         
-OutlinePane navigatiePaneel = new OutlinePane(3, 1, 3, 1);
+OutlinePane navigatiePaneel = new OutlinePane(3, 1);
 
 ItemStack winkel = new ItemStack(Material.CHEST);
 ItemMeta winkelMeta = winkel.getItemMeta();
@@ -48,7 +48,7 @@ navigatiePaneel.addItem(new GuiItem(bed, event -> {
     //navigeer naar huis
 }));
 
-gui.addPane(navigatiePaneel);
+gui.addPane(navigatiePaneel, Slot.fromXY(3, 1));
 ```
 
 ### XML
