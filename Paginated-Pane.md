@@ -4,13 +4,13 @@ Paginated Pane is a little different from the other panes in the sense that it t
 
 To create a Paginated Pane just call the constructor for it:
 ```java
-PaginatedPane pane = new PaginatedPane(0, 0, 9, 6);
+PaginatedPane pane = new PaginatedPane(9, 6);
 ```
 Now to add panes to the pages, you simply call:
 ```java
 pane.addPane(0, myOtherPane);
 ```
-Where `0` is the page (pages are zero-indexed) and the pane you want to add (in this case `myOtherPane`). Note that the pages don't necessarily have to follow each other up; you can add a fifth page (index four) without having a fourth page (index three), or you can have negative pages, such as -1, -2, etc. however this is heavily discouraged. What you can do however is add multiple panes to the same page. For example calling the same piece of code again, but with a different pane, will add that pane alongside the original pane you added.
+Where `0` is the page (pages are zero-indexed) and the pane you want to add (in this case `myOtherPane`). You can also add multiple panes to the same page. For example calling the same piece of code again, but with a different pane, will add that pane alongside the original pane you added.
 
 If you want to place a pane into a new page, you can use `addPage` which will automatically place it in the page after the last existing page.
 ```java
@@ -62,4 +62,3 @@ Of course you can have multiple pages:
   </page>
 </paginatedpane>
 ```
-Note that the first page you have is page zero, then the page after that is page one, etc. You can't skip any pages, or go into the negative pages when working with XML.
