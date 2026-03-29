@@ -4,7 +4,7 @@ A static Pane is a pane which allows you to add items in a specific position, re
 
 You can create a Static Pane simply by calling the constructor for it:
 ```java
-StaticPane pane = new StaticPane(0, 0, 9, 6);
+StaticPane pane = new StaticPane(9, 6);
 ```
 To add items to the pane, simply call addItem with the desired item and the position in the pane:
 ```java
