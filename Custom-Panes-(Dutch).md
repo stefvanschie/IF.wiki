@@ -14,7 +14,7 @@ final GuiItem[] items;
 ```
 Nu moeten we het paneel initialiseren wanneer we een nieuw `RandomPane` maken, dus ga naar de constructor onder de `super` aanroep (als je IDE deze niet heeft gemaakt moet je deze zelf toevoegen, deze moet er zijn) initialiseer de array met de grootte van het paneel. De grootte van het paneel is de lengte vermenigvuldigt met de hoogte.
 ```java
-items = new GuiItem[lengte * hoogte];
+this.items = new GuiItem[lengte * hoogte];
 ```
 Nu maken we een functie om een item toe te voegen die op een willekeurige plek in onze array wordt geplaatst.
 ```java
@@ -26,15 +26,20 @@ Dit voegt het item op een willekeurige plek in ons paneel toe (het is mogelijk d
 
 Nu moeten we aangeven hoe we deze array van items gaan tonen. Ga naar je `display` method en haal de `super` aanroep weg. Nu gaan we items toevoegen in de juiste plek in de inventaris. Houd er rekening mee dat items die onzichtbaar zijn en items die buiten de GUI zijn, niet getoond moeten worden.
 
-We beginnen met door onze array heen te gaan en bij te houden op welke plek in de array we zijn.
+We moeten een `GuiItemContainer` retourneren die al onze items bevat. We moeten er eerst een maken met dezelfde grootte als ons paneel.
 ```java
-for (int index = 0; index < items.length; index++) {
+GuiItemContainer container = new GuiItemContainer(getLength(), getHeight());
+```
+
+Dan beginnen we met door onze array heen te gaan en bij te houden op welke plek in de array we zijn.
+```java
+for (int index = 0; index < this.items.length; index++) {
 
 }
 ```
 Hierin willen we het item nemen waar we zijn en kijken of het bestaat en niet onzichtbaar is.
 ```java
-GuiItem item = items[index];
+GuiItem item = this.items[index];
 
 if (item == null || !item.isVisible()) {
     continue;
@@ -42,18 +47,12 @@ if (item == null || !item.isVisible()) {
 ```
 Nu moeten we de juiste x en y coordinaten bereken gebaseerd op onze index. Dit kunnen we doen met behulp van de deel- en modulusoperator.
 ```java
-int x = index % inventarisComponent.getLength();
-int y = index / inventarisComponent.getLength();
-```
-Nu willen we kijken of deze locatie binnen de GUI is. Houd er rekening mee dat je de paneel-offset moet toevoegen voor elk item.
-```java
-if (x + paneelOffsetX > Math.min(lengte, maximumLengte) || y + paneelOffsetY > Math.max(hoogte, maximumHoogte)) {
-    continue;
-}
+int x = index % getLength();
+int y = index / getLength();
 ```
 Nu we aan alle criteria voldoen kunnen we het item in het paneel plaatsen.
 ```java
-inventory.setItem(item, getX() + x + paneelOffsetX, getY() + y + paneelOffsetY);
+container.setItem(item, x, y);
 ```
 
 Nu zijn we klaar met het `display`-gedeelte dus nu moeten we naar het uitvoeren van klikken gaan. Ga naar de `click` functie en verwijder de `super` aanroep. De `click`-functie is makkelijker, omdat we al gegevens van de item hebben die we kunnen gebruiken.
@@ -104,29 +103,27 @@ class WillekeurigPaneel extends Pane {
 
   private final GuiItem[] items;
 
-  public WillekeurigPaneel(int x, int y, int lengte, int hoogte, Priority prioriteit) {
-    super(x, y, lengte, hoogte, prioriteit);
+  public WillekeurigPaneel(int lengte, int hoogte, Priority prioriteit) {
+    super(lengte, hoogte, prioriteit);
 
-    items = new GuiItem[lengte * hoogte];
+    this.items = new GuiItem[lengte * hoogte];
   }
 
   @Override
   public void display(InventoryComponent inventariscomponent, int paneelOffsetX, int paneelOffsetY, int maximumLengte, int maximumHoogte) {
-    for (int index = 0; index < items.length; index++) {
-      GuiItem item = items[i];
+    GuiItemContainer container = new GuiItemContainer(getLength(), getHeight());
+
+    for (int index = 0; index < this.items.length; index++) {
+      GuiItem item = this.items[index];
 
       if (item == null || !item.isVisible()) {
         continue;
       }
 
-      int x = index % Math.min(lengte, maximumLengte);
-      int y = index / Math.min(lengte, maximumLengte);
+      int x = index % getLength();
+      int y = index / getLength();
 
-      if (x + paneelOffsetX > Math.min(lengte, maximumLengte) || y + paneelOffsetY > Math.min(hoogte, maximumHoogte)) {
-        continue;
-      }
-
-      inventariscomponent.setItem(item.getItem(), getX() + x + paneelOffsetX, getY() + y + paneelOffsetY);
+      inventariscomponent.setItem(item, x, y);
     }
   }
 
