@@ -4,13 +4,13 @@ Paginated Pane is iets anders dan de andere panelen, omdat deze andere panelen n
 
 Om een Paginated Pane te maken kan je de constructor hiervoor aanroepen.
 ```java
-PaginatedPane paneel = new PaginatedPane(0, 0, 9, 6);
+PaginatedPane paneel = new PaginatedPane(9, 6);
 ```
 Om deze panelen toe te voegen aan de pagina's kan je `addPane` aanroepen.
 ```java
 paneel.addPane(0, anderPaneel);
 ```
-Hier is `0` de pagina (pagina's zijn nul-geïndexeerd) en het paneel dat je wilt toevoegen (in dit geval `anderPaneel`). Pagina's hoeven niet per se op volgorde te zijn: je kan een vijfde pagina toevoegen (index vier) zonder een vierde pagina te hebben (index drie) of je kan negatieve pagina's hebben zoals -1, -2, etc. maar dit wordt afgeraden. Wat je kan doen is meerdere panelen toevoegen aan dezelfde pagina. Als je dezelfde code weer aanroept, maar met een ander paneel zal dit paneel worden toegevoegd aan het paneel dat je al had.
+Hier is `0` de pagina (pagina's zijn nul-geïndexeerd) en het paneel dat je wilt toevoegen (in dit geval `anderPaneel`). Wat je ook kan doen is meerdere panelen toevoegen aan dezelfde pagina. Als je dezelfde code weer aanroept, maar met een ander paneel zal dit paneel worden toegevoegd aan het paneel dat je al had.
 
 Als je het paneel in een nieuwe pagina wilt plaatsen kan je gebruik maken van `addPage`. Dit plaatst het paneel automatisch op een nieuwe pagina, direct na de laatste pagina.
 ```java
@@ -62,4 +62,3 @@ Je kan natuurlijk ook meerdere pagina's hebben.
   </page>
 </paginatedpane>
 ```
-Houd er rekening mee dat de eerste pagina die je toevoegt pagina nul is, dan de pagina daarna is pagina één, etc. Je kan geen pagina's overslaan of negatieve pagina's hebben wanneer je met XML werkt.
