@@ -3,8 +3,8 @@ Welcome to the IF wiki! Please go to the [[IF]] page to start reading about IF. 
 ### Requirements
 IF has the following system requirements. Note that these requirements are for IF itself. A plugin using IF, the server, Java, and the OS are not included in these numbers.
 
-|            | Minimum                                   | Recommended                              |
-|------------|-------------------------------------------|------------------------------------------|
-| CPU        | Intel Celeron M 530 / AMD Athlon 64 3500T | Intel Pentium 4415Y / AMD Phenom X3 8550 |
-| Memory     | 32 kB RAM                                 | 64 kB RAM                                |
-| Free space | 2 MB                                      | 2 MB                                     |
+|            | Minimum                                   | Recommended                                     |
+|------------|-------------------------------------------|-------------------------------------------------|
+| CPU        | Intel Core i3-2367M / AMD Sempron LE-1300 | Intel Pentium E2220 / AMD Phenom 9650 Quad-Core |
+| Memory     | 32 kB RAM                                 | 64 kB RAM                                       |
+| Free space | 2 MB                                      | 2 MB                                            |
