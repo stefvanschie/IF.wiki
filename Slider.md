@@ -4,7 +4,7 @@ A slider is similar to a percentage bar in that it displays a part of a whole. T
 
 To create such a slider, you may invoke its constructor.
 ```java
-Slider slider = new Slider(0, 0, 9, 6);
+Slider slider = new Slider(9, 6);
 ```
 You can then, if you wish to do so, change its default value by invoking `setValue`. Keep in mind that this value is specified as a floating point number in the range of (0,1).
 ```java
