@@ -4,7 +4,7 @@ A label can be used for displaying text inside the gui. For each character a hea
 
 To create a label you can call it's constructor which also requires a font to be passed in:
 ```java
-Label label = new Label(0, 0, 9, 6, Font.WHITE);
+Label label = new Label(9, 6, Font.WHITE);
 ```
 You can then set the text used for display by calling `setText`:
 ```java
