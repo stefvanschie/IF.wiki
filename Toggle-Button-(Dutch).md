@@ -4,7 +4,7 @@ Een wisselknop wisselt tussen twee staten: ingeschakeld en uitgeschakeld (deze k
 
 Om zo'n wisselknop te maken roep je de constructor aan:
 ```java
-TogleButton wisselKnop = new ToggleButton(0, 0, 9, 6);
+TogleButton wisselKnop = new ToggleButton(9, 6);
 ```
 Je kan ook programmatisch tussen deze twee opties wisselen door de `toggle` methode aan te roepen.
 ```java
