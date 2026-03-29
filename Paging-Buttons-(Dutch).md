@@ -5,7 +5,7 @@ De `PagingButtons` component is een simpele manier voor spelers om pagina's te v
 ```java
 PaginatedPane paginas = ...; // de pagina's die worden veranderd door de knoppen
 
-PagingButtons paginaKnoppen = new PagingButtons(Slot.fromXY(0, 0), 9, paginas);
+PagingButtons paginaKnoppen = new PagingButtons(9, paginas);
 ```
 
 Beide items zijn in eerste instantie pijlen. Je kan de items veranderen met de `setBackwardButton` en `setForwardButton` methodes.
