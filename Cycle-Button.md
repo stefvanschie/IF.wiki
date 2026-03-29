@@ -4,7 +4,7 @@ The cycle button cycles between different specified panes in a loop when clicked
 
 You can create a cycle button by calling its constructor:
 ```java
-CycleButton cycleButton = new CycleButton(0, 0, 9, 6);
+CycleButton cycleButton = new CycleButton(9, 6);
 ```
 You can then add a new option to the list by calling `addPane` and specifying the pane you want to see as option.
 ```java
