@@ -20,6 +20,8 @@ schuiver.flipHorizontally(true);
 schuiver.flipVertically(true);
 ```
 
+[[/images/gifs/slider.gif|A gif of a slider]]
+
 ## XML
 Alles in [Panes](https://github.com/stefvanschie/IF/wiki/Panes-(Dutch)) kan ook hier gebruikt worden.
 
