@@ -15,6 +15,8 @@ paginaKnoppen.setBackwardButton(new GuiItem(new ItemStack(Material.CANDLE));
 paginaKnoppen.setForwardButton(new GuiItem(new ItemStack(Material.OXEYE_DAISY)));
 ```
 
+[[/images/gifs/paging-buttons.gif|A gif of paging buttons]]
+
 ## XML
 Alles van [[Panes]] geldt ook hier.
 
