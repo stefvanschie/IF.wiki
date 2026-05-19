@@ -15,6 +15,8 @@ Als je handmatig naar de volgende optie wilt roteren, kan je `cycle` aanroepen.
 roteerKnop.cycle();
 ```
 
+[[/images/gifs/cycle-button.gif|A gif of a cycle button]]
+
 ## XML
 Alles dat in [Panelen](https://github.com/stefvanschie/IF/wiki/Panes-(Dutch)) is getoond kan ook hier gebruikt worden.
 
