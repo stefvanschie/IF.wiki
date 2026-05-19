@@ -20,6 +20,8 @@ percentageBalk.flipHorizontally(true);
 percentageBalk.flipVertically(true);
 ```
 
+[[/images/gifs/percentage-bar.gif|A gif of a percentage bar]]
+
 ## XML
 Alle attributen die zijn laten zien op [Panes](https://github.com/stefvanschie/IF/wiki/Panes-(Dutch)) kunnen hier ook gebruikt worden.
 
