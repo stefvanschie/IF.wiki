@@ -20,6 +20,8 @@ Je kan er ook voor zorgen dat de speler de knop niet meer kan gebruiken met `all
 wisselKnop.allowToggle(false);
 ```
 
+[[/images/gifs/toggle-button.gif|A GIF showing the functionality of a toggle button]]
+
 ## XML
 Alles van [Panes](https://github.com/stefvanschie/IF/wiki/Panes-(Dutch)) kan hier ook gebruikt worden.
 
