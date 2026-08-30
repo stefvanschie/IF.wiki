@@ -87,6 +87,11 @@ The hopper has one gui component: slots which can be accessed via `getSlotsCompo
 
 ![The red border shows the slots component](https://i.imgur.com/7Qhm2tz.png)
 
+### Loom
+The loom has four gui components: banner, dye, pattern, and output which can be accessed via `getBannerComponent`, `getDyeComponent`, `getPatternComponent`, and `getOutputComponent`. All of these components represent one item.
+
+[[/images/loom.png|The red area shows the banner component; the blue area shows the dye component; the green area shows the pattern component; and the yellow area shows the output component]]
+
 ### Merchant
 The merchant has one gui component: input which can be accessed via `getInputComponent`. This represents a two by one area of slots.
 
