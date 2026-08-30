@@ -112,6 +112,11 @@ De vervaardigingsmachine heeft één gui-component: invoer, die kan worden aange
 
 [[/images/crafter.png|Het rode gebied toont het invoercomponent.]]
 
+### Weefgetouw
+Het weefgetouw heeft vier componenten: banier, kleurstof, patroon en uitkomst die kunnen worden aangeroepen via `getBannerComponent`, `getDyeComponent`, `getPatternComponent` en `getOutputComponent`. Deze hebben alle vier één slot.
+
+[[/images/loom.png|Het rode gebied toont het baniercomponent; het blauwe gebied toont het kleurstofcomponent; het groene gebied toont het patrooncomponent; en het gele gebied toont het uitkomstcomponent]]
+
 ## XML
 Er zijn twee manieren om de soort gui te veranderen wanneer je met XML werkt. De eerste optie is om niet het soort gui te specificeren in het XML-bestand, maar dit te specificeren wanneer je het XML-bestand laadt. In dit geval wordt het soort gui waarmee je het XML-bestand laadt het soort gui dat wordt gebruikt. Bijvoorbeeld, een XML-bestand laden via `CraftingTableGui.load` zal een gui van een werkbank maken. De tweede optie is om het soort gui in het XML-bestand te specificeren. Dit kan gedaan worden door het `type`-attribuut toe te voegen aan de `XML`-tag. Dit bepaald welk soort gui het XML-bestand representeert.
 ```xml
