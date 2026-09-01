@@ -19,6 +19,7 @@
     * [[Paging Buttons]]
   * [[GUI Item]]
   * [[Slot]]
+* [[Annotations]]
 * [[XML]]
 * Examples
   * [[Navigator]]
