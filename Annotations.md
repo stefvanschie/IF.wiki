@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/IF/wiki/Annotations-(Dutch))
+
 IF provides annotations that allow you to automatically wire event handlers to a gui. This can be useful to reduce the amount of code required to set up a gui and enforces a better separation between the contents of your gui and its code. Annotations can only be used when extending one of the [[GUI types]].
 ```java
 public class MyGui extends ChestGui {
