@@ -46,7 +46,7 @@ The blast furnace, furnace and smoker gui work identically. Each have three gui 
 ![The red border shows the ingredient component; the blue border shows the fuel component; the green border shows the output component](https://i.imgur.com/H03TOGl.png)
 
 ### Brewing stand
-The brewing stand has five gui components: first bottle, second bottle, third bottle, potion ingredient and blaze powder which can be accessed via `getFirstBottleComponent`, `getSecondBottleComponent`, `getThirdBottleComponent`, `getPotionIngredientComponent` and `getBlazPowderComponent`. All of these gui components represent one item.
+The brewing stand has five gui components: first bottle, second bottle, third bottle, potion ingredient and blaze powder which can be accessed via `getFirstBottleComponent`, `getSecondBottleComponent`, `getThirdBottleComponent`, `getPotionIngredientComponent` and `getBlazePowderComponent`. All of these gui components represent one item.
 
 ![The red border shows the first bottle component; the blue border shows the second bottle component; the green border shows the third bottle component; the yellow border shows the potion ingredient component; the purple border shows the blaze powder component](https://i.imgur.com/36khnHo.png)
 
